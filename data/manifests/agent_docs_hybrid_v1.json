@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-11",
+  "indexed_at": "2026-12-12",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "91d1722cbade0f43a93f47e58a20fc7309fde6d67afef02f6efe349df7f8724b",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "40349cf4493417e7f19fc4e7f008eaae65652684b3f303a76a8f0131c5dfe54a",
+      "sha256": "a2bcb12a7c8de95de2e6c04a0b5abc8ada308bfdf30e4e0d021997f5b6dc245a",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -962,8 +962,8 @@
       "summary": "Explains how to check for an existing LLM gateway setup or configure Claude Code to connect to one and troubleshoot the connection."
     },
     "https://code.claude.com/docs/en/llm-gateway-protocol.md": {
-      "sha256": "444a86392145b08ab6ec69a5c436801037e4356b10389d6da03e317412ed4d5c",
-      "chunks": 36,
+      "sha256": "91ac5d95e51d522eda5bb34182992b3b529e92a36938facbd31490a993137461",
+      "chunks": 37,
       "title": "Claude Code gateway compatibility guide",
       "status": "indexed",
       "reason": "",
@@ -1370,7 +1370,7 @@
       "summary": "Explains how organization owners enable and configure PR Steward for repositories."
     },
     "https://code.claude.com/docs/en/pr-steward-troubleshooting.md": {
-      "sha256": "aff11d6a0a5e8a8375b66ab603a002deaedec3f86256b140fb8c906288d4aaf3",
+      "sha256": "64b9f335c6a847f4eef70076f73a0ffce194deaf77688b7e4135f34790a145a4",
       "chunks": 13,
       "title": "Troubleshoot PR Steward",
       "status": "indexed",
