@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-12",
+  "indexed_at": "2026-12-13",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "91d1722cbade0f43a93f47e58a20fc7309fde6d67afef02f6efe349df7f8724b",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "a2bcb12a7c8de95de2e6c04a0b5abc8ada308bfdf30e4e0d021997f5b6dc245a",
+      "sha256": "37d066fae92e0c5ba1fc7426311d5e24e2920993da7caf4ded91b36e196c6f53",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
