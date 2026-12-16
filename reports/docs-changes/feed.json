@@ -49,12 +49,27 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/advisor.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/custom-tools.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/agent-sdk/file-checkpointing.md"
         },
         {
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/agent-sdk/hosting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/mcp.md"
         },
         {
           "new_sections": [],
@@ -70,6 +85,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/agent-sdk/python.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment.md"
         },
         {
           "new_sections": [],
@@ -95,6 +115,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/amazon-bedrock.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/analytics.md"
         },
         {
           "new_sections": [],
@@ -142,12 +167,27 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-platform-on-aws.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-projects.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/claude-tag.md"
         },
         {
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/cli-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/cloud-environments.md"
         },
         {
           "new_sections": [],
@@ -160,7 +200,14 @@
           "url": "https://code.claude.com/docs/en/code-review-local.md"
         },
         {
-          "new_sections": [],
+          "new_sections": [
+            "First session in a repo",
+            "During a task",
+            "Run work in parallel",
+            "Before you ship",
+            "Between sessions",
+            "When something is wrong"
+          ],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/commands.md"
         },
@@ -193,6 +240,16 @@
           "url": "https://code.claude.com/docs/en/desktop-quickstart.md"
         },
         {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/desktop-wsl.md"
+        },
+        {
           "new_sections": [
             "Talk to Claude in a voice call"
           ],
@@ -208,6 +265,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/errors.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/eval-builder.md"
         },
         {
           "new_sections": [],
@@ -248,6 +310,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/hipaa-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/hooks-guide.md"
         },
         {
           "new_sections": [],
@@ -321,12 +388,57 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/permissions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugin-evals.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/cli-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/code-intelligence.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/components.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/create.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/plugins/host-marketplace.md"
         },
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/install.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/loading.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/plugins/marketplace-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/measure.md"
         },
         {
           "new_sections": [],
@@ -341,7 +453,27 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/overview.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/publish.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/plugins/security.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/pr-steward-pull-requests.md"
         },
         {
           "new_sections": [],
@@ -368,6 +500,16 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sandbox-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sandbox-troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/security-guidance.md"
         },
         {
@@ -376,7 +518,10 @@
           "url": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md"
         },
         {
-          "new_sections": [],
+          "new_sections": [
+            "Prepare your runners for a Claude Code update",
+            "Update runners for auto mode"
+          ],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/self-hosted-environments-deploy.md"
         },
@@ -384,6 +529,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/self-hosted-environments-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/server-managed-settings.md"
         },
         {
           "new_sections": [
@@ -401,6 +551,11 @@
           "new_sections": [],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/share-sessions.md"
         },
         {
           "new_sections": [],
@@ -438,7 +593,9 @@
           "url": "https://code.claude.com/docs/en/troubleshooting.md"
         },
         {
-          "new_sections": [],
+          "new_sections": [
+            "Requirements"
+          ],
           "product": "claude-code",
           "url": "https://code.claude.com/docs/en/ultrareview.md"
         },
@@ -455,6 +612,11 @@
         {
           "new_sections": [],
           "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/web-quickstart.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
           "url": "https://code.claude.com/docs/en/worktrees.md"
         },
         {
@@ -466,6 +628,11 @@
           "new_sections": [],
           "product": "cursor",
           "url": "https://docs.grok.com/build/agents-window/account/teams/members.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md"
         },
         {
           "new_sections": [
