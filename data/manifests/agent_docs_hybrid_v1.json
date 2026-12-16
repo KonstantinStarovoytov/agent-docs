@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-15",
+  "indexed_at": "2026-12-16",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "91d1722cbade0f43a93f47e58a20fc7309fde6d67afef02f6efe349df7f8724b",
@@ -10,7 +10,7 @@
       "summary": "Explains how to configure Claude Code for screen readers and other accessibility needs."
     },
     "https://code.claude.com/docs/en/admin-setup.md": {
-      "sha256": "b61ea2e8f1d82023ea5969fd724642961334e1e3980c2934a33da6723a653bfd",
+      "sha256": "f81cf69970fbe70d102e6a6b0e05b4218d296bd08d958bccdb686e2c603ed532",
       "chunks": 18,
       "title": "Set up Claude Code for your organization",
       "status": "indexed",
@@ -66,7 +66,7 @@
       "summary": "Explains how to define, register, and configure custom tools for the Claude Agent SDK."
     },
     "https://code.claude.com/docs/en/agent-sdk/file-checkpointing.md": {
-      "sha256": "8c92c3b6000a4ec12251fa71751f1b52a36c798cbe0a07710f6fa5cf5ed21f4b",
+      "sha256": "96326bb918e38b5eca6593f810f340e6767203e68c91b475a32b194d5130678b",
       "chunks": 20,
       "title": "Rewind file changes with checkpointing",
       "status": "indexed",
@@ -82,7 +82,7 @@
       "summary": "Explains how to configure and use agent SDK hooks to intercept events and control agent behavior."
     },
     "https://code.claude.com/docs/en/agent-sdk/hosting.md": {
-      "sha256": "b38c2835242f22c1b5f0de746395c8fe7c8ee034f0ac69c2f4e2286b5bb098c3",
+      "sha256": "3d7b6634fc7fcc40d8b30b4e2481f27abb2d07fd4676f7d34f244a1c36b2ff20",
       "chunks": 24,
       "title": "Hosting the Agent SDK",
       "status": "indexed",
@@ -114,7 +114,7 @@
       "summary": "Explains how to choose and customize Agent SDK system prompts, including the Claude Code preset and prompt extensions."
     },
     "https://code.claude.com/docs/en/agent-sdk/observability.md": {
-      "sha256": "7991f16b0ee7520f55ff64d5e91c697f2a6ce4f3d4c4844a1f543eec66fe8763",
+      "sha256": "aabdd9a10d3b641a40a19e84586870067ab9bdf1dc385d3cc03d9a2fddcd9378",
       "chunks": 12,
       "title": "Observability with OpenTelemetry",
       "status": "indexed",
@@ -130,7 +130,7 @@
       "summary": "An overview of the Agent SDK, its capabilities, and how it compares with other Claude tools."
     },
     "https://code.claude.com/docs/en/agent-sdk/permissions.md": {
-      "sha256": "4aabc8391ecc513a35bcee2d065ef2eb49fb198482dfd3440267410b1427143d",
+      "sha256": "6fd650c6300f38f3b7dbf531b6f97f1da71549334b113da2f015742ba444ddd1",
       "chunks": 20,
       "title": "Configure permissions",
       "status": "indexed",
@@ -146,7 +146,7 @@
       "summary": "Explains how to load local plugins in the Agent SDK and extend sessions with skills, agents, hooks, and MCP servers."
     },
     "https://code.claude.com/docs/en/agent-sdk/python.md": {
-      "sha256": "1d43c06740c782e8e4c850ee7489fb8b71eccc293aea269cb44abf62e0c8f6bc",
+      "sha256": "55c235e8bc94d4b7e06f30d1db69de8fc29842913bf9d465394cd27b274adfd3",
       "chunks": 181,
       "title": "Agent SDK reference - Python",
       "status": "indexed",
@@ -258,7 +258,7 @@
       "summary": "This page documents the removed TypeScript Agent SDK V2 session API for maintaining code that uses Agent SDK 0.2.x or earlier."
     },
     "https://code.claude.com/docs/en/agent-sdk/typescript.md": {
-      "sha256": "5a3e4d5de7acda651ae92fbb27416d6d0acc31b6f946de5a1eb5293bb95d99b3",
+      "sha256": "cbe84f305aab48e4a727fe88de73dbb17a226da4ebec1b995ffb285a8a38d0ad",
       "chunks": 363,
       "title": "Agent SDK reference - TypeScript",
       "status": "indexed",
@@ -266,7 +266,7 @@
       "summary": "A TypeScript Agent SDK API reference covering installation, functions, types, and interfaces."
     },
     "https://code.claude.com/docs/en/agent-sdk/user-input.md": {
-      "sha256": "f84ca8a5e24cb81475f462a8ac2f635e4728ab181ec202944de03a70be8e278b",
+      "sha256": "cb4bb13d01655e20423125344f929436f0d8684713012cf27a0ebe682e663656",
       "chunks": 21,
       "title": "Handle approvals and user input",
       "status": "indexed",
@@ -274,16 +274,16 @@
       "summary": "Explains how to handle tool approval requests and clarifying questions in the Claude Agent SDK."
     },
     "https://code.claude.com/docs/en/agent-teams.md": {
-      "sha256": "0cb05c186f7c1290c9e2602733aebb4fb2f4bd7b0735c88cf8a8103f1ea24468",
-      "chunks": 42,
+      "sha256": "910da69e6670c4e167c8f9465b36ce8b95bf0d94a4917f9444be43ac66004f3b",
+      "chunks": 41,
       "title": "Orchestrate teams of Claude Code sessions",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to enable and use experimental Claude Code agent teams to coordinate multiple sessions."
     },
     "https://code.claude.com/docs/en/agent-view.md": {
-      "sha256": "94e0ecf82f86e1b57d05c3ff1699b769d9a88d942d6847ccbb6bbe7d09baf189",
-      "chunks": 97,
+      "sha256": "b4cdc0b1e528840eabb124b2bc37a9d8042557d126e45686715b2039bc9520b8",
+      "chunks": 96,
       "title": "Manage multiple agents with agent view",
       "status": "indexed",
       "reason": "",
@@ -298,7 +298,7 @@
       "summary": "A decision guide comparing Claude Code’s options for running multiple tasks in parallel and when to use each."
     },
     "https://code.claude.com/docs/en/amazon-bedrock.md": {
-      "sha256": "4daf66aca6781c0e77a72f72a8dcebd1769ed3e6f59e142160b18dbf0df3a47f",
+      "sha256": "0a20dfa3608e3e7a2e60b46594b6b1a2ae4a6ccdcf04ac9528a1a457f8351259",
       "chunks": 42,
       "title": "Claude Code on Amazon Bedrock",
       "status": "indexed",
@@ -370,7 +370,7 @@
       "summary": "Explains how Claude Approvals evaluates GitHub pull requests using repository policies and approval counts."
     },
     "https://code.claude.com/docs/en/artifacts.md": {
-      "sha256": "f2d57ea48803be43cbeef803f214f963572faf59c578c12739bc323fdda007ba",
+      "sha256": "b51fc0bca7a09f35804989bd3736215bba09cee4d1174ae3db78c7cdd8891d2f",
       "chunks": 44,
       "title": "Share session output as artifacts",
       "status": "indexed",
@@ -410,7 +410,7 @@
       "summary": "A practical guide to effective Claude Code workflows, configuration, and use of its agentic coding features."
     },
     "https://code.claude.com/docs/en/channels-reference.md": {
-      "sha256": "90fbd34c2843ddf1977c519b00e836c1d683d614206fc7781da6ce555d144fa4",
+      "sha256": "a2da86bc40331e73d155183423ce671201ab5c99429dbcfc5ed8b36d40f9cb54",
       "chunks": 27,
       "title": "Channels reference",
       "status": "indexed",
@@ -418,7 +418,7 @@
       "summary": "Reference documentation for building MCP channel servers that send events to Claude Code and optionally relay replies or permission prompts."
     },
     "https://code.claude.com/docs/en/channels.md": {
-      "sha256": "55446a7f190c5d5d204b1ec6c3c1444d656fc9210946f5dfbb664338665b7f79",
+      "sha256": "c61d45087be063e805ac6f05e4fb0a237c408ada6aa5990a665cf1e984307059",
       "chunks": 15,
       "title": "Push events into a running session with channels",
       "status": "indexed",
@@ -434,7 +434,7 @@
       "summary": "Explains how Claude Code checkpoints track file edits and let users rewind or manage session state."
     },
     "https://code.claude.com/docs/en/chrome.md": {
-      "sha256": "46c53c01ead6f388d22fdcd9ec6b70dc968d6fd4f6fd7898b1ac519fb3475419",
+      "sha256": "28f58bf9c542f70ec3befc413f25b092c6f24e00f65bcb0f4c69d55470e45ed6",
       "chunks": 30,
       "title": "Use Claude Code with Chrome",
       "status": "indexed",
@@ -442,16 +442,16 @@
       "summary": "Explains how to connect Claude Code to the Chrome extension and use it for browser automation and testing."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-config.md": {
-      "sha256": "77176a1f2a5fb05534a756c2e8b2660b50e5d41fd29898e2ff02d20b0e413df8",
-      "chunks": 83,
+      "sha256": "2b0acfe48ded83772adba4865cd1977eecd87610d0ac1594144c7bf007e362a7",
+      "chunks": 84,
       "title": "Claude apps gateway configuration",
       "status": "indexed",
       "reason": "",
       "summary": "Reference documentation for configuring the Claude apps gateway, including its YAML options, upstreams, policies, and telemetry."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md": {
-      "sha256": "4e05d8cfe4da889aef0eb91df383d27ef69fb2815d3568e6deccb40f0447970e",
-      "chunks": 53,
+      "sha256": "8b58185374b0bbcfcbf214ac736b244a1a2c21aee12911aaef636d9ca3427d66",
+      "chunks": 52,
       "title": "Claude apps gateway deployment and operations",
       "status": "indexed",
       "reason": "",
@@ -482,7 +482,7 @@
       "summary": "Explains how to configure per-developer spend limits for the Claude apps gateway using its Admin API."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway.md": {
-      "sha256": "9394643eb327988a1f159ec94eba9f39232ca2c90212ef87196dbab5cdb28346",
+      "sha256": "8cbf70d341647cea5fa72c9dd76cb94f45a1cc3f85b8b42624833a054c1f65c4",
       "chunks": 38,
       "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry",
       "status": "indexed",
@@ -490,7 +490,7 @@
       "summary": "Explains how to run Claude Code through a self-hosted gateway to supported cloud model providers, with SSO, group-based model access, managed settings, and telemetry."
     },
     "https://code.claude.com/docs/en/claude-code-on-the-web.md": {
-      "sha256": "a7fef4ed31953e164b077f515c59d7d27a32e302b7601cfcdb6bfa3c31e3ccad",
+      "sha256": "2a6daa151a908370846a2568c61b513d2f756b1ef5b30b4842488f649f2d70ab",
       "chunks": 47,
       "title": "Use Claude Code in the cloud",
       "status": "indexed",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "5b497e73174c8dab95776e580d93274ce1ba3f5823231cd7d10451a1fd5cbbde",
+      "sha256": "c577cab6ac34f56a41b4857830b88aab799f95980c7967fcf629a8a8992903fb",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -554,7 +554,7 @@
       "summary": "This page documents Claude Tag, a Claude product or feature."
     },
     "https://code.claude.com/docs/en/cli-reference.md": {
-      "sha256": "ce2311893791a4783ea50f1ad1db0e43df127e49f9120139c41defab7b5710ca",
+      "sha256": "87e3351ce2c81344cbd1fc0fc071eb6d5ab31a867d0d7c9db9ca19165dc7d52b",
       "chunks": 29,
       "title": "CLI reference",
       "status": "indexed",
@@ -570,7 +570,7 @@
       "summary": "Explains how to configure cloud-session environments, including network access, environment variables, secrets, and setup scripts."
     },
     "https://code.claude.com/docs/en/code-mode.md": {
-      "sha256": "33628e0771ad382e1edfd93a251b9109650ecb36e09c3d5f563986544882980e",
+      "sha256": "5a46d3db576c1b597a4061e88974f34842232ede7af2098aab4d6046ab9908e3",
       "chunks": 36,
       "title": "Run tool calls from code with Code Mode",
       "status": "indexed",
@@ -594,7 +594,7 @@
       "summary": "Explains how to customize Code Review findings with repository-level REVIEW.md and CLAUDE.md instructions."
     },
     "https://code.claude.com/docs/en/code-review-local.md": {
-      "sha256": "42d1208acc75839587265bdaf623cebec6f52fb196c2ef1a0920010948621cb4",
+      "sha256": "6a335ac937e3973efd7eb36db121c7641e2d4bbe45621eb9a5a0138a9a5c7f40",
       "chunks": 15,
       "title": "Review locally with /code-review",
       "status": "indexed",
@@ -634,7 +634,7 @@
       "summary": "Explains how to set up and configure Claude Code’s automated pull request reviews and local diff review."
     },
     "https://code.claude.com/docs/en/commands.md": {
-      "sha256": "5449899b1f06035b427ac5fe8c75875f4c2f143c120eba2a16210455ba7ac852",
+      "sha256": "d23bbd3261f1bd4ab9cef70b6590bf7e114e12730185a803dc47e1a570410be8",
       "chunks": 32,
       "title": "Commands",
       "status": "indexed",
@@ -642,7 +642,7 @@
       "summary": "A reference guide to Claude Code commands and how to use them in a session."
     },
     "https://code.claude.com/docs/en/common-workflows.md": {
-      "sha256": "ea2bcd1e1f1b5fe956bd7b5e50634e8cbca202941d26090dbf991d3d86fab305",
+      "sha256": "a44306d38f6eb3148907d3a497044da5736134ec3e66d6df53dac0d0c9e86d84",
       "chunks": 23,
       "title": "Common workflows",
       "status": "indexed",
@@ -674,7 +674,7 @@
       "summary": "Explains how to configure a required corporate launcher to wrap processes started by Claude Code."
     },
     "https://code.claude.com/docs/en/costs.md": {
-      "sha256": "03d53a36948a760f290efa84cc65fa0e6e52f6e1a07c2dee505be286841cdf96",
+      "sha256": "855c324bfed4e40be0cd24854d87c34832d4451f806fa8b40a03b709cd44162b",
       "chunks": 36,
       "title": "Manage costs effectively",
       "status": "indexed",
@@ -698,7 +698,7 @@
       "summary": "A troubleshooting guide for inspecting which Claude Code configuration files, hooks, MCP servers, and skills have loaded."
     },
     "https://code.claude.com/docs/en/deep-links.md": {
-      "sha256": "a586b387f2fd8ad8d6c6c2d23c9e761ad9a8ca6707cf70bdd88ab27f5207bdc3",
+      "sha256": "6bf19b00fedfec1b8aa6f9e304e2158f21420abbaeb8f18a8a27b5902c896ae5",
       "chunks": 19,
       "title": "Launch sessions from links",
       "status": "indexed",
@@ -706,8 +706,8 @@
       "summary": "Explains how to create and use Claude Code deep links to launch prefilled terminal sessions and manage URL-handler registration."
     },
     "https://code.claude.com/docs/en/desktop-ios-simulator.md": {
-      "sha256": "c05efc2b36de0d62992d5a98f81823736f36d3057f37690ca0baf869815de4d7",
-      "chunks": 24,
+      "sha256": "ad6bd4604f18a8d56ecb2305377533aa1b1c6afa2be2b22a44b8a113ae801760",
+      "chunks": 26,
       "title": "Test iOS apps in the simulator",
       "status": "indexed",
       "reason": "",
@@ -722,8 +722,8 @@
       "summary": "Instructions for installing and updating Claude Desktop on supported Linux distributions, including system requirements."
     },
     "https://code.claude.com/docs/en/desktop-quickstart.md": {
-      "sha256": "9020b9936d187ca170d2544c0fb9f97eff2a084112a65270400a718081638e66",
-      "chunks": 8,
+      "sha256": "e9f98907fad2716994f839c3ee969cef024ba63982c9c0382e3478163eefe994",
+      "chunks": 7,
       "title": "Get started with the desktop app",
       "status": "indexed",
       "reason": "",
@@ -737,6 +737,30 @@
       "reason": "",
       "summary": "Explains how to create and manage recurring local tasks in Claude Code Desktop and compares them with cloud routines and `/loop`."
     },
+    "https://code.claude.com/docs/en/desktop-ssh-admin.md": {
+      "sha256": "2d32eeea914c293e34f27ed09441e675a401784fdf9517660c160c4e5026d4f9",
+      "chunks": 34,
+      "title": "Manage SSH sessions for your organization",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how administrators configure managed settings to control Claude Desktop SSH sessions and remote-machine behavior."
+    },
+    "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md": {
+      "sha256": "70ee0a94d395ddcb4308b90ad52e23fe1c5df6b2b6cbbf9d07c405209c971d0a",
+      "chunks": 29,
+      "title": "Troubleshoot SSH sessions in Claude Desktop",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Troubleshooting guide for diagnosing and fixing failed or interrupted SSH sessions in Claude Desktop."
+    },
+    "https://code.claude.com/docs/en/desktop-ssh.md": {
+      "sha256": "57d73d6ecb92d9670e74272396e97424975665ed77d93af060af94c33f3999af",
+      "chunks": 15,
+      "title": "SSH sessions in Claude Desktop",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how to set up and use SSH sessions in Claude Desktop to run Claude Code on a remote machine."
+    },
     "https://code.claude.com/docs/en/desktop-wsl.md": {
       "sha256": "5d8595a14d9178ebb0310f1b1712dc5ae0e293c1ce9474a463e6792064bdd6e9",
       "chunks": 7,
@@ -746,8 +770,8 @@
       "summary": "Explains the requirements and steps for running Claude Code Desktop sessions inside a WSL 2 distribution."
     },
     "https://code.claude.com/docs/en/desktop.md": {
-      "sha256": "617a692a400b7bce1a16d404aecb8ada94df53f5df13a122268627bae815535f",
-      "chunks": 189,
+      "sha256": "9596cdb4961cc1ab8d15555394b470040c97fe2fee4ecd3c97c929b005fd55e0",
+      "chunks": 131,
       "title": "Desktop application",
       "status": "indexed",
       "reason": "",
@@ -762,16 +786,16 @@
       "summary": "Explains how to install and configure Claude Code inside development containers, including authentication, policy, network restrictions, and permissions."
     },
     "https://code.claude.com/docs/en/env-vars.md": {
-      "sha256": "06bc5cc143ee4328aaa4a18d276cf75265ac278f8b5a8094410b531c837e4972",
-      "chunks": 93,
+      "sha256": "23d6688849f61b927cdee8d9925a8b71ef9dbdff7cdda4b47da993f27fbdd2a6",
+      "chunks": 96,
       "title": "Environment variables",
       "status": "indexed",
       "reason": "",
       "summary": "Reference documentation explaining how to set Claude Code environment variables and what each variable controls."
     },
     "https://code.claude.com/docs/en/errors.md": {
-      "sha256": "42dfcbc28d7e1a50eb8f3f397fa7c03c9bb43cb3866304e4c8f8d9196e0dd319",
-      "chunks": 420,
+      "sha256": "fe85c214e27cec956d85e8277bc134675371249334c1704809d138473f649858",
+      "chunks": 424,
       "title": "Error reference",
       "status": "indexed",
       "reason": "",
@@ -786,7 +810,7 @@
       "summary": "Explains how to use `/eval-builder` to test and tune code review rules against past pull requests."
     },
     "https://code.claude.com/docs/en/fast-mode.md": {
-      "sha256": "0bb0973604b5f31764df2dab329872e02a36f4b5b35d0317546745373460e750",
+      "sha256": "c36666a53ec28c6cf078d960dfb21a5e38da6271af57cb96118161951b3baae0",
       "chunks": 22,
       "title": "Speed up responses with fast mode",
       "status": "indexed",
@@ -794,7 +818,7 @@
       "summary": "Explains how to enable fast mode in Claude Code, including supported models, pricing, and configuration options."
     },
     "https://code.claude.com/docs/en/feature-availability.md": {
-      "sha256": "07362dfdca89f9918cacc9f8ad25c94ea33751fd237f1818fef88205117f5424",
+      "sha256": "2ce1538a169ddd171785b6cb55d5b9e362f95d96bccc0f4aab48c6f2dd5725e1",
       "chunks": 20,
       "title": "Feature availability",
       "status": "indexed",
@@ -810,7 +834,7 @@
       "summary": "An overview explaining when and how to use Claude Code’s customization and integration features."
     },
     "https://code.claude.com/docs/en/fullscreen.md": {
-      "sha256": "7b7a817bc59bf952b7d46cff9f329c0a367bcb11855a5cd6188e0df1f43580e3",
+      "sha256": "a29242bedfc8a33f6a6fbaf91874f2325c4e365679c1394eecf65695f92d05f9",
       "chunks": 24,
       "title": "Fullscreen rendering",
       "status": "indexed",
@@ -826,7 +850,7 @@
       "summary": "Explains how to route Claude Code through Claude apps gateway or another gateway and configure the setup."
     },
     "https://code.claude.com/docs/en/github-actions-cloud-providers.md": {
-      "sha256": "709a267f01cd4159e0f41bd47a0c0cbb3c487da8e9f2d73bb8b19c61edf7a0f6",
+      "sha256": "c348223264fb4c0c61ba8ddc07115fb937316bcbb2344632cf93c69f73bfc8f3",
       "chunks": 11,
       "title": "Use Claude Code GitHub Actions with cloud providers",
       "status": "indexed",
@@ -858,7 +882,7 @@
       "summary": "Explains how to set up and use Claude Code in GitLab CI/CD workflows."
     },
     "https://code.claude.com/docs/en/glossary.md": {
-      "sha256": "d34518b2497414ace0b9fa6bbfaa24054f4555cc2abc5539e84b16f09b7b4f58",
+      "sha256": "47e4693ac9d82f6af630ff287efcb5bd8291ad04437975a3116ac02cda0d8422",
       "chunks": 67,
       "title": "Glossary",
       "status": "indexed",
@@ -874,7 +898,7 @@
       "summary": "Explains how to use the `/goal` command to keep Claude working toward a verifiable completion condition."
     },
     "https://code.claude.com/docs/en/google-vertex-ai.md": {
-      "sha256": "8041dbcf8af796956849a800132904fe52acbcde02bda22e06181b16494c8c9a",
+      "sha256": "c2ca8f5737d70e81a27db288854fb8e2a22b15bd299dd786fd3cc451966663b3",
       "chunks": 23,
       "title": "Claude Code on Google Cloud's Agent Platform",
       "status": "indexed",
@@ -882,7 +906,7 @@
       "summary": "Explains how to configure Claude Code on Google Cloud’s Agent Platform, including setup, IAM, and troubleshooting."
     },
     "https://code.claude.com/docs/en/headless.md": {
-      "sha256": "0a8c1b962dd1d12cc5ffb254409a6791466bd01f38cf834efaf3217bb5030a1d",
+      "sha256": "20f82e2fdeebc761af9d73f54c04c8ae919fa2ef010994adff3df1a0c76ffbff",
       "chunks": 31,
       "title": "Run Claude Code programmatically",
       "status": "indexed",
@@ -890,7 +914,7 @@
       "summary": "Explains how to run Claude Code non-interactively from the CLI and points to the Agent SDK options for Python and TypeScript."
     },
     "https://code.claude.com/docs/en/hipaa-setup.md": {
-      "sha256": "0469a76c772bc8e2c49f6c065ccd32398aa74cbac2247c0601165413db22bf5f",
+      "sha256": "af9d265c543b8d87dfb761dfea644227bf022e3405b0d75c2e7e1b77a9dd7e88",
       "chunks": 31,
       "title": "Set up Claude Code for a HIPAA-ready organization",
       "status": "indexed",
@@ -906,7 +930,7 @@
       "summary": "A practical guide to configuring Claude Code hooks to automate actions during its lifecycle."
     },
     "https://code.claude.com/docs/en/hooks.md": {
-      "sha256": "53cabd978bbf063675870952b5571a32887e9085dd1fe87e7658a7b782d59d01",
+      "sha256": "9a80d46b2d24d2f75a00182e1a60e4c0f3aeb314dd01a4884a314f88d114b400",
       "chunks": 216,
       "title": "Hooks reference",
       "status": "indexed",
@@ -914,7 +938,7 @@
       "summary": "Reference for Claude Code hook events, configuration, input and output formats, and advanced hook behavior."
     },
     "https://code.claude.com/docs/en/how-claude-code-works.md": {
-      "sha256": "2044c22d33ad951be4ad1da1763f818387d81d908e90e28527e0d77c405a1258",
+      "sha256": "37fdfa8efdd40ae281e785383d9feb08181bc87e6f48e3304dd7402d7a5ca1f7",
       "chunks": 25,
       "title": "How Claude Code works",
       "status": "indexed",
@@ -922,7 +946,7 @@
       "summary": "Explains Claude Code’s agentic loop, built-in capabilities, and how to work effectively with the tool."
     },
     "https://code.claude.com/docs/en/interactive-mode.md": {
-      "sha256": "f32dc345ae82a1db06b056b93cb72ada2ce14a829f9d46f790e9ba706885004c",
+      "sha256": "d417a37ca2dc0b2eb2d09b1f92c480bd1c486d7135e462b3214e91cc2bf98f17",
       "chunks": 74,
       "title": "Interactive mode",
       "status": "indexed",
@@ -938,7 +962,7 @@
       "summary": "Explains how to use and configure Claude Code’s JetBrains IDE integration and its editor features."
     },
     "https://code.claude.com/docs/en/keybindings.md": {
-      "sha256": "d776ac87d8ec799a1fc7b60afdbdc929b54ef7655e29d4fb89b4b69e0b5a282a",
+      "sha256": "8187ec374b71ebb6f04e3750794b2215322e5f0ec49c6808733c866bbc951d98",
       "chunks": 53,
       "title": "Customize keyboard shortcuts",
       "status": "indexed",
@@ -954,7 +978,7 @@
       "summary": "A configuration guide for focusing Claude Code on relevant parts of monorepos and large codebases."
     },
     "https://code.claude.com/docs/en/llm-gateway-connect.md": {
-      "sha256": "3af96fddb07f41883eeea35c02c5144a6f6f1cfc2819a8cc738e19d82ee305bb",
+      "sha256": "e8692a77edbef32c5e147dcd42f4a229708074754fe9581dfc8bd2d144a3a36f",
       "chunks": 37,
       "title": "Connect Claude Code to an LLM gateway",
       "status": "indexed",
@@ -962,8 +986,8 @@
       "summary": "Explains how to check for an existing LLM gateway setup or configure Claude Code to connect to one and troubleshoot the connection."
     },
     "https://code.claude.com/docs/en/llm-gateway-protocol.md": {
-      "sha256": "86adab0ed0053ebbbc9e2e8fb9fa3070d19845d84426b78f1f83f1aff67e8713",
-      "chunks": 39,
+      "sha256": "9194e15e013a50a31fa8195e9eb59022f58b12611b74a7d774f0af540f92a6da",
+      "chunks": 40,
       "title": "Claude Code gateway compatibility guide",
       "status": "indexed",
       "reason": "",
@@ -994,7 +1018,7 @@
       "summary": "Explains how administrators configure and restrict MCP server access across an organization."
     },
     "https://code.claude.com/docs/en/managed-settings.md": {
-      "sha256": "55fe33f47de697828ed562e251502701c13059b162cad03a7445c4ea27584089",
+      "sha256": "3805b8439c4a61591bc664cb269325b6a9d9de6397af4641df676bb3fd20e80e",
       "chunks": 41,
       "title": "Deploy managed settings",
       "status": "indexed",
@@ -1010,16 +1034,16 @@
       "summary": "A step-by-step guide to connecting, verifying, and troubleshooting an MCP server in Claude Code."
     },
     "https://code.claude.com/docs/en/mcp.md": {
-      "sha256": "dca17062f02a1fde8da55892bf30a5d29a8a3a00ba500ea2fae4d458b137dd0f",
-      "chunks": 143,
+      "sha256": "1d33e7f4168a1d3d1efc8095a94ae19f8d70dfc9c0803b637b4ec38c24ccc6ae",
+      "chunks": 144,
       "title": "Connect Claude Code to tools via MCP",
       "status": "indexed",
       "reason": "",
       "summary": "Reference guide for connecting and configuring MCP servers in Claude Code."
     },
     "https://code.claude.com/docs/en/memory.md": {
-      "sha256": "3cdaee90b43ab6590c348a0716bb8dd22303f4485dcf306affc02c40120cc11d",
-      "chunks": 43,
+      "sha256": "3529129d20d2721304d859b84f8f75e7a0db5b6de4c01d46cb04d56c5f85782c",
+      "chunks": 44,
       "title": "How Claude remembers your project",
       "status": "indexed",
       "reason": "",
@@ -1042,7 +1066,7 @@
       "summary": "Explains how to use the Claude app on iOS and Android to start, monitor, and steer Claude Code sessions, including cloud sessions and Remote Control."
     },
     "https://code.claude.com/docs/en/model-config.md": {
-      "sha256": "33cd27418bb39b36031fb37c04cd37ebb93fa1d8788bcea2096de29d3f484c27",
+      "sha256": "d5463b442b16b3b5e1bceadbf8cd0d37040cd0d2810ea994fdff84fbbf850197",
       "chunks": 87,
       "title": "Model configuration",
       "status": "indexed",
@@ -1050,15 +1074,15 @@
       "summary": "Explains how to configure Claude Code models, effort levels, context, and compaction settings."
     },
     "https://code.claude.com/docs/en/monitoring-usage.md": {
-      "sha256": "4356502ba3b33e396dc0b18a883dee922a5998d0b6c4c0863c1e5f7fcb3bfaab",
-      "chunks": 128,
+      "sha256": "ecd4e3b9f43fa5ce484ffd6c454c61838f997afc68062b6b6c51176c02197285",
+      "chunks": 130,
       "title": "Monitoring",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to configure OpenTelemetry in Claude Code to monitor usage, costs, and tool activity."
     },
     "https://code.claude.com/docs/en/network-config.md": {
-      "sha256": "1b93df69ac7075eed7f858458e04098578d7f891c14e0f0abd5f0fe50157326c",
+      "sha256": "8b5cc0287abc654c0631fda279dee0a9d2394e6031dcfc9d4d127f17ee9ba34e",
       "chunks": 28,
       "title": "Enterprise network configuration",
       "status": "indexed",
@@ -1082,8 +1106,8 @@
       "summary": "An introductory guide to Claude Code that describes its available surfaces and links users to setup instructions."
     },
     "https://code.claude.com/docs/en/permission-modes.md": {
-      "sha256": "edd5062301c6fc11c64fd4ed895368da9e6e80d9bbf492fa8b9d6e3b9486ac78",
-      "chunks": 71,
+      "sha256": "5149c1f46dd7f959369ea180f434a6fb68abd598b14d9206e10940a42eeef8c8",
+      "chunks": 72,
       "title": "Choose a permission mode",
       "status": "indexed",
       "reason": "",
@@ -1170,7 +1194,7 @@
       "summary": "Explains how plugin authors declare plugin dependencies and version constraints, and how marketplaces tag releases for dependency resolution."
     },
     "https://code.claude.com/docs/en/plugins/host-marketplace.md": {
-      "sha256": "a94d64731188a59b756c8bcf1d3936291e324bafc5f8cb41a5eded85ee57470c",
+      "sha256": "e0ce69bb68adfae7621da88221c5459a0ec1c95bfa7e85b72fbced89a3de7cdd",
       "chunks": 33,
       "title": "Host and maintain a marketplace",
       "status": "indexed",
@@ -1202,7 +1226,7 @@
       "summary": "A technical reference for plugin.json fields, component paths, user configuration, channels, and environment variables."
     },
     "https://code.claude.com/docs/en/plugins/marketplace-reference.md": {
-      "sha256": "24aeb7dd4f5d2bbd925ccd7f4d30761be4cb296fff6fd53767aa594f907bf96e",
+      "sha256": "13b8791be1a8d9ed4beff594909d82b09a0b7db09fbfa237eaf016388000beb7",
       "chunks": 42,
       "title": "Marketplace reference",
       "status": "indexed",
@@ -1266,7 +1290,7 @@
       "summary": "A how-to guide for drawing custom interfaces in Claude Code mods and handling their state and input."
     },
     "https://code.claude.com/docs/en/plugins/mods/overview.md": {
-      "sha256": "4aff3e4dec7d22deaa84bf3cc361f8c4311255f49a3da682a39ea568a995b9fe",
+      "sha256": "235ec9abb5b3b23ec4906bc2b7abf5a6ef342e959746ead7175a0394460fac49",
       "chunks": 21,
       "title": "Mods overview",
       "status": "indexed",
@@ -1298,7 +1322,7 @@
       "summary": "Troubleshooting guide for diagnosing why Claude Code mods fail to load or run."
     },
     "https://code.claude.com/docs/en/plugins/org.md": {
-      "sha256": "9564e010245a507f9e2b18c05cf1d430c08c226cd8e359802f5bf6e92e7532d6",
+      "sha256": "29aeb6c5714841b74397a84e426a4fd3a90bf463bcda9a34c938466350a066da",
       "chunks": 38,
       "title": "Manage Claude Code plugins for your organization",
       "status": "indexed",
@@ -1330,7 +1354,7 @@
       "summary": "Explains how marketplace operators configure plugin relevance signals and administrators allowlist marketplaces so Claude Code can recommend plugins."
     },
     "https://code.claude.com/docs/en/plugins/security.md": {
-      "sha256": "0cab5b954ba20d4cd170883719b3a43952442c8a7153f05aec8740c0eedbd0ab",
+      "sha256": "27ab9240933e749c352d1b6eae83c4d31c9ab1338996cfad6270df494086555e",
       "chunks": 14,
       "title": "Plugin security and trust",
       "status": "indexed",
@@ -1386,7 +1410,7 @@
       "summary": "An overview of PR Steward, which uses cloud sessions to address failing checks, merge conflicts, and review feedback on GitHub pull requests."
     },
     "https://code.claude.com/docs/en/prompt-caching.md": {
-      "sha256": "dbd78a432b9fdd215c6dbfb456224672f8bb7fdfacfa030eef24d4a18c808bd8",
+      "sha256": "c4c37f7e9d95fe22cdd5aa52848efa1ab36e023140969087072945a93ab78e38",
       "chunks": 39,
       "title": "How Claude Code uses prompt caching",
       "status": "indexed",
@@ -1410,15 +1434,15 @@
       "summary": "A hands-on guide to installing Claude Code, signing in, and using the terminal CLI for common development tasks."
     },
     "https://code.claude.com/docs/en/remote-control.md": {
-      "sha256": "cc8aea18700ab962bc7ae601c7119fa9abd5dcd65e2e6c45d97f8766da210c90",
-      "chunks": 50,
+      "sha256": "9b772ae6448d89f2e4b7c6f07580301a6bfa71f87b7f732ec245bea9190a33dd",
+      "chunks": 52,
       "title": "Continue local sessions from any device with Remote Control",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to start and use Remote Control to access a locally running Claude Code session from a browser or mobile device."
     },
     "https://code.claude.com/docs/en/routines.md": {
-      "sha256": "5d2918b4d4fb35dadf02ff3c014aec6687c77b32db51cac06c9bcb84de9a3ed6",
+      "sha256": "77336cda99b7dbdb2d7d0d357a658031e3a1dd4056096887ab8ab424d44c9aff",
       "chunks": 37,
       "title": "Automate work with scheduled tasks",
       "status": "indexed",
@@ -1434,7 +1458,7 @@
       "summary": "Explains how administrators can require Bash sandboxing through managed settings and prepare computers to enforce the policy."
     },
     "https://code.claude.com/docs/en/sandbox-environments.md": {
-      "sha256": "f2cfa6ad3085ae0fb2cdf4bfb3566503574524e21c6f048c0011414e4f6b85c4",
+      "sha256": "7bb2b5616f058a1986ccd54d228260a7b6d929e1b4874b0297380b5631663744",
       "chunks": 16,
       "title": "Choose a sandbox environment",
       "status": "indexed",
@@ -1482,7 +1506,7 @@
       "summary": "Explains how to schedule recurring prompts and one-time reminders in a Claude Code session."
     },
     "https://code.claude.com/docs/en/security-guidance.md": {
-      "sha256": "b47b2f30a48a680569d08e75d4a31ca53097bbae97454e2c8d45dd7a784c5a0b",
+      "sha256": "7ef11aab0a4d4d3fa99124b799244337d3b74a604b0f37c901f3e5e103afa294",
       "chunks": 20,
       "title": "Catch security issues as Claude writes code",
       "status": "indexed",
@@ -1498,15 +1522,15 @@
       "summary": "Explains Claude Code’s security safeguards, permission-based controls, and safe-usage practices."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-configuration.md": {
-      "sha256": "0073d81120066d885c5a0eca498a65937d76a2cf8e615f820812b9f0b597455e",
-      "chunks": 63,
+      "sha256": "e85497c6b7a10a7fffbb6f8b58dad5d48c67231d50e71959d5ee1e81c9ef5466",
+      "chunks": 64,
       "title": "Customize sessions in self-hosted environments",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to customize self-hosted environment sessions with wrapper scripts, lifecycle hooks, credentials, and runner spawning."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-deploy.md": {
-      "sha256": "ebe51819d54732d0338f0ad718e348b934a7cd77aa60e3fa3f6a5330c89a04bf",
+      "sha256": "e2995ee3a6521b173602dc2ab4ecafac325c37dcaf4e9ca9ac39d1e3431723dd",
       "chunks": 83,
       "title": "Deploy self-hosted environments to production",
       "status": "indexed",
@@ -1530,7 +1554,7 @@
       "summary": "A quickstart that explains how to create a self-hosted environment, start a runner, and route a Claude Code session to it."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-reference.md": {
-      "sha256": "9d8bffff46415e5017bed9271f9d2a1c1a3789efb1c0d2192410fad3aaeda85e",
+      "sha256": "3234b5d21936d564d0191a974dd937f6eed98ecc94b14dab2eae475a528e4280",
       "chunks": 40,
       "title": "Self-hosted environments reference",
       "status": "indexed",
@@ -1578,15 +1602,15 @@
       "summary": "Provides copyable example settings files for personal, team, and organization-wide Claude Code configuration."
     },
     "https://code.claude.com/docs/en/settings-reference.md": {
-      "sha256": "27ac37c1dea2a88e63495f976347413f2d83cb5f59d8f268fba9dbe8fa480fb2",
-      "chunks": 358,
+      "sha256": "85956d424c7e61e9247f23d4ff94c3e1e56095c7e144b2131817e1e74f3b316c",
+      "chunks": 359,
       "title": "All settings",
       "status": "indexed",
       "reason": "",
       "summary": "A comprehensive reference for Claude Code settings.json keys, including their locations, types, defaults, and examples."
     },
     "https://code.claude.com/docs/en/settings.md": {
-      "sha256": "ee99b482f11e4f63b0e108b60da2d97f9b2f5b82c9b819e67fc288b02980bdbe",
+      "sha256": "1f729abfa9c2fbe44fe04acb200b8254223f339f81abf772a890889f4b23bb9a",
       "chunks": 38,
       "title": "Settings files and precedence",
       "status": "indexed",
@@ -1594,8 +1618,8 @@
       "summary": "Explains Claude Code settings files, scopes, and precedence when the same key is set in multiple places."
     },
     "https://code.claude.com/docs/en/setup.md": {
-      "sha256": "9848c776b660d8ef45de1e4d2b1037342d9e4244a93e09cad14ca63eba80dcb4",
-      "chunks": 37,
+      "sha256": "80a879caaf049c29f5a6607cdac3e8e9342b5dc6df4b77cd56d7bafc7cf3c8a0",
+      "chunks": 38,
       "title": "Advanced setup",
       "status": "indexed",
       "reason": "",
@@ -1626,7 +1650,7 @@
       "summary": "Explains how to use Claude Code’s `/ship` and `/steward` commands to open or monitor pull requests and address feedback and failing checks."
     },
     "https://code.claude.com/docs/en/skills.md": {
-      "sha256": "44fd4520ecd9ecdfd03dfd58a1ca13aa4a6b725c2b34af764cf3413fb2ddcc20",
+      "sha256": "3a31b5374f67bec7dfec48942d796b7e09b5474a3ec5284085ec16d831433e69",
       "chunks": 75,
       "title": "Extend Claude with skills",
       "status": "indexed",
@@ -1634,7 +1658,7 @@
       "summary": "Explains how to create, manage, and invoke skills in Claude Code."
     },
     "https://code.claude.com/docs/en/statusline.md": {
-      "sha256": "8f3867370a2504dbe23c6f092c7cfff8b9b2b09c7bc4ac492b5cee23dbf25df6",
+      "sha256": "dcc1ab6c18742d4971d0edd171c9cbc3e9058679b341615d23e4c8da5bbca2ca",
       "chunks": 48,
       "title": "Customize your status line",
       "status": "indexed",
@@ -1642,7 +1666,7 @@
       "summary": "Explains how to configure a custom Claude Code status line, including the session data it receives and examples of what it can display."
     },
     "https://code.claude.com/docs/en/sub-agents.md": {
-      "sha256": "acead1e2be9804bacb6bed212e1f3fe2b98c59f94e55cb09bd062a1b53e977c0",
+      "sha256": "b96a970d564199399b103dfa1642aa2f2d258ea0f785440e05cb476429af8d6e",
       "chunks": 77,
       "title": "Create custom subagents",
       "status": "indexed",
@@ -1650,7 +1674,7 @@
       "summary": "Explains how to create and use custom Claude Code subagents, including their workflows, context, tools, and permissions."
     },
     "https://code.claude.com/docs/en/terminal-config.md": {
-      "sha256": "c73e3659a1ce90450c205ac13d9aaaf0af8d9135a4a32a273f15aca5cb346285",
+      "sha256": "9a276deb049e6168a794326580f5f0333dd1bfb3b4f8c0e0063c2255bee0f561",
       "chunks": 21,
       "title": "Configure your terminal for Claude Code",
       "status": "indexed",
@@ -1658,7 +1682,7 @@
       "summary": "Explains how to configure terminal behavior and settings for Claude Code, including multiline input, notifications, tmux, rendering, and Vim keybindings."
     },
     "https://code.claude.com/docs/en/tools-reference.md": {
-      "sha256": "a0b0183f294b92f87b3d03df5cdf4c3900e6ab23351732274706976449c9363d",
+      "sha256": "3657a16d31c99c142e11d8a0bbbeaa58e11757ecb1f317958ce037451c84c22f",
       "chunks": 79,
       "title": "Tools reference",
       "status": "indexed",
@@ -1666,7 +1690,7 @@
       "summary": "A reference to Claude Code’s built-in tools, their behavior, and permission requirements."
     },
     "https://code.claude.com/docs/en/troubleshoot-install.md": {
-      "sha256": "19d23f02e06abc9322bd27aa918c8ba8ddbaf366ff922405198c256b08f3c0ca",
+      "sha256": "4d82f49970229f45a07b2e9fe9938aeabfb5ca0316c270a0825f970d51939725",
       "chunks": 67,
       "title": "Troubleshoot installation and login",
       "status": "indexed",
@@ -1674,7 +1698,7 @@
       "summary": "Troubleshooting guide for installation, PATH, permissions, network, and login errors in Claude Code."
     },
     "https://code.claude.com/docs/en/troubleshooting.md": {
-      "sha256": "2293484d63e3ab9ed7395628639733451eef1a9877bf2e92aa4e4a3f85e478de",
+      "sha256": "0ab94677a6d7ec35becd18e5bc6e800906171f2dc957509643a03fc7d41b2c6d",
       "chunks": 18,
       "title": "Troubleshooting",
       "status": "indexed",
@@ -1682,7 +1706,7 @@
       "summary": "A troubleshooting guide for diagnosing performance, stability, search, and other Claude Code issues."
     },
     "https://code.claude.com/docs/en/ultrareview.md": {
-      "sha256": "937210d956a7b2f88bdadb61d24134e4ad41aa28ae99db5223f4b7fc1130e204",
+      "sha256": "423aed67ff6983fc903b009ed4c27d12fba52e34f5735e8b76a4349dfd571e96",
       "chunks": 15,
       "title": "Find bugs with ultrareview",
       "status": "indexed",
@@ -1698,7 +1722,7 @@
       "summary": "Explains how to enable and use voice dictation in the Claude Code CLI, including requirements and recording modes."
     },
     "https://code.claude.com/docs/en/vs-code-guide.md": {
-      "sha256": "80b35eea16ebc2ac91449dd4bc34704ca3e5152d3f5b4f347284f092aae50c4c",
+      "sha256": "a178f5fcd489c7d11316e1458498884ec6e696022c2ebaf9489e711e830778c9",
       "chunks": 38,
       "title": "Use the VS Code extension",
       "status": "indexed",
@@ -1706,8 +1730,8 @@
       "summary": "A user guide explaining how to use Claude’s VS Code extension, including chat, sessions, edit review, and tool connections."
     },
     "https://code.claude.com/docs/en/vs-code-settings.md": {
-      "sha256": "def5108aea8d12223371a3d5e0ceacb67c1aa07950aba4a2b339de21314a698a",
-      "chunks": 39,
+      "sha256": "bd8ea436b86bad5475768cc73860cc9f15632021d649250250d0af3ab204bec8",
+      "chunks": 40,
       "title": "VS Code extension settings and shortcuts",
       "status": "indexed",
       "reason": "",
@@ -1746,7 +1770,7 @@
       "summary": "Explains how to use dynamic workflows to orchestrate subagents for large or complex tasks."
     },
     "https://code.claude.com/docs/en/worktrees.md": {
-      "sha256": "3cd22fe76ae6d45e9ad03f7973a87fff44333f1e025371501f569a1f7682af17",
+      "sha256": "c1718ee94379015ad1de8a861ebb0689e3d2302c121fc587076e51a0b11e80bd",
       "chunks": 37,
       "title": "Run parallel sessions with worktrees",
       "status": "indexed",
@@ -3514,12 +3538,20 @@
       "summary": "Reference page describing legacy Grok Build plans, prices, and how they compare with current subscription tiers."
     },
     "https://docs.grok.com/build/agents-window/account/teams/admin-api.md": {
-      "sha256": "f0f73c7d639d0eb02e5f8a84a0d1034b0b3e02e8ff0c8e9303f9f1896e8c0f0b",
+      "sha256": "d4420423497d02eed220fcbf206abc44bbfbadc661d6e5e46f091851a1231f85",
       "chunks": 0,
-      "title": "Admin API",
+      "title": "APIs — Admin API",
       "status": "quarantined",
-      "reason": "possible concatenation: 147 chunks",
-      "summary": "Reference documentation for the team Admin API endpoints and their response fields."
+      "reason": "possible concatenation: 153 chunks",
+      "summary": "Reference documentation for the team Admin API, including endpoints and response fields for accessing team data."
+    },
+    "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md": {
+      "sha256": "890a2dbe2ff3974fcbdaf2e0ff9987244f3fbe39d9d6c6af1cdab446f88e5c0e",
+      "chunks": 10,
+      "title": "Teams — Agentic settings",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how admins enable and use Cloud Agents to view and update team settings with approval."
     },
     "https://docs.grok.com/build/agents-window/account/teams/ai-code-tracking-api.md": {
       "sha256": "f7e6ed6a17d871a12d37cedafa50aeb8a8bdff614e41469afbc04891d6cd54ad",
@@ -3546,7 +3578,7 @@
       "summary": "Explains how team admins and members access, filter, download, and use Grok Build usage analytics."
     },
     "https://docs.grok.com/build/agents-window/account/teams/dashboard.md": {
-      "sha256": "e8b996f91e116e700716bdbaea564a95aa789f03c5fc194d22a4f8458fb7bf3d",
+      "sha256": "5429c4fd310b7d8be104eef8edb08b07d673b910c185bce726b77a2b1a14a958",
       "chunks": 16,
       "title": "Teams — Dashboard",
       "status": "indexed",
@@ -3554,9 +3586,9 @@
       "summary": "Explains how to view team activity and configure team-wide billing, privacy, model routing, and marketplace settings."
     },
     "https://docs.grok.com/build/agents-window/account/teams/members.md": {
-      "sha256": "cdac8f1b0736a0992cbb8a6e716a87f3f9b6be7578376e84e370d4882110b33f",
+      "sha256": "bbaba8887af56e13769df5d6ca3e0723aa96746625bf31463d602fee9b1354d3",
       "chunks": 17,
-      "title": "Teams — Members, roles, and seat types",
+      "title": "Teams — Members, roles and seats",
       "status": "indexed",
       "reason": "",
       "summary": "Explains Grok Build Teams member roles, permissions, and paid seat tiers."
@@ -4082,12 +4114,12 @@
       "summary": "This page is an overview that lists and links to Grok Build’s separate APIs rather than documenting their use."
     },
     "https://docs.grok.com/build/agents-window/api/origin.md": {
-      "sha256": "94c830518032637675dd10ca1f7479c94b336c7be404bf92c070bf4c80ba00cf",
+      "sha256": "33fe8ae1fd6d9ed1ed910e544b9ec183c54b0127cad33eae43b76be4f5381139",
       "chunks": 0,
-      "title": "API — Origin API",
+      "title": "APIs — Origin API",
       "status": "quarantined",
-      "reason": "possible concatenation: 649 chunks",
-      "summary": "Reference for Origin’s REST API, including authentication, repository operations, and webhook conventions."
+      "reason": "possible concatenation: 623 chunks",
+      "summary": "Reference documentation for Origin’s REST API, including authentication, repository operations, and webhook conventions."
     },
     "https://docs.grok.com/build/agents-window/api/origin/acting-as-users.md": {
       "sha256": "f77474b16d1676ca06e8b2179c0e6b8ee6c1a45bf6190589f028638f34fe0740",
@@ -4289,6 +4321,14 @@
       "reason": "",
       "summary": "Introduces the Grok Build iOS app and explains how to install it, sign in, choose a repository, and start using cloud agents."
     },
+    "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md": {
+      "sha256": "738bb80747ed58b95242d8aa258ab59cf39af543af45cd99601d88b3d25416b9",
+      "chunks": 10,
+      "title": "Cloud Agents — Environment setup — Nested virtualization",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains when and how to enable nested virtualization for Cloud Agent environments."
+    },
     "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity.md": {
       "sha256": "ac13216612282579a71b7ebc5e25fadbd6e4350f3bcb0b591dbfaa4b2d3092c8",
       "chunks": 23,
@@ -4386,8 +4426,8 @@
       "summary": "Explains how workspace admins manage Cloud Agent environments, builds, and default settings."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/setup.md": {
-      "sha256": "93dc8aef8bebcf999437159382d98e59a8469575b27500c52abb0224e7847c7f",
-      "chunks": 30,
+      "sha256": "d969307e0e4d4088b566d52e786a5e7426ca885e24b07121798b5a0b67be07b5",
+      "chunks": 31,
       "title": "Cloud Agents — Environment setup",
       "status": "indexed",
       "reason": "",
@@ -4402,9 +4442,9 @@
       "summary": "Explains how to configure Tailscale or Cloudflare Tunnel so Cloud Agents can access private network services."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/windows.md": {
-      "sha256": "dd4bffa320efceea253e777101f22891f5623fe541538675e29cd7618eb1e1a8",
+      "sha256": "cc6271433f54cbd8b7815ce262046885009ebb63f5dabf12ccbc2fee21d50bc3",
       "chunks": 16,
-      "title": "Cloud Agents — Cloud environments — Windows Cloud Agents",
+      "title": "Cloud Agents — Environment setup — Windows Cloud Agents",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to configure Windows Cloud Agent environments and use isolated Windows virtual machines."
@@ -4458,9 +4498,9 @@
       "summary": "This is an enterprise navigation page that groups links to separate Agents Window setup and administration guides."
     },
     "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring.md": {
-      "sha256": "61ab713d46550fc083ffd47c51449eabcc0f444f9261bc741bbb79c247f861b3",
+      "sha256": "4025600cc027e23a6d3bc0ae69157cd1841cc5959061a2409a72036f75382e60",
       "chunks": 34,
-      "title": "Enterprise — Compliance & monitoring",
+      "title": "Security and compliance — Compliance and monitoring",
       "status": "indexed",
       "reason": "",
       "summary": "Explains enterprise audit logs, including what they record, omit, and how events are formatted."
@@ -4472,6 +4512,14 @@
       "status": "quarantined",
       "reason": "model: other",
       "summary": "A cross-surface index pointing to where enterprise controls are documented for the Agents Window and Grok Build TUI."
+    },
+    "https://docs.grok.com/build/agents-window/enterprise/custom-roles.md": {
+      "sha256": "7f102c9198fe331719715ed87b2b7631d65da253e7cc7089dc38fd6f797f9860",
+      "chunks": 16,
+      "title": "Enterprise — Custom roles",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how organization admins create and manage custom roles and how teams assign them."
     },
     "https://docs.grok.com/build/agents-window/enterprise/deployment-patterns.md": {
       "sha256": "303ea32dd72263c8da3d6290ce29042dbcdb1848def63e367c946edb57086ffe",
@@ -4490,9 +4538,9 @@
       "summary": "Explains which processes and paths to exclude from endpoint security software so the application can start and run reliably."
     },
     "https://docs.grok.com/build/agents-window/enterprise/identity-and-access-management.md": {
-      "sha256": "b9c1d426346feb8d04bb9e67989f35c1303122a418585540646e23335d8a83c4",
+      "sha256": "5aa0e0f659a65b7f670d7f72be8c5e8478e46041a60d09b614875346bc4d0340",
       "chunks": 11,
-      "title": "Enterprise — Identity & access",
+      "title": "Access and identity — Identity and access",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to configure enterprise authentication, user provisioning, device policies, and roles for Grok Build."
@@ -4546,7 +4594,7 @@
       "summary": "Explains how to create and manage organization groups in Grok Build Enterprise, including SCIM syncing and team membership controls."
     },
     "https://docs.grok.com/build/agents-window/enterprise/organizations.md": {
-      "sha256": "6e1e4e345709696b846e404a048bf8c4d58b4af95e811553f1a72039df5ccad7",
+      "sha256": "5e03850378a0c9d03b172639f4367c2a8f475ac78885a88a7ee5ff9545e40fa0",
       "chunks": 13,
       "title": "Enterprise — Organizations",
       "status": "indexed",
@@ -5842,7 +5890,7 @@
       "summary": "Explains how to clone Origin repositories over HTTPS or SSH and verify Origin’s SSH host key fingerprints."
     },
     "https://docs.grok.com/build/agents-window/origin/gt-cli.md": {
-      "sha256": "551d5463d2169e8545e2d7539e63912ddbb3eb440e2858971a08e0f89872904e",
+      "sha256": "9720006ce73f5aa9d4ba5a664d281af43f5b689d4f26c087d562093827568bea",
       "chunks": 14,
       "title": "Origin — gt CLI",
       "status": "indexed",
@@ -5874,8 +5922,8 @@
       "summary": "Explains repository and team settings for Origin, including access, collaborators, sync status, and available settings tabs."
     },
     "https://docs.grok.com/build/agents-window/plugins.md": {
-      "sha256": "2b1bc8626f208c7c462cf3f2699e644f3137f07e11977b9d5991329da48cd64a",
-      "chunks": 29,
+      "sha256": "b30ae77df3ae83a38a2f5b72038134dc5e84ac8c27122095488609efa3494ff0",
+      "chunks": 30,
       "title": "Customize — Plugins",
       "status": "indexed",
       "reason": "",
@@ -5986,9 +6034,9 @@
       "summary": "Explains how to configure Security Review agents and describes supported source control providers and review behavior."
     },
     "https://docs.grok.com/build/agents-window/security.md": {
-      "sha256": "fc3cd472a83c1c75848797ac67333807e54168d5d822e177d723e64f279885f8",
+      "sha256": "4c5fd459b2b0f8bb9c448f39f5d8775866c78ac66fef581b6789157219575058",
       "chunks": 11,
-      "title": "Security",
+      "title": "Access and identity — Security overview",
       "status": "indexed",
       "reason": "",
       "summary": "An overview of Grok Build’s security controls, including identity, credentials, sessions, and network access."
@@ -6002,9 +6050,9 @@
       "summary": "Explains API key and service token owners, permissions, and security practices for Grok Build."
     },
     "https://docs.grok.com/build/agents-window/security/network-controls.md": {
-      "sha256": "f2ceb4b5272bf2bbfb26c0d2869f7991c90d99813a8045804f2980d60a8ab272",
+      "sha256": "08d0a08139c5d294c1b98a2015f9ffbec40685d45b388d44b4dad7b54d95a963",
       "chunks": 15,
-      "title": "Security — Network controls",
+      "title": "Access and identity — Network controls",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to configure the IP allowlist and outbound network access controls for Grok Build teams."
@@ -6138,9 +6186,9 @@
       "summary": "Explains prerequisites and steps for sending an open terminal session to a cloud agent."
     },
     "https://docs.grok.com/build/features/dashboard.md": {
-      "sha256": "6fa240ee465f60be52dac571b371c6cbd84fdade1bcfb7e0e3cc9f1dda662903",
+      "sha256": "2dc0ed0baee3015bbc2070ab35709d7550d6c8304ce4d59cd5808869db7272a4",
       "chunks": 4,
-      "title": "Use the Terminal UI — Agent dashboard",
+      "title": "Everyday use — Agent dashboard",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to open and use the agent dashboard, including session management, keyboard shortcuts, and persistent settings."
@@ -6770,25 +6818,25 @@
       "summary": "An FAQ explaining how to create and manage accounts used for API access, including sign-in methods and MFA recovery."
     },
     "https://docs.grok.com/developers/faq/billing.md": {
-      "sha256": "94bdb3eb61fa516bbba404a1abb547e08dcbc690bdef13eb03f1edf83c13e05f",
+      "sha256": "e9f3ce064b0c4af4ef5418ab94f37ab0683a65e7774e72687ec85a493dd264b9",
       "chunks": 0,
       "title": "Account and help — FAQ — Billing",
       "status": "quarantined",
       "reason": "model: other",
-      "summary": "An account-billing FAQ about payment methods, charges, and invoices, rather than coding or product configuration."
+      "summary": "This FAQ answers account billing and payment questions rather than documenting product usage, configuration, or APIs."
     },
     "https://docs.grok.com/developers/faq/general.md": {
-      "sha256": "dff1acc0f61f40f5e48b34d4ab2e00ddd020e358c7c658fcfa1040d2d6b162d3",
+      "sha256": "106de19fead04c849124b6ab5cec2550b96f85338f613ccfccc7c239bab0fc6f",
       "chunks": 0,
-      "title": "FAQ — General",
+      "title": "Account and help — FAQ",
       "status": "quarantined",
       "reason": "model: other",
-      "summary": "This general FAQ mainly covers sales, legal resources, and unrelated notices rather than practical API guidance."
+      "summary": "A general customer FAQ covering sales, legal resources, and a brief pointer to live-data search tools rather than substantive product guidance."
     },
     "https://docs.grok.com/developers/faq/security.md": {
-      "sha256": "400878221d8ceda2e129f55aaef2ac06bbe2911bcb74c235f8a5ae6e559aaa56",
+      "sha256": "68bfc2ab7d0a04dc16f29d88e967a3592b8829820c5cc765e2c994c2495b5071",
       "chunks": 16,
-      "title": "FAQ",
+      "title": "Account and help — FAQ — Data and privacy",
       "status": "indexed",
       "reason": "",
       "summary": "A security FAQ explaining data retention, zero data retention, and how to send safety identifiers with API requests."
@@ -6850,9 +6898,9 @@
       "summary": "Explains how to create, configure, and revoke public URLs for files stored through the Files API."
     },
     "https://docs.grok.com/developers/grok-4-7.md": {
-      "sha256": "b4c45004632760151e811e747e19050d2d17bda6b4120786f3896fd879039a8a",
+      "sha256": "886d39b104ff49b445ccdb12cf56a73ea826de683d592c906dc6048efe4c28cb",
       "chunks": 8,
-      "title": "Get Started — Grok 4.7",
+      "title": "Get started — Grok 4.7",
       "status": "indexed",
       "reason": "",
       "summary": "This page explains how to call the Grok 4.7 model through the API with SDK and curl examples."
@@ -6898,7 +6946,7 @@
       "summary": "Explains how to create and use short-lived ephemeral tokens to authenticate browser and mobile clients with the Speech to Speech API."
     },
     "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md": {
-      "sha256": "aa2343787d27ed6a5cc60ef143f2e8b23178828f2f9ff5c15f0f7cabb2d522ae",
+      "sha256": "7cb50c7acf0e2195eb1e1dd3435a04fb0a50f57fc20f3e238a0a0460c17e766c",
       "chunks": 65,
       "title": "Voice — Speech to speech",
       "status": "indexed",
@@ -6922,17 +6970,17 @@
       "summary": "Explains how to configure SIP phone calls and handle incoming-call webhooks for the Speech to Speech API."
     },
     "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text.md": {
-      "sha256": "f2924e77d3a6d7d4f67ae098c45eb99589d0d44d43908742ecf4519ec14477a6",
+      "sha256": "3d981605727275634505a9462a5c35a4efd29cc505805617b16cbdb02c4f992b",
       "chunks": 33,
-      "title": "Voice — Speech to Text",
+      "title": "Voice — Speech to text",
       "status": "indexed",
       "reason": "",
       "summary": "This page documents how to transcribe audio using the speech-to-text API, including file uploads, streaming, and supported transcription features."
     },
     "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech.md": {
-      "sha256": "d70a90104d3634571464925041a4914273c93a701d25236d303c7725b5ad04a1",
+      "sha256": "38fbdafcf5449f6630515c04c5f1b846d6a55918fb68dce2a6086c9a2f1fb037",
       "chunks": 53,
-      "title": "Voice — Text to Speech",
+      "title": "Voice — Text to speech",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to generate speech with the Text to Speech API, including request examples and audio output options."
@@ -6954,25 +7002,25 @@
       "summary": "Explains how to attach public or uploaded files to chat conversations and use them for document search."
     },
     "https://docs.grok.com/developers/model-capabilities/images/editing.md": {
-      "sha256": "e5632a5778dd8742b3268d2d3187817ce36b850157ea56634ad1d23287395357",
+      "sha256": "16b39cec83ed788a5aeee6794a32c06595ad3a0ce776ee52b98a18fa5622cf6c",
       "chunks": 5,
-      "title": "Image & Video — Image Editing",
+      "title": "Images and video — Image editing",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to edit an existing image with the Grok API, including SDK and direct HTTP examples."
     },
     "https://docs.grok.com/developers/model-capabilities/images/generation.md": {
-      "sha256": "75fb69e007192bf5434fcefcf0f74fc9034e88a7c46537840fa608bc8ab75605",
+      "sha256": "da803cacd9826b7ae4e11199bd73a3ce695e56cb8e81a3d3467999ba6b0a0f22",
       "chunks": 12,
-      "title": "Image & Video — Image Generation",
+      "title": "Images and video — Image generation",
       "status": "indexed",
       "reason": "",
       "summary": "This page explains how to generate images with Grok models using API examples and supported generation controls."
     },
     "https://docs.grok.com/developers/model-capabilities/images/multi-image-editing.md": {
-      "sha256": "0b409106dd87094d09225a0f32fc50c89ea8dcfae5f946d4d038bd36b26bf1af",
+      "sha256": "bc35844335c935e541af7c2870d88d3bfcef31a8597e85fac91ceda61fe06cf0",
       "chunks": 3,
-      "title": "Image & Video — Multi-Image Editing",
+      "title": "Images and video — Multi-image editing",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to edit an image using up to five source images and configure the output aspect ratio."
@@ -7090,33 +7138,33 @@
       "summary": "Explains how to request structured outputs and which JSON Schema features the API supports."
     },
     "https://docs.grok.com/developers/model-capabilities/video/editing.md": {
-      "sha256": "c99906e30270f0185d0ff1dddb6725c620f299065a5b064e74433fb750cbf391",
+      "sha256": "a3c69a78fba6b2412fde53910bbb9fbd5448bd0be2aa72d4ad54a9e333c1ab9a",
       "chunks": 4,
-      "title": "Image & Video — Video Editing",
+      "title": "Images and video — Video editing",
       "status": "indexed",
       "reason": "",
       "summary": "Explains video editing capabilities, input requirements, and how to submit edit requests through the Vercel AI SDK."
     },
     "https://docs.grok.com/developers/model-capabilities/video/extension.md": {
-      "sha256": "84406053228137c1e7fc49b12628dd7ef80def24dce9a9c7b83f50a710420a27",
+      "sha256": "c2147dc12fd1be2b6a94de2fc4c4824bf12149df6be5e076e5b28bf79bd2ccc1",
       "chunks": 4,
-      "title": "Image & Video — Video Extension",
+      "title": "Images and video — Video extension",
       "status": "indexed",
       "reason": "",
       "summary": "Reference documentation explains how to extend an existing video with Grok Imagine Video, including input requirements, duration settings, and an example."
     },
     "https://docs.grok.com/developers/model-capabilities/video/generation.md": {
-      "sha256": "506515ec19cb6e660a4593f8cc9ae95af6f6f5fb2733527c0a57d56dfbe45f4b",
+      "sha256": "af2ecccedb16310397e5ca5b60afb9c954e605f0dc5340fbe44d9a736f45adf0",
       "chunks": 23,
-      "title": "Image & Video — Video Generation",
+      "title": "Images and video — Video generation",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to generate videos with Grok models, including API usage and configurable duration, aspect ratio, and resolution."
     },
     "https://docs.grok.com/developers/model-capabilities/video/image-to-video.md": {
-      "sha256": "a22029281aff7bbcad41ca5617455f9e3ff6a1241e1a6854d348cfa632687c4d",
+      "sha256": "55af0ba3e1d03593b5f42e069f0d19b1352fc80953e4d571740d46bc01f4a58d",
       "chunks": 3,
-      "title": "Image & Video — Image-to-Video",
+      "title": "Images and video — Image to video",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to generate a video from a source image, including supported image inputs and model capabilities."
@@ -7130,9 +7178,9 @@
       "summary": "An overview comparing Grok video models, their capabilities, and their generation workflows."
     },
     "https://docs.grok.com/developers/model-capabilities/video/reference-to-video.md": {
-      "sha256": "87d9963bc12b2c32b97466fb527f6b4d5a9734c9da3f900d999d6a6107059e24",
+      "sha256": "3942a7a8eded941e3ea723c128bd5031d82d99b833b514336783439ea8de9422",
       "chunks": 11,
-      "title": "Image & Video — Reference-to-Video",
+      "title": "Images and video — Reference to video",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to generate videos guided by reference images or voices, including supported inputs, limits, and options."
@@ -7162,9 +7210,9 @@
       "summary": "A quickstart guide covering account setup, API key creation, SDK installation, and making a first Grok API request."
     },
     "https://docs.grok.com/developers/rate-limits.md": {
-      "sha256": "73fe3c1a6fc1f656f9e0d0be6932d273419248d99ae8b1e6a56668de29f67b5d",
-      "chunks": 7,
-      "title": "Advanced API Usage",
+      "sha256": "e23226a395604ddd5e4a06746b131938420a1e1a10f39631384af71b2cc74f18",
+      "chunks": 8,
+      "title": "Run in production — Rate limits",
       "status": "indexed",
       "reason": "",
       "summary": "Explains Grok API rate-limit tiers and per-model request and token limits."
@@ -7506,17 +7554,25 @@
       "summary": "Explains how to use the X Search tool in Grok, including SDK support, example code, and pricing."
     },
     "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md": {
-      "sha256": "85a0345c76bd459df63fa5a995c62a4b5061103f5aeb1443c576fd7d61d20a29",
+      "sha256": "69f91ce143f982bfdbc9b890b7dabf383d23b66c312d87fb310f7774fc48b3bf",
       "chunks": 0,
-      "title": "Use Grok Bot — Approvals and privacy",
+      "title": "Work with your Bot — Approvals and privacy",
       "status": "quarantined",
       "reason": "probably not documentation: privacy",
-      "summary": "Explains how to set boundaries and review Grok Bot actions using approvals, with guidance on security and privacy."
+      "summary": "Explains how to set boundaries and review Grok Bot actions using approval controls."
+    },
+    "https://docs.grok.com/grok-bot/apps.md": {
+      "sha256": "a76f28424d0323e38c3f7747bc665f39831ced2fe72cded0f0e9e476ad518a7e",
+      "chunks": 12,
+      "title": "Work with your Bot — Apps",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how to ask Grok Bot to build or deploy an app, preview it, and publish it through Grok Build."
     },
     "https://docs.grok.com/grok-bot/bots.md": {
-      "sha256": "ac165f8ac716ec1bafc793eb7583e08a8df96aab6e737fdb7eaf9a9b850d076c",
+      "sha256": "31d499c751c0a1aa9bbc677bf994b08805054a11e17c586fd8c549e6c6189c06",
       "chunks": 18,
-      "title": "Use Grok Bot",
+      "title": "Work with your Bot — Create and manage Bots",
       "status": "indexed",
       "reason": "",
       "summary": "Instructions for creating and managing Grok Bots, including setting up a primary Bot."
@@ -7570,9 +7626,9 @@
       "summary": "Explains how IT teams deploy and update Grok Bot across organization devices."
     },
     "https://docs.grok.com/grok-bot/faq.md": {
-      "sha256": "9271ae875a0d4c7bd0a9a23f6c8194fb4237127734cebabaeea5d5ed1abdc9bb",
+      "sha256": "2ff18627c5682ecb15bf80043b22dc53993c3c6bee2baba627a96d1ccf06d5fc",
       "chunks": 35,
-      "title": "Reference — FAQ",
+      "title": "Reference and help — FAQ",
       "status": "indexed",
       "reason": "",
       "summary": "A Grok Bot FAQ covering its features, supported apps, background work, and computer execution settings."
@@ -7586,7 +7642,7 @@
       "summary": "Explains how to attach files to Grok Bot requests, including supported formats, size limits, and mobile sharing."
     },
     "https://docs.grok.com/grok-bot/get-started.md": {
-      "sha256": "91a23ca9f49f4b2ba44b7adcaf39950745abe078ac3ab3344a36b1ccfc422af3",
+      "sha256": "a61c47ea2d2a932d18a8631fe3a1d25f27d62e69c4fa333d770bae591a242abc",
       "chunks": 12,
       "title": "Get started — Get started",
       "status": "indexed",
@@ -7594,7 +7650,7 @@
       "summary": "A setup guide for installing Grok Bot, signing in, and starting a scheduled task."
     },
     "https://docs.grok.com/grok-bot/how-grok-bot-works.md": {
-      "sha256": "a218848cfefc49b186182ea7fa4d99338b4f90fa4fc170c83283fbe83947fc1c",
+      "sha256": "f87d57a13ded4afa1434caa4aeb4e25babb221c4a0f6926ad9ed6f2863a7fe0d",
       "chunks": 12,
       "title": "Get started — How Grok Bot works",
       "status": "indexed",
@@ -7674,12 +7730,12 @@
       "summary": "A setup guide for configuring Okta Verify and FastPass on Grok Bot computers."
     },
     "https://docs.grok.com/grok-bot/overview.md": {
-      "sha256": "60bef5056b526718e9d1f37f3b126750af1c5b856ee3f7004b0d144d38b7ad26",
+      "sha256": "11178c4cb62848d9340de229f6a4ad65e088fd5d0b852f485d1190023d8ed49c",
       "chunks": 0,
       "title": "Get started — Overview",
       "status": "quarantined",
       "reason": "model: marketing",
-      "summary": "A promotional overview of Grok Bot that highlights its capabilities and links to setup and feature pages."
+      "summary": "This introductory overview promotes Grok Bot’s capabilities and links to other product pages rather than providing practical configuration or reference guidance."
     },
     "https://docs.grok.com/grok-bot/pages.md": {
       "sha256": "19e5eb1f55a983c8fe8de0566592794f16c4022a375eab98f4493e471b05d922",
@@ -7794,9 +7850,9 @@
       "summary": "Explains how to create and use Grok Bot skills and routines to make tasks repeatable and automated."
     },
     "https://docs.grok.com/grok-bot/tag-on-x.md": {
-      "sha256": "049290f8f9a66a7b07a0992320a427e89785c99dd9499c059c84e72de6dcab2b",
+      "sha256": "57a8a85d081a922c22ac6e7b7cb06609738fcfe0a5ec7a7906889157d30cbcb9",
       "chunks": 6,
-      "title": "Use Grok Bot — Tag @bot on X",
+      "title": "Everywhere you work — Tag @bot on X",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to send tasks to your Grok Bot by tagging @bot on X and lists the access requirements."
@@ -7818,20 +7874,20 @@
       "summary": "Explains how team and enterprise admins enable and manage Grok Bot, including plan availability and admin controls."
     },
     "https://docs.grok.com/grok-bot/troubleshooting.md": {
-      "sha256": "d08c6aa37760652fb2b5cd282e27879e5afff97071086c5ed6df6433d8bff833",
+      "sha256": "24ac6b0905c4397d1580a08801f14329c45e552eb943af3980ec5c6c1455557e",
       "chunks": 29,
-      "title": "Reference — Troubleshooting",
+      "title": "Reference and help — Troubleshooting",
       "status": "indexed",
       "reason": "",
       "summary": "Troubleshooting steps for resolving Grok Bot sign-in and app issues."
     },
     "https://docs.grok.com/grok-bot/use-cases.md": {
-      "sha256": "929b9d41c914efd927ecefd68f195d1c3be3389f56c101c2813aacc08539bd61",
-      "chunks": 0,
+      "sha256": "4065deee786cc22985ae0cc7d38e7ebd535ce7792564e7e05f0d441e5971d3af",
+      "chunks": 22,
       "title": "Get started — Use cases",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "An overview of illustrative Grok Bot use cases that promotes product capabilities rather than documenting how to configure or use them."
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains practical ways to use Grok Bots with connected apps, repeated tasks, and teams of Bots."
     },
     "https://docs.grok.com/grok-bot/vault.md": {
       "sha256": "844e4d9ff98274e8d1f8ab682c4d55d0bd5e92937981b51b5285c9c760301bd6",
@@ -7842,9 +7898,9 @@
       "summary": "Explains how to store and use logins, payment cards, and contact details in Grok Bot Vault."
     },
     "https://docs.grok.com/grok/connector-management.md": {
-      "sha256": "2a71703d244d2330c224d6539cb1cb4684f99b2bb343e777a8ac87d05b517236",
+      "sha256": "edd07bc86fa715a7d5369267db6c67c66b8988017a0647418218d5951502cdd4",
       "chunks": 5,
-      "title": "Business & Enterprise — Connector Management",
+      "title": "Business and Enterprise — Connector management",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how team admins add and manage catalog connectors and custom MCP servers for Grok Business and Enterprise."
@@ -7930,17 +7986,17 @@
       "summary": "A consumer FAQ about Grok website and app subscriptions, billing, and account help rather than product documentation for developers."
     },
     "https://docs.grok.com/grok/management.md": {
-      "sha256": "3f98dc7763660acb042e9fb5dca476747e83cfe2904831d28e05a0c4c67dd619",
+      "sha256": "baffa3f3173de876e0510086bb47ece411e6da01a295a124a8b9db07cab76149",
       "chunks": 8,
-      "title": "Business & Enterprise — License & User Management",
+      "title": "Business and Enterprise — Licenses and users",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how Grok Business and Enterprise admins purchase licenses, invite users, and manage access."
     },
     "https://docs.grok.com/grok/organization.md": {
-      "sha256": "4c8c02a9891cb443c68718331d44915221394d7d22e1738c763a3cc02eb26baf",
+      "sha256": "daf18f1dc92838501f28fbeca24fae03e87fb0d39c08b050eb7c24b63717b57d",
       "chunks": 14,
-      "title": "Business & Enterprise — Organization Management",
+      "title": "Business and Enterprise — Organization management",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how Enterprise organizations manage users, teams, domains, and security controls."
@@ -7954,9 +8010,9 @@
       "summary": "This welcome page promotes Grok’s features and plans while linking to more detailed guides."
     },
     "https://docs.grok.com/grok/user-guide.md": {
-      "sha256": "4114cc2f6cb6910590718daa4794f2c7d1259c908a86654018049680fdb209fb",
+      "sha256": "aeade7c385056d8affd9cd195640c000f1962faf33ea58498048848e82909cb8",
       "chunks": 6,
-      "title": "Business & Enterprise",
+      "title": "Business and Enterprise — Business user guide",
       "status": "indexed",
       "reason": "",
       "summary": "A user guide explaining Grok Business and Enterprise workspaces, access, privacy, and sharing features."
@@ -8098,20 +8154,20 @@
       "summary": "Explains how prepaid balances and automatic top-ups work for X subscriptions and how to configure them."
     },
     "https://docs.grok.com/x-subscription/pricing.md": {
-      "sha256": "c3d6b7f6c5ab9330cb946b235a548cccf4049b3fede0a2517cffbf16a143fe7c",
+      "sha256": "66c11feded49edba5c447d88dde6ead49f21fc7456d19afe152ff0893bbd94b9",
       "chunks": 7,
-      "title": "Plans and usage",
+      "title": "Plans and usage — Pricing",
       "status": "indexed",
       "reason": "",
       "summary": "A reference page listing X Subscription plans, prices, included usage, and shared usage-pool details."
     },
     "https://docs.grok.com/x-subscription/referral-program.md": {
-      "sha256": "e46c2912ac1fc34340b4baf63a75c271a3afd810af9a70a5d94cb369acac7843",
-      "chunks": 0,
-      "title": "Grok Bot — Refer friends to Grok Bot",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This page describes eligibility and rewards for referring friends to Grok Bot."
+      "sha256": "05009933d9d7baf769709f68ec6a095fa3a2dbda241dc3365f05eef9f440d538",
+      "chunks": 20,
+      "title": "Plans — Refer friends",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Explains how to refer friends to Grok Bot, including the referral steps, rewards, and eligibility requirements."
     },
     "https://docs.grok.com/x-subscription/sign-in-domains.md": {
       "sha256": "557d333c350cc9e3b7a0d309b1000a27d044fa5ecc2fc3acf20563d5fb6d2c69",
@@ -8146,9 +8202,9 @@
       "summary": "Explains how to manage X Subscription team workspaces, seats, and member invites."
     },
     "https://docs.grok.com/x-subscription/unify-accounts.md": {
-      "sha256": "d630084eae341a2a45601726abe1d9b60bc8e5a713fa135ecfcbd5cc69339d33",
+      "sha256": "ca6e7875760d6a4b8ee59e822b98fb54813e9ca5d948da7d9fced82e81fd3024",
       "chunks": 12,
-      "title": "Get Started — How to unify accounts",
+      "title": "About the subscription — Unify your accounts",
       "status": "indexed",
       "reason": "",
       "summary": "Instructions for switching to The X Subscription and unifying eligible Cursor, Grok, and X accounts, including billing implications."
@@ -8162,7 +8218,7 @@
       "summary": "Explains how to upgrade or downgrade individual subscriptions billed through Apple or the web and when changes take effect."
     },
     "https://docs.grok.com/x-subscription/usage-limits.md": {
-      "sha256": "a33c77ff038117194f14c159c145d55c91428c3fc45de33e36a0f5fb365b7c67",
+      "sha256": "224d2e6ed4f3d9b15cb9d6228494c1c83cf7f1d1e0ee4e0702f502a1a802ed4b",
       "chunks": 10,
       "title": "Plans and usage — Usage limits",
       "status": "indexed",
@@ -8570,8 +8626,8 @@
       "summary": "A practical guide to using the ChatGPT Work Admin plugin for workspace administration, including workflows, approvals, and prompts."
     },
     "https://learn.chatgpt.com/docs/enterprise/admin-setup.md": {
-      "sha256": "392d393881eb3b2bcc64e856e82f0452736285953470845262bb983f1681a588",
-      "chunks": 11,
+      "sha256": "676fd466b609858c21f8c891fce315032ca0c17ef8d1e051a824d3883eef0872",
+      "chunks": 12,
       "title": "Admin rollout guide",
       "status": "indexed",
       "reason": "",
@@ -8642,8 +8698,8 @@
       "summary": "An overview of ChatGPT Work’s execution model, security boundaries, availability, and workspace controls."
     },
     "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost.md": {
-      "sha256": "6b3ed0be2ffeed125cd82c49237ff8e7aaad37aecde9d5625d9dd056291b3470",
-      "chunks": 10,
+      "sha256": "4a69b7c141b7bb56de0eea11018e198487c6deef205ca35989f6d270a966be59",
+      "chunks": 11,
       "title": "ChatGPT usage and cost",
       "status": "indexed",
       "reason": "",
@@ -8906,8 +8962,8 @@
       "summary": "An administrator FAQ explaining ChatGPT Work features, access, and workspace behavior."
     },
     "https://learn.chatgpt.com/docs/enterprise/workspace-analytics.md": {
-      "sha256": "6602eccfb5b8e3ac10a41e913d18bfa4e75cde77d7f89f95e67ef7f9b78a2a73",
-      "chunks": 5,
+      "sha256": "f4094694b3346a0cf548ed3336f9b5941a84b43a196bed297335da84593f50af",
+      "chunks": 6,
       "title": "Workspace analytics",
       "status": "indexed",
       "reason": "",
@@ -9018,7 +9074,7 @@
       "summary": "Explains how to use composer predictions in the Codex desktop app and how they use conversation context."
     },
     "https://learn.chatgpt.com/docs/features/skydive.md": {
-      "sha256": "da0e0379517e179500f99a6c546070541bb823630d0cc757538cfabaaa42a7b0",
+      "sha256": "fcd4aaa1aa0df0b4b2c8fb07ed0d5153bc68e892edf22adf4e7e5e8292f2011c",
       "chunks": 6,
       "title": "Skydive",
       "status": "indexed",
@@ -9138,7 +9194,7 @@
       "summary": "Guidance for choosing ChatGPT models and reasoning settings for different workflows."
     },
     "https://learn.chatgpt.com/docs/models.md": {
-      "sha256": "865c2d6233373d0b1139eea3f13484eeae1a5b7756bf2ffb61678ff02952f3ea",
+      "sha256": "a599806c7cbbb60b8ee4e4c7ab6b47b73dc01af8a198027bf2ebe47b5cd85999",
       "chunks": 16,
       "title": "Models",
       "status": "indexed",
