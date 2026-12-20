@@ -1,6 +1,130 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "days": [
+    {
+      "added": [],
+      "changed": [
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/advisor.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/permissions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/typescript.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/approvals-classifiers.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/auto-mode-classifier-billing.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-security.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-tag.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/cli-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/code-review-customize.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/commands.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/desktop-ssh-admin.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/desktop-ssh.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/env-vars.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/errors.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/feature-availability.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/glossary.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/google-vertex-ai.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/model-config.md"
+        },
+        {
+          "new_sections": [
+            "Permission prompts in plan mode from February 16, 2027"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/permission-modes.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/pr-steward-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/settings-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/terminal-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/macos.md"
+        }
+      ],
+      "day": "2026-12-20",
+      "removed": []
+    },
     {
       "added": [
         {
@@ -8819,105 +8943,6 @@
         }
       ],
       "day": "2026-12-07",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/python.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/typescript.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-view.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/approvals-policy.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/auto-mode-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-tag.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-ios-simulator.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/env-vars.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/errors.md"
-        },
-        {
-          "new_sections": [
-            "Update an existing app"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/github-enterprise-server.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/network-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permission-modes.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandboxing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sessions.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/settings-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sub-agents.md"
-        }
-      ],
-      "day": "2026-12-06",
       "removed": []
     }
   ]

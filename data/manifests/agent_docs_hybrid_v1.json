@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-19",
+  "indexed_at": "2026-12-20",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "91d1722cbade0f43a93f47e58a20fc7309fde6d67afef02f6efe349df7f8724b",
@@ -18,7 +18,7 @@
       "summary": "An administrator guide to choosing providers and configuring organization-wide Claude Code deployment policies."
     },
     "https://code.claude.com/docs/en/advisor.md": {
-      "sha256": "79fb7208579ab7d21832e50926657cb9dddf3150bd01e5ccb9e11251ed296e4a",
+      "sha256": "bca13433134bda7c2f55d9155292d3b531404ffb728d3dba252cbec841f68fbf",
       "chunks": 18,
       "title": "Escalate hard decisions with the advisor tool",
       "status": "indexed",
@@ -130,8 +130,8 @@
       "summary": "An overview of the Agent SDK, its capabilities, and how it compares with other Claude tools."
     },
     "https://code.claude.com/docs/en/agent-sdk/permissions.md": {
-      "sha256": "ee86af5a7d5de5e61c7f195c0a2b0faf851731fc3f98717149a434a4d93bb610",
-      "chunks": 20,
+      "sha256": "e359f7172d59b0335bd04dc50266b6b483d85974fcdd0911d5954327dfe096d3",
+      "chunks": 21,
       "title": "Configure permissions",
       "status": "indexed",
       "reason": "",
@@ -258,7 +258,7 @@
       "summary": "This page documents the removed TypeScript Agent SDK V2 session API for maintaining code that uses Agent SDK 0.2.x or earlier."
     },
     "https://code.claude.com/docs/en/agent-sdk/typescript.md": {
-      "sha256": "37e1ffeaf8972434b2064ca9d873c21b2cc9c65a410f64254aa1e3f68917034d",
+      "sha256": "8406c8dd321e4b9a39fe227172618d94dadfa844856cc91844b70db384508767",
       "chunks": 365,
       "title": "Agent SDK reference - TypeScript",
       "status": "indexed",
@@ -314,7 +314,7 @@
       "summary": "Explains how teams access Claude Code analytics dashboards and what usage and contribution metrics they provide."
     },
     "https://code.claude.com/docs/en/approvals-classifiers.md": {
-      "sha256": "c87549c14685f91349d84686d2de51f06dc4c73c0de041d5b5e7d6bfcc67a6fc",
+      "sha256": "5a7ef44b0d7989f40254f274073799ee82bd3f58c4d85b78c52d55e993f7e35c",
       "chunks": 26,
       "title": "Claude Approvals classifiers",
       "status": "indexed",
@@ -386,7 +386,7 @@
       "summary": "Explains how to log in to Claude Code and configure authentication for individual, team, and cloud-provider setups."
     },
     "https://code.claude.com/docs/en/auto-mode-classifier-billing.md": {
-      "sha256": "74cb090e6fcf1e9977088ca8f5f88be94a58421376d2ddffc0bc18e663bba1ac",
+      "sha256": "8a916f736ee42223f473f98bf886b591473c9342fef6f4b985d827fa8569d442",
       "chunks": 11,
       "title": "Auto mode classifier request charges",
       "status": "indexed",
@@ -530,7 +530,7 @@
       "summary": "Explains how to use Claude Projects to coordinate related tasks across cloud or local sessions."
     },
     "https://code.claude.com/docs/en/claude-security.md": {
-      "sha256": "6971798d586f7a889bb45d227eaf2faa9f5f3fab40d8277d2227d5cd905074f1",
+      "sha256": "963a855f3977cec600d807e26b03ce5b59b646f36c77872178b3b8d1bb9f73af",
       "chunks": 28,
       "title": "Scan your codebase for vulnerabilities",
       "status": "indexed",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "6d616f44993cc3a4ef62429cd7c8939b78d2f0569aaf047d9223707b924b824e",
+      "sha256": "6a08cf96b3011a6e4f5949394c8aa720a5839cca5f6c0533e735e3fc88b9cec0",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -554,7 +554,7 @@
       "summary": "This page documents Claude Tag, a Claude product or feature."
     },
     "https://code.claude.com/docs/en/cli-reference.md": {
-      "sha256": "141e081404c76e616b65c82bf7d110e52899f072e0a8643ebeb477490b173d5f",
+      "sha256": "5bef7fa44ca91a7a70bcc359c5ecdb6e4fdade27f16acbb52b1ad74547b27874",
       "chunks": 29,
       "title": "CLI reference",
       "status": "indexed",
@@ -586,7 +586,7 @@
       "summary": "Explains how Claude Code Review costs are calculated, billed, and monitored, including how review frequency affects usage."
     },
     "https://code.claude.com/docs/en/code-review-customize.md": {
-      "sha256": "29eb24da94d9c805c2cd44344d5d9e8404b9ccb8894b07d5fdc65bff66718b46",
+      "sha256": "4c8debf4ba11c592ca263835f99446c307a4e9aa283624918250f2b680fc87dc",
       "chunks": 16,
       "title": "Customize Code Review",
       "status": "indexed",
@@ -634,7 +634,7 @@
       "summary": "Explains how to set up and configure Claude Code’s automated pull request reviews and local diff review."
     },
     "https://code.claude.com/docs/en/commands.md": {
-      "sha256": "e50983e5e91d0c33890499f915bbf42b255dfc2eb399dafb30fc73b0da2b2824",
+      "sha256": "5ed63a182af7e0bff86795704d1ad82a0fbd8ce5a3dbdffff8a8b7b06169843e",
       "chunks": 38,
       "title": "Commands",
       "status": "indexed",
@@ -738,7 +738,7 @@
       "summary": "Explains how to create and manage recurring local tasks in Claude Code Desktop and compares them with cloud routines and `/loop`."
     },
     "https://code.claude.com/docs/en/desktop-ssh-admin.md": {
-      "sha256": "c84381e932a4f34acdb5ef2f442c355134549e8db7bc3bab772da3d2cd3d9cb5",
+      "sha256": "b66a9c7f8b73265d19a9b458617c8da290c3268a7c3b793cd9a9186bd4e33b22",
       "chunks": 34,
       "title": "Manage SSH sessions for your organization",
       "status": "indexed",
@@ -754,7 +754,7 @@
       "summary": "Troubleshooting guide for diagnosing and fixing failed or interrupted SSH sessions in Claude Desktop."
     },
     "https://code.claude.com/docs/en/desktop-ssh.md": {
-      "sha256": "633dd650ed4ac4b8e4dcfc95ee7830005eeffb63ee74b691bdcf3e935e757ede",
+      "sha256": "42f760502bae0c414a773ece7038dcb52a39e0561080fc690224036409562812",
       "chunks": 17,
       "title": "SSH sessions in Claude Desktop",
       "status": "indexed",
@@ -786,15 +786,15 @@
       "summary": "Explains how to install and configure Claude Code inside development containers, including authentication, policy, network restrictions, and permissions."
     },
     "https://code.claude.com/docs/en/env-vars.md": {
-      "sha256": "6ae31b3955c84feee01395d8211a2fb7ca327003da2922f4758ca0aa64ab7b99",
-      "chunks": 92,
+      "sha256": "234f184255c763f6c74b644bab564ebc44adab04bc62398381f2c33fba7116c8",
+      "chunks": 93,
       "title": "Environment variables",
       "status": "indexed",
       "reason": "",
       "summary": "Reference documentation explaining how to set Claude Code environment variables and what each variable controls."
     },
     "https://code.claude.com/docs/en/errors.md": {
-      "sha256": "1a48bd6a55205ab361aecef7e191849d3d225658a06a96eb1258739269d028ad",
+      "sha256": "2dbc79f122f09b8df8d557089a4f55f807007c1941f2c2eba4fb42e0f1cc44f5",
       "chunks": 425,
       "title": "Error reference",
       "status": "indexed",
@@ -818,7 +818,7 @@
       "summary": "Explains how to enable fast mode in Claude Code, including supported models, pricing, and configuration options."
     },
     "https://code.claude.com/docs/en/feature-availability.md": {
-      "sha256": "402c0b3dfaa8150d477a20785b4fa7bcc4ba4982655505a8051340e788128dcc",
+      "sha256": "b9c4857eacdaba3bf091ab070cb3a1892e35448990e1deeb23d70da137b7b677",
       "chunks": 20,
       "title": "Feature availability",
       "status": "indexed",
@@ -882,7 +882,7 @@
       "summary": "Explains how to set up and use Claude Code in GitLab CI/CD workflows."
     },
     "https://code.claude.com/docs/en/glossary.md": {
-      "sha256": "c8b999a93f2b7ba81f7198f55c4487171c383b09b1bb80fa9648b21c4f6d3f15",
+      "sha256": "065d836fe847dd47793dc6eaec89a5e88fecdd7c8dc8425dadbfde27cdf85779",
       "chunks": 67,
       "title": "Glossary",
       "status": "indexed",
@@ -898,7 +898,7 @@
       "summary": "Explains how to use the `/goal` command to keep Claude working toward a verifiable completion condition."
     },
     "https://code.claude.com/docs/en/google-vertex-ai.md": {
-      "sha256": "5881e9cba7674c4ffa585690ab980214897f0be4bc6410a633838589a6762d17",
+      "sha256": "6908367294d8e029570d41ec3c4194f76626a32b220e3e777198331367664ddc",
       "chunks": 23,
       "title": "Claude Code on Google Cloud's Agent Platform",
       "status": "indexed",
@@ -1066,7 +1066,7 @@
       "summary": "Explains how to use the Claude app on iOS and Android to start, monitor, and steer Claude Code sessions, including cloud sessions and Remote Control."
     },
     "https://code.claude.com/docs/en/model-config.md": {
-      "sha256": "36668acb94b5925e4c13378099ff132f8113c4b0d1a3196b4834e4e7193a5e0b",
+      "sha256": "ffc5114690255a972919f6b80c8f78078bfa1a034f0633730bca9e3ac34a256f",
       "chunks": 88,
       "title": "Model configuration",
       "status": "indexed",
@@ -1106,8 +1106,8 @@
       "summary": "An introductory guide to Claude Code that describes its available surfaces and links users to setup instructions."
     },
     "https://code.claude.com/docs/en/permission-modes.md": {
-      "sha256": "5700b1e0e35d48f6676a3b67284c25df5769cfb2f4a48a37eacd24e020fe38b2",
-      "chunks": 74,
+      "sha256": "2edfe75c59c47b978b3806c694c1ecca0b19951e29d03248709da9bf8f510313",
+      "chunks": 75,
       "title": "Choose a permission mode",
       "status": "indexed",
       "reason": "",
@@ -1386,7 +1386,7 @@
       "summary": "Reference describing PR Steward’s GitHub identity, permissions, repository access, session environment, and operational limits."
     },
     "https://code.claude.com/docs/en/pr-steward-setup.md": {
-      "sha256": "64fb38705a1d2be22d972f714529bba9f0fe86e9bf5fe392f127d29258e4b6c2",
+      "sha256": "15b680350018d0ee65b892e6471576ecdd45d0d7e3516e9b2402a0c58816f595",
       "chunks": 26,
       "title": "Set up PR Steward",
       "status": "indexed",
@@ -1666,7 +1666,7 @@
       "summary": "Provides copyable example settings files for personal, team, and organization-wide Claude Code configuration."
     },
     "https://code.claude.com/docs/en/settings-reference.md": {
-      "sha256": "5c0917464353b3b4f2985277e77a3e1598ff61eae37caeaa296d90aebb716948",
+      "sha256": "59e04373d00a710214a315687bf14474dfb00a7fe4e5a5d22693df77758ea101",
       "chunks": 363,
       "title": "All settings",
       "status": "indexed",
@@ -1738,7 +1738,7 @@
       "summary": "Explains how to create and use custom Claude Code subagents, including their workflows, context, tools, and permissions."
     },
     "https://code.claude.com/docs/en/terminal-config.md": {
-      "sha256": "669fa4f38df5854f52c37c2e1993aad6b84ffdb2a3de53f3ed2b868a7f8dbce4",
+      "sha256": "982784d8b23b1bc0427124077f1a62753aff28d31caad1e3925d6f627f3f4204",
       "chunks": 21,
       "title": "Configure your terminal for Claude Code",
       "status": "indexed",
@@ -4394,7 +4394,7 @@
       "summary": "Explains how Cloud Agents mint short-lived OIDC tokens for cloud roles and internal services."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/macos.md": {
-      "sha256": "ef7a3f05676bfcabab23a65decc5416bb3a896f839aeeec6af3218ceffa67fc9",
+      "sha256": "4496d382dae9ba4be79cad505232f9894c7526b14f4716ab24d23ac1a7bac090",
       "chunks": 19,
       "title": "Cloud Agents — Environment setup — macOS Cloud Agents",
       "status": "indexed",
