@@ -1,6 +1,219 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "days": [
+    {
+      "added": [],
+      "changed": [
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/amazon-bedrock.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/best-practices.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/chrome.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-directory.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-projects.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-tag.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/context-window.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/env-vars.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/errors.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/glossary.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/google-vertex-ai.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/headless.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/hooks.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/large-codebases.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/llm-gateway-protocol.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/llm-gateway.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/mcp.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/memory.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/model-config.md"
+        },
+        {
+          "new_sections": [
+            "Opt in to scaffold scripts and extra tools",
+            "\"a plugin's permission hook approved calls\" or \"tried to allow calls\""
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugin-evals.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/loading.md"
+        },
+        {
+          "new_sections": [
+            "A plugin doesn't update in the desktop app"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/remote-control.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/routines.md"
+        },
+        {
+          "new_sections": [
+            "Serve orchestrator health endpoints on loopback only"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/self-hosted-environments-deploy.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/self-hosted-environments-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sub-agents.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/tools-reference.md"
+        },
+        {
+          "new_sections": [
+            "`Failed to get latest version`, `Failed to get manifest`, or `Failed to download binary`"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/troubleshoot-install.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/ultrareview.md"
+        },
+        {
+          "new_sections": [
+            "Manage the Unified Chat and Work preview"
+          ],
+          "product": "codex",
+          "url": "https://learn.chatgpt.com/docs/enterprise/admin-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "codex",
+          "url": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access.md"
+        },
+        {
+          "new_sections": [],
+          "product": "codex",
+          "url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "codex",
+          "url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md"
+        }
+      ],
+      "day": "2026-12-21",
+      "removed": []
+    },
     {
       "added": [],
       "changed": [
@@ -8757,192 +8970,6 @@
         }
       ],
       "day": "2026-12-08",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-view.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-tag.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-mode.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-review-customize.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-review-local.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/computer-use.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/cross-session-messaging.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/env-vars.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/errors.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/interactive-mode.md"
-        },
-        {
-          "new_sections": [
-            "Send files to a connector"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/mcp.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/model-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/monitoring-usage.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/output-styles.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permission-modes.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/cli-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/admin.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/events.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/interface.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/overview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/remote-control.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandboxing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sessions.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/settings-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/ship-command-troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/ship-command.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/skills.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sub-agents.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/tools-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/voice-dictation.md"
-        },
-        {
-          "new_sections": [
-            "Dictation or the Cloud tab fails behind a TLS-inspecting proxy"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/vs-code.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/worktrees.md"
-        }
-      ],
-      "day": "2026-12-07",
       "removed": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-20",
+  "indexed_at": "2026-12-21",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "91d1722cbade0f43a93f47e58a20fc7309fde6d67afef02f6efe349df7f8724b",
@@ -298,7 +298,7 @@
       "summary": "A decision guide comparing Claude Code’s options for running multiple tasks in parallel and when to use each."
     },
     "https://code.claude.com/docs/en/amazon-bedrock.md": {
-      "sha256": "3aa3993f4c94a7b0e87691b8b28a57e9f355b5c25f4e70ddfdb3e33d0e957082",
+      "sha256": "d8174987c065279968e3ea673b13080849ddf3a71dc23159005f99849050d1b9",
       "chunks": 43,
       "title": "Claude Code on Amazon Bedrock",
       "status": "indexed",
@@ -402,8 +402,8 @@
       "summary": "Configuration reference for setting trusted context and rules for Claude Code auto mode, and inspecting the effective configuration."
     },
     "https://code.claude.com/docs/en/best-practices.md": {
-      "sha256": "92733a46f5fec14d90e197491b3d600dabdff7df418d97ac88abe87423e52b43",
-      "chunks": 33,
+      "sha256": "528be6b0d8c5483bd7220a991daebe317443579961f325e5fda3c7dfeae22545",
+      "chunks": 32,
       "title": "Best practices for Claude Code",
       "status": "indexed",
       "reason": "",
@@ -434,7 +434,7 @@
       "summary": "Explains how Claude Code checkpoints track file edits and let users rewind or manage session state."
     },
     "https://code.claude.com/docs/en/chrome.md": {
-      "sha256": "43869ee11c8ef176913fe80ad10d876b4eabebc6258a867dbb8c7d914e47298e",
+      "sha256": "23cd6a3812264e91351f03c9637b7ef4fce5257985ffa939928fee9a5ffff8c4",
       "chunks": 30,
       "title": "Use Claude Code with Chrome",
       "status": "indexed",
@@ -442,16 +442,16 @@
       "summary": "Explains how to connect Claude Code to the Chrome extension and use it for browser automation and testing."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-config.md": {
-      "sha256": "d699c298178d68f5e63d9bd01ec6d9b3ced02632b8d0d84a580e188f0b37e5f5",
-      "chunks": 89,
+      "sha256": "55e8b24d36d6c2551c576702de3f89d74672b4535634a1e4e4c87420ef244434",
+      "chunks": 90,
       "title": "Claude apps gateway configuration",
       "status": "indexed",
       "reason": "",
       "summary": "Reference documentation for configuring the Claude apps gateway, including its YAML options, upstreams, policies, and telemetry."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md": {
-      "sha256": "c2d9713fabff56e8b8b975ca294b419eed6ce9d27ffd19fbeb6433c68e0e4713",
-      "chunks": 60,
+      "sha256": "685f38f0b2b248bfb3075383acfebfde3677584fb60fa228ca2e944f9aed8731",
+      "chunks": 61,
       "title": "Claude apps gateway deployment and operations",
       "status": "indexed",
       "reason": "",
@@ -474,7 +474,7 @@
       "summary": "A worked example for deploying Claude apps gateway on Google Cloud using Cloud Run or GKE and related Google Cloud services."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md": {
-      "sha256": "df00c94aee53015c149b69483674ca777e11744b08c26752a134e90a1a6c84ac",
+      "sha256": "d0829c129ac767dabfcd5d9d74bf4bae63e67a2a1e848228753ac34d1e4bdb5d",
       "chunks": 18,
       "title": "Claude apps gateway spend limits",
       "status": "indexed",
@@ -482,8 +482,8 @@
       "summary": "Explains how to configure per-developer spend limits for the Claude apps gateway using its Admin API."
     },
     "https://code.claude.com/docs/en/claude-apps-gateway.md": {
-      "sha256": "9c4e341f9e28376e5fef91da783ad381b072178af7ad4290c93b9c35a07f5162",
-      "chunks": 34,
+      "sha256": "2055026beed43076da43b08cce06a024701fb28f3997a909439660897866e242",
+      "chunks": 35,
       "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry",
       "status": "indexed",
       "reason": "",
@@ -498,7 +498,7 @@
       "summary": "Explains how to start, manage, and move Claude Code cloud sessions across supported interfaces and connect them to code hosts."
     },
     "https://code.claude.com/docs/en/claude-directory.md": {
-      "sha256": "4b0fb2695d654c514431365a3bc56faa66cf1f4755aed454849cec7dac869fe7",
+      "sha256": "49e44aecfe5a8ccc4c9032ff27d5890a4072735fcab2209d03b7de2e92e76f70",
       "chunks": 33,
       "title": "Explore the .claude directory",
       "status": "indexed",
@@ -522,8 +522,8 @@
       "summary": "Explains how to configure Claude Code to use the Claude API with AWS authentication, IAM access control, and Marketplace billing."
     },
     "https://code.claude.com/docs/en/claude-projects.md": {
-      "sha256": "baa0d05ea103f7c9c8ecb5e5054235874ffcb1be60c668ca63511a740240dfa0",
-      "chunks": 58,
+      "sha256": "527c15ee4703ea76935bafe0a3e47eb3f4719e0b00185c36f984c4021d734aa9",
+      "chunks": 59,
       "title": "Let Claude coordinate ongoing work with Projects",
       "status": "indexed",
       "reason": "",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "6a08cf96b3011a6e4f5949394c8aa720a5839cca5f6c0533e735e3fc88b9cec0",
+      "sha256": "d3a04dc382a2c655e463e0b148e2b9e6c0a36ba720b798797178ce0981fb6f5d",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -658,7 +658,7 @@
       "summary": "A macOS CLI guide to enabling and using Claude’s computer-control features, including their requirements and capabilities."
     },
     "https://code.claude.com/docs/en/context-window.md": {
-      "sha256": "001ffcfe47c6ce2c1ffea695f036a08a8e77b64c3bc598203538f3f73f5403b9",
+      "sha256": "a94bdfd522052e679651574f5361276f53e17948194506902b3c3e4888d50cd8",
       "chunks": 11,
       "title": "Explore the context window",
       "status": "indexed",
@@ -786,7 +786,7 @@
       "summary": "Explains how to install and configure Claude Code inside development containers, including authentication, policy, network restrictions, and permissions."
     },
     "https://code.claude.com/docs/en/env-vars.md": {
-      "sha256": "234f184255c763f6c74b644bab564ebc44adab04bc62398381f2c33fba7116c8",
+      "sha256": "d4b0368c84e54b2b5b7b5fc6b168737c8be1c31280874f39db6b9f86aa1d07e7",
       "chunks": 93,
       "title": "Environment variables",
       "status": "indexed",
@@ -794,8 +794,8 @@
       "summary": "Reference documentation explaining how to set Claude Code environment variables and what each variable controls."
     },
     "https://code.claude.com/docs/en/errors.md": {
-      "sha256": "2dbc79f122f09b8df8d557089a4f55f807007c1941f2c2eba4fb42e0f1cc44f5",
-      "chunks": 425,
+      "sha256": "8c6de6c12b4557e40c6f5ddfca9ba89979ae734b171e34d65ff341b5335a29c5",
+      "chunks": 427,
       "title": "Error reference",
       "status": "indexed",
       "reason": "",
@@ -882,7 +882,7 @@
       "summary": "Explains how to set up and use Claude Code in GitLab CI/CD workflows."
     },
     "https://code.claude.com/docs/en/glossary.md": {
-      "sha256": "065d836fe847dd47793dc6eaec89a5e88fecdd7c8dc8425dadbfde27cdf85779",
+      "sha256": "8df47c68d3a323248945813e31e8879061ed57e1dc66c56fcc97f96a6b2c2004",
       "chunks": 67,
       "title": "Glossary",
       "status": "indexed",
@@ -898,7 +898,7 @@
       "summary": "Explains how to use the `/goal` command to keep Claude working toward a verifiable completion condition."
     },
     "https://code.claude.com/docs/en/google-vertex-ai.md": {
-      "sha256": "6908367294d8e029570d41ec3c4194f76626a32b220e3e777198331367664ddc",
+      "sha256": "31600afcbfae9dafaefb0c6700aaec40805bbdc7bc6967c1a111c76933eb3b8d",
       "chunks": 23,
       "title": "Claude Code on Google Cloud's Agent Platform",
       "status": "indexed",
@@ -906,8 +906,8 @@
       "summary": "Explains how to configure Claude Code on Google Cloud’s Agent Platform, including setup, IAM, and troubleshooting."
     },
     "https://code.claude.com/docs/en/headless.md": {
-      "sha256": "4e303ead63635e3b5c6acfbd3fe7adfb74319a4a6c76558f7fa69b5762641cd0",
-      "chunks": 31,
+      "sha256": "9e0aae1688524b45da716148ca328daff52e174cf4c9e8de019c57f113e0c9c9",
+      "chunks": 32,
       "title": "Run Claude Code programmatically",
       "status": "indexed",
       "reason": "",
@@ -930,7 +930,7 @@
       "summary": "A practical guide to configuring Claude Code hooks to automate actions during its lifecycle."
     },
     "https://code.claude.com/docs/en/hooks.md": {
-      "sha256": "f35f80543a917009e7fedc44098a4ba3f606a1daeb10c5b242f35aaa83441fb5",
+      "sha256": "cb9744b6d6462a32e484dd8b3730c572824108faeda17c8dc6dda84646025f1a",
       "chunks": 218,
       "title": "Hooks reference",
       "status": "indexed",
@@ -970,7 +970,7 @@
       "summary": "Explains how to configure keyboard shortcuts in Claude Code, including the keybindings file format and contexts."
     },
     "https://code.claude.com/docs/en/large-codebases.md": {
-      "sha256": "533d30adc60307d8a0406e89615ed55b0ef97d08a5a2ac5e498354e15892d6a8",
+      "sha256": "b04fe93e697fce6ca96dcbb64a9fc13af41101dd7be07cf94a83ea01744a617b",
       "chunks": 24,
       "title": "Set up Claude Code in a monorepo or large codebase",
       "status": "indexed",
@@ -986,7 +986,7 @@
       "summary": "Explains how to check for an existing LLM gateway setup or configure Claude Code to connect to one and troubleshoot the connection."
     },
     "https://code.claude.com/docs/en/llm-gateway-protocol.md": {
-      "sha256": "47d2bb882717a829cee74e8e3bc6cc52e4cc09693f6b5db8ef77dacb8507d391",
+      "sha256": "4293ddd4a6e90baf50b07f00de6e1e211bb11b667a3834c56b03e7a9ff32cc7c",
       "chunks": 42,
       "title": "Claude Code gateway compatibility guide",
       "status": "indexed",
@@ -1002,7 +1002,7 @@
       "summary": "A step-by-step guide for administrators to configure and roll out an LLM gateway for Claude Code."
     },
     "https://code.claude.com/docs/en/llm-gateway.md": {
-      "sha256": "25d9ae16353ceff4eabdd1be7ede826148b7fabb16cf8fa931153829b7c8d8b5",
+      "sha256": "eb199bf397c9e464e59d527997e5f97c6446d103108b6c9db6e71c589d362836",
       "chunks": 7,
       "title": "Other LLM gateways",
       "status": "indexed",
@@ -1034,7 +1034,7 @@
       "summary": "A step-by-step guide to connecting, verifying, and troubleshooting an MCP server in Claude Code."
     },
     "https://code.claude.com/docs/en/mcp.md": {
-      "sha256": "d5f3c965c7d31035903682d09abc6cc83cb369fa3a3c3c0652c48dcae6aef943",
+      "sha256": "695520d9b5dbec16cbf42a1756ac3297774f0d4475938af6930672f7618db7fe",
       "chunks": 147,
       "title": "Connect Claude Code to tools via MCP",
       "status": "indexed",
@@ -1042,7 +1042,7 @@
       "summary": "Reference guide for connecting and configuring MCP servers in Claude Code."
     },
     "https://code.claude.com/docs/en/memory.md": {
-      "sha256": "5e5c37e8f1ca3b029e7116d7b00b90d9c9be95f61136ea891803239fe22d5a71",
+      "sha256": "0c179a991921ead8c5d9a85284351c04cde44118161deb34d4faf359a466f197",
       "chunks": 44,
       "title": "How Claude remembers your project",
       "status": "indexed",
@@ -1066,8 +1066,8 @@
       "summary": "Explains how to use the Claude app on iOS and Android to start, monitor, and steer Claude Code sessions, including cloud sessions and Remote Control."
     },
     "https://code.claude.com/docs/en/model-config.md": {
-      "sha256": "ffc5114690255a972919f6b80c8f78078bfa1a034f0633730bca9e3ac34a256f",
-      "chunks": 88,
+      "sha256": "726404ba0335a3918ea82ff424a8c0586877c0b5f1ee1f84f6b548b2c01ad7b3",
+      "chunks": 91,
       "title": "Model configuration",
       "status": "indexed",
       "reason": "",
@@ -1122,8 +1122,8 @@
       "summary": "Explains how to configure Claude Code permissions, permission modes, and managed policies."
     },
     "https://code.claude.com/docs/en/plugin-evals.md": {
-      "sha256": "0392f0007efc1030a17a4e0b1c7d327c9c3a58de948647205c9fb4f4454655c6",
-      "chunks": 67,
+      "sha256": "21e4cce7d1126d7d256981f6c78cf4bfcc45bc5c7eab5f8c404d8e8aac861b44",
+      "chunks": 69,
       "title": "Test plugins with evals",
       "status": "indexed",
       "reason": "",
@@ -1210,8 +1210,8 @@
       "summary": "Explains how to install, configure the scope of, update, and remove Claude Code plugins and add marketplaces."
     },
     "https://code.claude.com/docs/en/plugins/loading.md": {
-      "sha256": "fa3e0cce8da76a3d2f5859e7eca9523e93e95108d6fe849ea53875ed1d5272ae",
-      "chunks": 38,
+      "sha256": "97b9a4b41567c6ee11471609734e61911c24e0c6344c9c22a453e57ec1b393a1",
+      "chunks": 39,
       "title": "Plugin loading reference",
       "status": "indexed",
       "reason": "",
@@ -1362,8 +1362,8 @@
       "summary": "Explains plugin permissions, trust considerations, and how to review and remove Claude Code plugins."
     },
     "https://code.claude.com/docs/en/plugins/troubleshooting.md": {
-      "sha256": "8332d8967637cfdd1e38ca0bb509605e99968bf7e40fd1b4e46fba1b64b4b398",
-      "chunks": 103,
+      "sha256": "e21b75d66d77988eb078189b8f56286543969c891c8a03ecd03dbe833249de97",
+      "chunks": 104,
       "title": "Troubleshoot plugins",
       "status": "indexed",
       "reason": "",
@@ -1434,7 +1434,7 @@
       "summary": "A hands-on guide to installing Claude Code, signing in, and using the terminal CLI for common development tasks."
     },
     "https://code.claude.com/docs/en/remote-control.md": {
-      "sha256": "620b96d20cbcfff7d5edd1e111eb7cce70faeaa26b92cf7fd2766111bc5403ab",
+      "sha256": "61673fa79d254bb26c1781a4daa53d55113d00eec6caeb820d21f819258b7d5d",
       "chunks": 53,
       "title": "Continue local sessions from any device with Remote Control",
       "status": "indexed",
@@ -1442,7 +1442,7 @@
       "summary": "Explains how to start and use Remote Control to access a locally running Claude Code session from a browser or mobile device."
     },
     "https://code.claude.com/docs/en/routines.md": {
-      "sha256": "c2fcb588efdb8a7f014fb8b573db48aa1752d35bf458678913c2bbeaff5592da",
+      "sha256": "fd2e2716756be584014cb15b1d01eb56833e8ac935ee1a375439087147bc9115",
       "chunks": 36,
       "title": "Automate work with scheduled tasks",
       "status": "indexed",
@@ -1586,16 +1586,16 @@
       "summary": "Explains how the self-hosted Agent Proxy routes requests, supplies credentials, and limits access for Claude Code sessions."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-configuration.md": {
-      "sha256": "5465e4b0f146b3f394e7f0998e7cb980b48ba683b60d88c398a14ef23edea85e",
-      "chunks": 64,
+      "sha256": "3076543b6aabca1e68cf9314956ffdabff93326bacda7c14cf8400a8afa1f1e7",
+      "chunks": 65,
       "title": "Customize sessions in self-hosted environments",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to customize self-hosted environment sessions with wrapper scripts, lifecycle hooks, credentials, and runner spawning."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-deploy.md": {
-      "sha256": "bee7d5a048c4beda3911c177311699e77b52e946f7f3f2e7a73055560d768ebb",
-      "chunks": 86,
+      "sha256": "52ea50f6ec6034ea87e932d1e83b8e37e1f5b421b038e8f74ed3ca5b2cbacf07",
+      "chunks": 87,
       "title": "Deploy self-hosted environments to production",
       "status": "indexed",
       "reason": "",
@@ -1618,7 +1618,7 @@
       "summary": "A quickstart that explains how to create a self-hosted environment, start a runner, and route a Claude Code session to it."
     },
     "https://code.claude.com/docs/en/self-hosted-environments-reference.md": {
-      "sha256": "abcf1640c399b9fac3d6bbd1de9bcc86af67be98320590d7e63519f0bbfbd731",
+      "sha256": "701582ad5b0a5ad5382c4047620358713a4cbee4e817b6c3f3e5371815a35c50",
       "chunks": 46,
       "title": "Self-hosted environments reference",
       "status": "indexed",
@@ -1730,7 +1730,7 @@
       "summary": "Explains how to configure a custom Claude Code status line, including the session data it receives and examples of what it can display."
     },
     "https://code.claude.com/docs/en/sub-agents.md": {
-      "sha256": "3c29d6dcb63ceaf0a5ed616833b3da1c6a23fa306849691989a4ac80d8fdc410",
+      "sha256": "1535f7321eebf2ecc02c780d4904e00b9bb1fe02fdc32bf345f03e072813a499",
       "chunks": 77,
       "title": "Create custom subagents",
       "status": "indexed",
@@ -1746,7 +1746,7 @@
       "summary": "Explains how to configure terminal behavior and settings for Claude Code, including multiline input, notifications, tmux, rendering, and Vim keybindings."
     },
     "https://code.claude.com/docs/en/tools-reference.md": {
-      "sha256": "58e20f0de1acf096a8885bb3deb6c03e8a03588ab16008464284a1a2ec9398ae",
+      "sha256": "5a4f814c1b837cc44dc4b4b4e09b96720591cff3edb39854ed2f5030343fcb9b",
       "chunks": 72,
       "title": "Tools reference",
       "status": "indexed",
@@ -1754,8 +1754,8 @@
       "summary": "A reference to Claude Code’s built-in tools, their behavior, and permission requirements."
     },
     "https://code.claude.com/docs/en/troubleshoot-install.md": {
-      "sha256": "4d82f49970229f45a07b2e9fe9938aeabfb5ca0316c270a0825f970d51939725",
-      "chunks": 67,
+      "sha256": "17030d1eb111da922e8c653117501528718c0c980961b9f44fb01ca484476357",
+      "chunks": 68,
       "title": "Troubleshoot installation and login",
       "status": "indexed",
       "reason": "",
@@ -1770,7 +1770,7 @@
       "summary": "A troubleshooting guide for diagnosing performance, stability, search, and other Claude Code issues."
     },
     "https://code.claude.com/docs/en/ultrareview.md": {
-      "sha256": "ea3c9bc7c8faa5a4c8ac2129bd57b144a32273fed36af018f8aa9a4b1fa7e2cd",
+      "sha256": "d00ecdd53b76c97ce2cd6a645cd27587f4357a568447414ba69112fe6142177f",
       "chunks": 16,
       "title": "Find bugs with ultrareview",
       "status": "indexed",
@@ -8834,8 +8834,8 @@
       "summary": "A practical guide to using the ChatGPT Work Admin plugin for workspace administration, including workflows, approvals, and prompts."
     },
     "https://learn.chatgpt.com/docs/enterprise/admin-setup.md": {
-      "sha256": "676fd466b609858c21f8c891fce315032ca0c17ef8d1e051a824d3883eef0872",
-      "chunks": 12,
+      "sha256": "d34e34a5e0479f63bbf92ed0cc03ae86e3d68a547df91b6dfb43c8f03f698851",
+      "chunks": 14,
       "title": "Admin rollout guide",
       "status": "indexed",
       "reason": "",
@@ -8914,7 +8914,7 @@
       "summary": "Explains ChatGPT Work credit usage, cost estimation, and workspace spending controls for organizations."
     },
     "https://learn.chatgpt.com/docs/enterprise/cloud-local-access.md": {
-      "sha256": "8c54c8f37f5afdafcaccc5c08c3288c258be6233af3ffa78054dd94ee4ec7a26",
+      "sha256": "1b4eefaecf92b1b80c6a90ac81f4aa17d3cdf9cc2d3b925b5f48ffe5fcd3bf80",
       "chunks": 20,
       "title": "Local computer access for Work Cloud and dots",
       "status": "indexed",
@@ -9058,8 +9058,8 @@
       "summary": "Step-by-step instructions for connecting and configuring Prisma AIRS as a security guardrail for Codex prompts."
     },
     "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md": {
-      "sha256": "a93b1c51dee515c7284b067f5ed873bc6f78d37b0e5f7fb78516446f975ebc5a",
-      "chunks": 11,
+      "sha256": "7986720ff2c2bcd1e8e878e262c8848d68c2c018dec0f50e2fcc301d4256168e",
+      "chunks": 12,
       "title": "Roles and workspace permissions",
       "status": "indexed",
       "reason": "",
@@ -9162,7 +9162,7 @@
       "summary": "Explains how to deploy the Windows app using enterprise management tools such as Intune and SCCM."
     },
     "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md": {
-      "sha256": "af49245dc0f9414f744b90ac3d56f7a10b22f5c231eb2ae5200e059a5dad07e5",
+      "sha256": "b23cb9118c67d956577d56944ce6461ce52347ddad9b4ef69b0a180bcb6296bc",
       "chunks": 36,
       "title": "ChatGPT admin FAQ",
       "status": "indexed",
