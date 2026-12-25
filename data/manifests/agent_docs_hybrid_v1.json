@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-24",
+  "indexed_at": "2026-12-25",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "023d4d7ff7ddf62b62c7414b31730e23f2809c50ce22b6ed4fc7ba4e20eaa045",
+      "sha256": "728ea0b933dd526dc978d274349fb8cf4fb02f1dbcccb58ecfba8a8302e830ea",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -1434,7 +1434,7 @@
       "summary": "A hands-on guide to installing Claude Code, signing in, and using the terminal CLI for common development tasks."
     },
     "https://code.claude.com/docs/en/remote-control.md": {
-      "sha256": "62a25327aab381c370e06c73bf90f2e103652fc4aca4cbcfabd6bcf567c75d99",
+      "sha256": "2a8721c9810d4fbafdd4191e290b15bb1e18ebed4879f8cc787b1c4454b7708b",
       "chunks": 54,
       "title": "Continue local sessions from any device with Remote Control",
       "status": "indexed",
@@ -10042,8 +10042,8 @@
       "summary": "A hands-on tutorial for building an LLM-powered MCP client that connects to MCP servers."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md": {
-      "sha256": "8bf8c04eb4835461091d3a6f29c690e8fd6ecdbe46c69be9fc241ac11246c0a6",
-      "chunks": 41,
+      "sha256": "13b216dfefe0b02c5b7c52e7a77d80105823f9782e66cb8c0fac4962ba51f8d9",
+      "chunks": 43,
       "title": "Build an MCP server",
       "status": "indexed",
       "reason": "",
