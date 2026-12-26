@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-25",
+  "indexed_at": "2026-12-26",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -522,8 +522,8 @@
       "summary": "Explains how to configure Claude Code to use the Claude API with AWS authentication, IAM access control, and Marketplace billing."
     },
     "https://code.claude.com/docs/en/claude-projects.md": {
-      "sha256": "58a0b61f4c27a7a91637db5890ff406b77e83edee7b33365aaba3e200dcb00a0",
-      "chunks": 63,
+      "sha256": "13ab63b3cf41583446921269d2658e291b3043923a0cbe0d077cc26f925c3803",
+      "chunks": 65,
       "title": "Let Claude coordinate ongoing work with Projects",
       "status": "indexed",
       "reason": "",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "728ea0b933dd526dc978d274349fb8cf4fb02f1dbcccb58ecfba8a8302e830ea",
+      "sha256": "e6edfcf84d863b5d85a3273e947b191b0141eedb6b751cc74ff742dd78512b1e",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -770,8 +770,8 @@
       "summary": "Explains the requirements and steps for running Claude Code Desktop sessions inside a WSL 2 distribution."
     },
     "https://code.claude.com/docs/en/desktop.md": {
-      "sha256": "f4f4ffc1687588e9c10b41abb555ce7f0e191f33dc2a54b6b4b436f620c1691b",
-      "chunks": 137,
+      "sha256": "0d66b5249d81840b1f857ab1f7027ece2ab7b1f296e33f38c5ccb6f19f0dba02",
+      "chunks": 138,
       "title": "Desktop application",
       "status": "indexed",
       "reason": "",
@@ -1010,7 +1010,7 @@
       "summary": "Explains how to use an organization’s existing LLM gateway with Claude Code and links to setup and rollout guidance."
     },
     "https://code.claude.com/docs/en/managed-mcp.md": {
-      "sha256": "999d6a97ec429c096f9d1a850a239e407613362d0a3361283e8b4bead6bf15ce",
+      "sha256": "6bd9f580732c675f3550e805d1bba414da2bea5983d8efac365b42d8a5da2623",
       "chunks": 34,
       "title": "Control MCP server access for your organization",
       "status": "indexed",
@@ -1018,7 +1018,7 @@
       "summary": "Explains how administrators configure and restrict MCP server access across an organization."
     },
     "https://code.claude.com/docs/en/managed-settings.md": {
-      "sha256": "d1dbe3a74763d23ef77d60d6b125bec91d81e8152a392faa372a87c5aedf360f",
+      "sha256": "459df77415a0c8804facb93f1d5efc2d2ae7ef8e663fbb0cdd43703dc9ed9c93",
       "chunks": 40,
       "title": "Deploy managed settings",
       "status": "indexed",
@@ -1034,7 +1034,7 @@
       "summary": "A step-by-step guide to connecting, verifying, and troubleshooting an MCP server in Claude Code."
     },
     "https://code.claude.com/docs/en/mcp.md": {
-      "sha256": "28f5249834d21693e4a28fb9f9979ca9dcfb0e68c75ce2be362202d4b18ed957",
+      "sha256": "c3731a49fe48730a0b3dc56be16bf364b3249d8691f409ccb69ce656a572112b",
       "chunks": 147,
       "title": "Connect Claude Code to tools via MCP",
       "status": "indexed",
@@ -1114,8 +1114,8 @@
       "summary": "Explains Claude Code permission modes, what actions they allow, and how to switch or configure them."
     },
     "https://code.claude.com/docs/en/permissions.md": {
-      "sha256": "3856b91b3e3ef69b8e0457d4fe06e9c32bf05d3f0a3b64754d4dc11217e7915b",
-      "chunks": 63,
+      "sha256": "ca442fd8cb68d43768a1631ba90937c73693fa1c5f4ce768c2cece3d991d1079",
+      "chunks": 64,
       "title": "Configure permissions",
       "status": "indexed",
       "reason": "",
@@ -1210,7 +1210,7 @@
       "summary": "Explains how to install, configure the scope of, update, and remove Claude Code plugins and add marketplaces."
     },
     "https://code.claude.com/docs/en/plugins/loading.md": {
-      "sha256": "e8f3f028fcbe7ccbba08214c2c7f86c386c47a05f5d2c02352273a0e2fd27124",
+      "sha256": "49853be32e5125780e5dee6458e1a7644a240cc0c1fb14659f748e3b19a64e4a",
       "chunks": 39,
       "title": "Plugin loading reference",
       "status": "indexed",
@@ -1642,7 +1642,7 @@
       "summary": "Explains how to configure and run Claude Code cloud sessions on infrastructure your organization controls."
     },
     "https://code.claude.com/docs/en/server-managed-settings.md": {
-      "sha256": "5c3469aa01cbc221725e913418eb7bb919c2f8d6e55b65edfd9b75c8cba07ef7",
+      "sha256": "4bba7381af76326deb9793d31a4a5c9d9e2cf07b43cc64fa87a3e665f70948f4",
       "chunks": 39,
       "title": "Configure server-managed settings",
       "status": "indexed",
@@ -1834,8 +1834,8 @@
       "summary": "Explains how to use dynamic workflows to orchestrate subagents for large or complex tasks."
     },
     "https://code.claude.com/docs/en/worktrees.md": {
-      "sha256": "24b51397ba5aa34682ae16259bb40ef64621f18a66bb6c39a2fdc35ed06f0ade",
-      "chunks": 37,
+      "sha256": "240ed55c634c86a7cb26b7c037f2e1598061a11306a30de9ab3eeef1baa87676",
+      "chunks": 38,
       "title": "Run parallel sessions with worktrees",
       "status": "indexed",
       "reason": "",
@@ -10034,15 +10034,15 @@
       "summary": ""
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client.md": {
-      "sha256": "190e6c4b064524a02999ddb9aa47e0ba18c984dce7c83493bad21d6c5d8f343f",
-      "chunks": 41,
+      "sha256": "c3d93997d259187a0f28e863e83025377872963fd2eff8a7fb969e6031cddcf8",
+      "chunks": 43,
       "title": "Build an MCP client",
       "status": "indexed",
       "reason": "",
       "summary": "A hands-on tutorial for building an LLM-powered MCP client that connects to MCP servers."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md": {
-      "sha256": "13b216dfefe0b02c5b7c52e7a77d80105823f9782e66cb8c0fac4962ba51f8d9",
+      "sha256": "70046b419b7a9e8c08c7ae2e8568b8eb128149cbd2fa12da5c7cd878bf31e09d",
       "chunks": 43,
       "title": "Build an MCP server",
       "status": "indexed",
@@ -10098,16 +10098,16 @@
       "summary": "An overview of MCP’s architecture, scope, core concepts, and data-layer protocol."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts.md": {
-      "sha256": "ff7a6fb110a1e5fa4f0083c1bd396bfb13d48c8b576dfe63bc55eedd7554b3e5",
-      "chunks": 10,
+      "sha256": "fe8f5ac0cb9dc1f9d76debae1182294ffeedb1e46b89375f5e89b52cd04b6a7d",
+      "chunks": 11,
       "title": "Understanding MCP clients",
       "status": "indexed",
       "reason": "",
       "summary": "Explains MCP clients, how they differ from host applications, and the features they can provide to servers."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts.md": {
-      "sha256": "6fb352ef78dd6ab6fb15867e53df2da8837020c95700d332380a338a2d67d416",
-      "chunks": 20,
+      "sha256": "6ca5aeec1c937ea1b1cae92584a688cb848a0e70da9ebc692f8ed8efa0377fb6",
+      "chunks": 21,
       "title": "Understanding MCP servers",
       "status": "indexed",
       "reason": "",
@@ -10130,7 +10130,7 @@
       "summary": "This page is a directory of official MCP SDKs that links to their separate documentation sites."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging.md": {
-      "sha256": "ce279bcd92e1e6c8447bfe66d40266922f609132e87700751e0183d0219c8d57",
+      "sha256": "0f13309bbbe482595e1349753776dc8f938472a49e90b9b55177459936feaaf2",
       "chunks": 19,
       "title": "Debugging",
       "status": "indexed",
@@ -10146,7 +10146,7 @@
       "summary": "Explains how to use the MCP Inspector’s web, CLI, and terminal interfaces to test and debug MCP servers."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization.md": {
-      "sha256": "75139322741bbbf9fe10dbd4cb70a2a221c8a9466adf59c7666ab8755ab5d33d",
+      "sha256": "9053b7b1c36d5a32d0cccbe8fa1a42568d7b2f0ad7c454d1bdde4b16ac752974",
       "chunks": 13,
       "title": "Authorization",
       "status": "indexed",
@@ -10194,7 +10194,7 @@
       "summary": "Explains how the Inspector configures and negotiates legacy, automatic, and modern MCP protocol eras."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes.md": {
-      "sha256": "98261ff43c4439e7f51f73ff4fea59ab54c8d1ceebc0f608355a8039ae462fb7",
+      "sha256": "66b531468595a0aca5fd076cce0899eb8c22de0a3bde8b3926506e48fac2f111",
       "chunks": 15,
       "title": "Recipes",
       "status": "indexed",
@@ -10250,7 +10250,7 @@
       "summary": "A technical guide to MCP security risks, attack vectors, and mitigations for implementers and server operators."
     },
     "https://modelcontextprotocol.io/extensions/apps/build.md": {
-      "sha256": "00f86df37ecdb390916d606e4a561c9f4a17c1a068fbfb8dbc75ac87dfa537e6",
+      "sha256": "78f9aee0eeba215394175d328cd341ca49c32d691403d147ccf8e619527c3157",
       "chunks": 16,
       "title": "Build an MCP App",
       "status": "indexed",
@@ -10258,7 +10258,7 @@
       "summary": "A getting-started guide to scaffolding and building interactive MCP Apps."
     },
     "https://modelcontextprotocol.io/extensions/apps/overview.md": {
-      "sha256": "1ba87fccde53ee30bf40a75fd1a5eef2d8fd17f2a9d68ced697618a23d68288e",
+      "sha256": "b71bc2c366460c38ee22ce6b6fdd76671daeeb4a6e0c0cf64dc11a08b2095a21",
       "chunks": 9,
       "title": "MCP Apps",
       "status": "indexed",
@@ -10266,7 +10266,7 @@
       "summary": "An introductory overview of MCP Apps, explaining how interactive interfaces work inside MCP hosts and why they are useful."
     },
     "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization.md": {
-      "sha256": "9fd25683600e4d56737840e28602a8ee4b946d239bb221d6f2aaa893550b7079",
+      "sha256": "373c3e9d8914830e46a4355ba238d8f3b437efedb6dc07013fc778ba15712b9a",
       "chunks": 12,
       "title": "Enterprise-Managed Authorization",
       "status": "indexed",
@@ -10274,7 +10274,7 @@
       "summary": "An overview of enterprise-managed authorization for MCP, describing centralized access control through an identity provider and linking to the technical specification."
     },
     "https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials.md": {
-      "sha256": "769488ad37d0cbdf0b9a427daafb4826e8fa2ed13e979b870b6f9156e5c5becc",
+      "sha256": "24dad765b1876a6c08deb198032c27d860d583529d937d9b1135b9510c5df871",
       "chunks": 14,
       "title": "OAuth Client Credentials",
       "status": "indexed",
@@ -10282,7 +10282,7 @@
       "summary": "Explains the MCP OAuth Client Credentials extension for machine-to-machine authentication and when to use it."
     },
     "https://modelcontextprotocol.io/extensions/client-matrix.md": {
-      "sha256": "d3614201bbd12f16337b29e3f0cc03892867dce2523739b2a498c5ea5ca52f76",
+      "sha256": "81425b13f5bdb6701b9f4a51b255011ab955d0b39f635812f1c4d0d2003f9622",
       "chunks": 12,
       "title": "Extension Support Matrix",
       "status": "indexed",
@@ -10434,7 +10434,7 @@
       "summary": "Specifies security requirements for implementing authorization in MCP clients and servers."
     },
     "https://modelcontextprotocol.io/specification/2026-07-28/basic/index.md": {
-      "sha256": "b139066167aaf98d13158eb795e3484a034b83a00a2b7b6a1b730273fb92ec78",
+      "sha256": "3318de85cb001611558818fe7bd8383292a888f060a68a466a56cdd40ae7b17a",
       "chunks": 26,
       "title": "Overview",
       "status": "indexed",
@@ -10498,7 +10498,7 @@
       "summary": "This page specifies the stdio transport’s message format and communication requirements for MCP clients and servers."
     },
     "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http.md": {
-      "sha256": "ccc1ecf8227d2781a6ccee644ed45785ffcc20adb491f148af3e1c33943e4433",
+      "sha256": "1a9d780c1546a75c1b4ecc10dc8f48cb804363f6d96066449068936a68748d34",
       "chunks": 22,
       "title": "Streamable HTTP",
       "status": "indexed",
@@ -10514,7 +10514,7 @@
       "summary": "Defines protocol versioning, capability negotiation, and compatibility between modern and legacy MCP implementations."
     },
     "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md": {
-      "sha256": "4cc617ae8da421a22bee229a1a5811cc4d5b3a1c9ea51c28521964fc6897c138",
+      "sha256": "d97ba13f7da6b4d5af908a18dc8815c9688e57305889253dc99214f455c14a81",
       "chunks": 26,
       "title": "Elicitation",
       "status": "indexed",
@@ -10554,7 +10554,7 @@
       "summary": "The authoritative MCP protocol specification, defining requirements for implementations."
     },
     "https://modelcontextprotocol.io/specification/2026-07-28/schema.md": {
-      "sha256": "c3f669377ed7e92b3b5e32bc23ca234610b31c45339990cdaa52f7f4edd54141",
+      "sha256": "74e20fb2793f28b45f5cf773c9d7bb4a578dcb92c271fd7ae3eb06faaefc19a2",
       "chunks": 162,
       "title": "Schema Reference",
       "status": "indexed",
