@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-26",
+  "indexed_at": "2026-12-27",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "e6edfcf84d863b5d85a3273e947b191b0141eedb6b751cc74ff742dd78512b1e",
+      "sha256": "c77d488257fb9cc467e4f685ea3042447c35c7b45e47718ced04050613034b99",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -10042,8 +10042,8 @@
       "summary": "A hands-on tutorial for building an LLM-powered MCP client that connects to MCP servers."
     },
     "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md": {
-      "sha256": "70046b419b7a9e8c08c7ae2e8568b8eb128149cbd2fa12da5c7cd878bf31e09d",
-      "chunks": 43,
+      "sha256": "a769f5d1653efc33035bb3333f72e0bd6d6c530e8ab943b6236a4d6bd42c6e15",
+      "chunks": 45,
       "title": "Build an MCP server",
       "status": "indexed",
       "reason": "",

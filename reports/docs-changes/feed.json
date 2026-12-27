@@ -1,6 +1,23 @@
 {
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "days": [
+    {
+      "added": [],
+      "changed": [
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-tag.md"
+        },
+        {
+          "new_sections": [],
+          "product": "mcp",
+          "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md"
+        }
+      ],
+      "day": "2026-12-27",
+      "removed": []
+    },
     {
       "added": [],
       "changed": [
@@ -5646,18 +5663,6 @@
           "url": "https://learn.chatgpt.com/docs/use-chatgpt.md"
         }
       ]
-    },
-    {
-      "added": [],
-      "changed": [
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-tag.md"
-        }
-      ],
-      "day": "2026-12-13",
-      "removed": []
     }
   ]
 }
