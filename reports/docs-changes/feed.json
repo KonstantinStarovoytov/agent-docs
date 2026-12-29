@@ -1,6 +1,554 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "days": [
+    {
+      "added": [],
+      "changed": [
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/configuration.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/overview.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/python.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/subagents.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/typescript.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-sdk/user-input.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/agent-view.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/amazon-bedrock.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/approvals-classifiers.md"
+        },
+        {
+          "new_sections": [
+            "Policy file syntax"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/approvals-policy.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/approvals-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/artifacts.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/authentication.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/auto-mode-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/best-practices.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/channels-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/channels.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/chrome.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp.md"
+        },
+        {
+          "new_sections": [
+            "Run `/big-bets`",
+            "Start a job from the `/big-bets` results",
+            "Your organization doesn't allow this upload",
+            "`Sign in again to load this session` in a cloud session"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-directory.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-projects.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-security.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-ship.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-tag.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/cli-reference.md"
+        },
+        {
+          "new_sections": [
+            "Fix a Go module that fails to download"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/cloud-environments.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/code-mode.md"
+        },
+        {
+          "new_sections": [
+            "Set a monthly spend limit for a repository"
+          ],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/code-review-costs.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/code-review-local.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/code-review-troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/context-window.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/debug-your-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/env-vars.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/errors.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/fast-mode.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/feature-availability.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/github-actions-cloud-providers.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/github-enterprise-server.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/headless.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/hooks-guide.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/hooks.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/interactive-mode.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/keybindings.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/large-codebases.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/llm-gateway-connect.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/llm-gateway-protocol.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/mcp-quickstart.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/mcp.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/memory.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/model-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/monitoring-usage.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/network-config.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/output-styles.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/permissions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugin-evals.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/cli-hints.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/cli-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/code-intelligence.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/loading.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/manifest-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/marketplace-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/measure.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/mods/create.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/mods/events.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/mods/overview.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/mods/test.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/publish.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/plugins/troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/pr-steward-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/prompt-caching.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/routines.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sandbox-environments.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sandbox-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sandbox-setup.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/scheduled-tasks.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/security-guidance.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sessions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/settings-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/statusline.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/sub-agents.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/tools-reference.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/troubleshooting.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/voice-dictation.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/vs-code-guide.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/vs-code.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/workflows.md"
+        },
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/worktrees.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/account/teams/members.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent.md"
+        },
+        {
+          "new_sections": [
+            "Chat visibility"
+          ],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/settings.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/minimum-version.md"
+        },
+        {
+          "new_sections": [
+            "Turn off personal API key creation",
+            "Before turning this off"
+          ],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/security/api-keys.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/security/trusted-issuers.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/developers/advanced-api-usage/deferred-chat-completions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md"
+        },
+        {
+          "new_sections": [],
+          "product": "mcp",
+          "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client.md"
+        },
+        {
+          "new_sections": [],
+          "product": "mcp",
+          "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md"
+        }
+      ],
+      "day": "2026-12-29",
+      "removed": []
+    },
     {
       "added": [],
       "changed": [
@@ -5169,734 +5717,6 @@
       ],
       "day": "2026-12-16",
       "removed": []
-    },
-    {
-      "added": [
-        {
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/features/skydive.md"
-        },
-        {
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/get-started-with-chatgpt.md"
-        }
-      ],
-      "changed": [
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/admin-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/python.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/typescript.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-teams.md"
-        },
-        {
-          "new_sections": [
-            "Sync to a design system that moved from standalone Claude Design"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/artifacts.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/authentication.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway-on-aws.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-tag.md"
-        },
-        {
-          "new_sections": [
-            "Network access with the unified HIPAA configuration",
-            "Fix blocked Claude API calls"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/cloud-environments.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-review-costs.md"
-        },
-        {
-          "new_sections": [
-            "Show nits and pre-existing bugs"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-review-local.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/commands.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/env-vars.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/errors.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/gateways.md"
-        },
-        {
-          "new_sections": [
-            "Set up Claude Code for a HIPAA-ready organization",
-            "Back up local work",
-            "Cloud sessions and Remote Control under the HIPAA configuration",
-            "Check which configuration is applied",
-            "What applying the unified configuration changes",
-            "Turn on cloud sessions and Remote Control",
-            "What developers see in cloud sessions"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/hipaa-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway-connect.md"
-        },
-        {
-          "new_sections": [
-            "Debug auto mode checks",
-            "Compare a logged auto mode request"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway-protocol.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway-rollout.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/managed-settings.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/mcp.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/model-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permission-modes.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permissions.md"
-        },
-        {
-          "new_sections": [
-            "Deprecated `claude-community` marketplace"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/anthropic-marketplaces.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/install.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/overview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/security.md"
-        },
-        {
-          "new_sections": [
-            "Run PR Steward on pull requests from bots",
-            "Decide which bots to trust and limit what PR Steward can reach",
-            "Check the GitHub Actions workflows that PR Steward triggers",
-            "Turn on PR Steward for a bot",
-            "When PR Steward starts on pull requests from bots",
-            "Spending limit for pull requests from bots",
-            "Pull requests from bots with auto-merge on",
-            "Stop PR Steward on pull requests from bots"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/pr-steward-setup.md"
-        },
-        {
-          "new_sections": [
-            "PR Steward didn't start on a pull request from a bot",
-            "Comments PR Steward posts on a pull request from a bot"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/pr-steward.md"
-        },
-        {
-          "new_sections": [
-            "Remote Control availability"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/remote-control.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/routines.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-admin-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-environments.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandboxing.md"
-        },
-        {
-          "new_sections": [
-            "`inferenceIdpOidc`"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/settings-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/skills.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/tools-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/web-quickstart.md"
-        },
-        {
-          "new_sections": [
-            "Resume a run"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/workflows.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/zero-data-retention.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/chat-and-collaboration.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/agent-approvals-security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/agent-configuration/speed.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents.md"
-        },
-        {
-          "new_sections": [
-            "Use ChatGPT and Codex with Amazon Bedrock"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/amazon-bedrock.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/annotations-extensibility.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/app.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/appshots.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/artifacts-viewer.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/automations.md"
-        },
-        {
-          "new_sections": [
-            "Complete tasks on the web",
-            "How the cloud browser works",
-            "Start a browser task"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/browser.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/build-plugins.md"
-        },
-        {
-          "new_sections": [
-            "Skill descriptions in Codex CLI",
-            "Context budget for the initial skill list"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/build-skills.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/chrome-extension.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/code-review.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/computer-use.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/config-file/config-advanced.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/config-file/config-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/customization/memories.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/developer-settings.md"
-        },
-        {
-          "new_sections": [
-            "When to use ChatGPT, Codex, or a dot"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/computers-and-apps.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/getting-started.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory.md"
-        },
-        {
-          "new_sections": [
-            "Using the Admin plugin in ChatGPT"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/admin-plugin.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/admin-setup.md"
-        },
-        {
-          "new_sections": [
-            "ChatGPT cloud security"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security.md"
-        },
-        {
-          "new_sections": [
-            "ChatGPT local security"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security.md"
-        },
-        {
-          "new_sections": [
-            "ChatGPT task overview"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview.md"
-        },
-        {
-          "new_sections": [
-            "ChatGPT usage and cost"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access.md"
-        },
-        {
-          "new_sections": [
-            "Verify your first agent trace"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/compliance-api.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/dots-security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/shared-connections.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/skills.md"
-        },
-        {
-          "new_sections": [
-            "Usage insights for ChatGPT and Codex"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/usage-insights.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/usage-limits.md"
-        },
-        {
-          "new_sections": [
-            "ChatGPT admin FAQ",
-            "How does ChatGPT access data and context?",
-            "How does ChatGPT support enterprise privacy and data commitments?",
-            "How does ChatGPT usage translate into spend over time?"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/extend/mcp.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/extend/record-and-replay.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/features/voice.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/glossary.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/hooks.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/import.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/long-running-work.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/migrate-custom-gpts.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/mobile.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/model-selection.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/models.md"
-        },
-        {
-          "new_sections": [
-            "Match your writing style"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/personalize.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/pets.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/plugins.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/pricing.md"
-        },
-        {
-          "new_sections": [
-            "Ask a quick question in ChatGPT"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/projects.md"
-        },
-        {
-          "new_sections": [
-            "Ask for a quick answer",
-            "Give ChatGPT a multi-step task",
-            "Scope the task"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/prompting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/quickstart.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/reference/commands.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/reference/troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/remote-connections.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/sandboxing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/sites/data-and-connections.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/sites/managing-a-site.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/skills-and-plugins.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/visualizations.md"
-        },
-        {
-          "new_sections": [
-            "Research a topic with deep research"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/web-search.md"
-        },
-        {
-          "new_sections": [
-            "2. Start a chat or choose a project",
-            "3. Adjust reasoning if needed"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/web.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/webmcp.md"
-        },
-        {
-          "new_sections": [
-            "Give ChatGPT a task"
-          ],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/working-with-agents.md"
-        }
-      ],
-      "day": "2026-12-15",
-      "removed": [
-        {
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/get-started-with-work.md"
-        },
-        {
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/use-chatgpt.md"
-        }
-      ]
     }
   ]
 }
