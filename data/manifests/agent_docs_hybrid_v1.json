@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-29",
+  "indexed_at": "2026-12-30",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "a424d605e0ef50e1ca21e4d5767b4eeb5ba10d066c4929423543ddf9c1ca975f",
+      "sha256": "38c12b3105b37fbe5d1fc1d0c9be16d42da87f57faa03079dbbcf7060dc6f382",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -706,7 +706,7 @@
       "summary": "Explains how to create and use Claude Code deep links to launch prefilled terminal sessions and manage URL-handler registration."
     },
     "https://code.claude.com/docs/en/desktop-ios-simulator.md": {
-      "sha256": "a35448f4abbbe46b6a730fdad6e72cf6e83bb00eee364149e5f24c5cc2bec368",
+      "sha256": "22967307251d1cc41e7ff3ba5744736d3386776709ad43f866b5843167905cda",
       "chunks": 28,
       "title": "Test iOS apps in the simulator",
       "status": "indexed",
@@ -1450,7 +1450,7 @@
       "summary": "Explains how to configure Claude Code routines, their triggers, and where they run."
     },
     "https://code.claude.com/docs/en/sandbox-admin-config.md": {
-      "sha256": "7059350488d82f19d6dbe949240061de3e39230aad4cc8665a9255ce26a6852c",
+      "sha256": "776c2fa713a55af3a1114b64a081a5cf67a6d20f5e9c8223a221f85692965407",
       "chunks": 16,
       "title": "Require Bash sandboxing for your organization",
       "status": "indexed",
@@ -1666,7 +1666,7 @@
       "summary": "Provides copyable example settings files for personal, team, and organization-wide Claude Code configuration."
     },
     "https://code.claude.com/docs/en/settings-reference.md": {
-      "sha256": "265d294eee3d5f82e1153342e5737ab78a25defb05754282d52b24ef12e820a2",
+      "sha256": "e4c1b752a91d7e0a356782bef8386e73dcef179b6dbaf690d7514f5410590f94",
       "chunks": 365,
       "title": "All settings",
       "status": "indexed",
@@ -3610,7 +3610,7 @@
       "summary": "Documents the Admin API endpoints for accessing team data, including members, usage, spending, and model access."
     },
     "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md": {
-      "sha256": "890a2dbe2ff3974fcbdaf2e0ff9987244f3fbe39d9d6c6af1cdab446f88e5c0e",
+      "sha256": "3bc40933c969fd052bfd8885caaf7483f03cb0cd8b0397b3e2aafbe7f7afe187",
       "chunks": 10,
       "title": "Teams — Agentic settings",
       "status": "indexed",
@@ -3642,7 +3642,7 @@
       "summary": "Explains how team admins and members access, filter, download, and use Grok Build usage analytics."
     },
     "https://docs.grok.com/build/agents-window/account/teams/dashboard.md": {
-      "sha256": "5429c4fd310b7d8be104eef8edb08b07d673b910c185bce726b77a2b1a14a958",
+      "sha256": "b1aa1f3411b1c9995026f14982c00a69683cf4cb54709af07dd2948f2860e4eb",
       "chunks": 16,
       "title": "Teams — Dashboard",
       "status": "indexed",
@@ -4210,12 +4210,12 @@
       "summary": "This API overview page aggregates links to separate API and SDK documentation."
     },
     "https://docs.grok.com/build/agents-window/api/origin.md": {
-      "sha256": "41bab036a5909b63abe299f2aa6fa69830b9e72dd0afd76a64acfeda257972c9",
+      "sha256": "39233b922fb6b8e9718dc01b7240b524d2b397a32d701ce45d9be413577b5520",
       "chunks": 0,
       "title": "APIs — Origin API",
       "status": "quarantined",
-      "reason": "possible concatenation: 646 chunks",
-      "summary": "Reference for Origin’s REST API, including authentication, repository operations, and webhook integrations."
+      "reason": "possible concatenation: 670 chunks",
+      "summary": "Reference for Origin’s REST API, including authentication, repositories, pull requests, checks, and webhooks."
     },
     "https://docs.grok.com/build/agents-window/api/origin/acting-as-users.md": {
       "sha256": "f77474b16d1676ca06e8b2179c0e6b8ee6c1a45bf6190589f028638f34fe0740",
@@ -4226,8 +4226,8 @@
       "summary": "API reference explaining how Origin apps mint installation user tokens and act on behalf of namespace members."
     },
     "https://docs.grok.com/build/agents-window/api/origin/grants-api.md": {
-      "sha256": "f66154303bd225838f582a4e955a4000fec7c3475b48008e24c78610c4766781",
-      "chunks": 6,
+      "sha256": "783386a4d0709eb35e877507a19640744beab173c55bffb8a95d8c33c274f1f1",
+      "chunks": 8,
       "title": "APIs — Origin API — Grants API",
       "status": "indexed",
       "reason": "",
@@ -4242,11 +4242,11 @@
       "summary": "Reference documentation for the Origin MCP server’s endpoints, transport, permissions, and repository tools."
     },
     "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md": {
-      "sha256": "4fb815d5d3ff2a69c7581991d40540e79e88637b3ca22b6bc2c079f6b999569a",
+      "sha256": "86ac115b5bf2d8667e6be35b77b0c49c2b8d3d0a80283fd9719aedbef9abce25",
       "chunks": 0,
       "title": "APIs — Origin API — Origin MCP tools",
       "status": "quarantined",
-      "reason": "possible concatenation: 176 chunks",
+      "reason": "possible concatenation: 183 chunks",
       "summary": "A reference for the Origin MCP server’s tools, access levels, and JSON Schema parameters."
     },
     "https://docs.grok.com/build/agents-window/api/origin/migrations.md": {
@@ -4290,12 +4290,12 @@
       "summary": "Explains what cloud agents are and how their isolated development environments support parallel, collaborative coding work."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md": {
-      "sha256": "14c7422bbb3fdc16416ee64c0f4f07e98ee4a125b57658625b968dce44f1b26c",
+      "sha256": "c6c7b55494cf3b456dcf06e0bf814d22a797139b8f90f40d0c1319ca54eceff9",
       "chunks": 0,
       "title": "APIs — Cloud Agents API",
       "status": "quarantined",
       "reason": "possible concatenation: 261 chunks",
-      "summary": "Reference documentation for the Cloud Agents API, including endpoints for launching and managing agents and their environments."
+      "summary": "Reference for the Cloud Agents API, including authentication, endpoints, and agent management."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/api/v0.md": {
       "sha256": "2ca74d29bff5dd1fa23cf4e177b2773dc4b336d35fc321143ff72986ad899690",
@@ -4514,8 +4514,8 @@
       "summary": "Explains how to configure and use a personal machine as the execution environment for Grok Cloud Agents."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool.md": {
-      "sha256": "39b6d66b26f51e72e9aa9d830b1d53e9b6a736e342b1e8393a80c1981b02019e",
-      "chunks": 70,
+      "sha256": "8512e269ea6de954526f189d49f31b919522f1d9d02af1532a8862593a51bdbf",
+      "chunks": 71,
       "title": "Self-hosted machines — Pools",
       "status": "indexed",
       "reason": "",
@@ -4610,7 +4610,7 @@
       "summary": "An index of team and enterprise setup and governance guides for the Agents Window, linking to the detailed documentation."
     },
     "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring.md": {
-      "sha256": "52bf40708fbcf4fb892d49bb386960dc8b8ce085e685b0f45530ef79c59a4430",
+      "sha256": "bda05437de9c8cb8dae314521f1f963a96cf8d38b6fa26e0d3729c927a1803ec",
       "chunks": 39,
       "title": "Security and compliance — Compliance and monitoring",
       "status": "indexed",
@@ -4626,7 +4626,7 @@
       "summary": "A cross-surface index pointing to where enterprise controls are documented for the Agents Window and Grok Build TUI."
     },
     "https://docs.grok.com/build/agents-window/enterprise/custom-roles.md": {
-      "sha256": "b9bbfe4cd222997b57baa6bb679c9ac354a9d2fd43b80d87c19147c190532698",
+      "sha256": "785d4d8950e849a0fc9aacec5f3d0ffc86237105a4db6410088250197a39cded",
       "chunks": 17,
       "title": "Enterprise — Custom roles",
       "status": "indexed",
@@ -4666,7 +4666,7 @@
       "summary": "Explains Grok Build’s agent safety controls and LLM-steering mechanisms for configuring safer behavior."
     },
     "https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management.md": {
-      "sha256": "5d05c9a61867cc8b3525c1fd8ad42532995676593c03846984fcb8091382e4c8",
+      "sha256": "86fbc159d1497e65384b51fee0c62c1190b6d1b32b15db6c0dddc7e6fd7623f9",
       "chunks": 25,
       "title": "Security and compliance — Models and integrations",
       "status": "indexed",
@@ -4714,12 +4714,12 @@
       "summary": "Explains the Enterprise organization model, including teams, shared identity, SSO, and SCIM directory sync."
     },
     "https://docs.grok.com/build/agents-window/enterprise/per-repository-controls.md": {
-      "sha256": "add8f2402c38a2e763245b31dca9c8981dc2c33d4a0652ae279f137c600650df",
+      "sha256": "ced6bb700a6cc2672c91bd352f5a1902e40776479085860e768c942569896b82",
       "chunks": 0,
       "title": "Enterprise — Per-repository controls",
       "status": "quarantined",
       "reason": "model: other",
-      "summary": "This page is an overview mapping Grok Build controls to their scopes and linking to the pages that configure them."
+      "summary": "This page maps controls to their scopes and links to the pages that configure them."
     },
     "https://docs.grok.com/build/agents-window/enterprise/pooled-usage.md": {
       "sha256": "2886b942c493fab5d397340b9d6b42b9fead0d91129600d758debb23aff97e56",
@@ -5402,25 +5402,25 @@
       "summary": "Explains how Grok Build Router selects models, how its Auto modes differ, and how routing affects billing."
     },
     "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-5.md": {
-      "sha256": "fe07d39edbfd3904b858109411048121289df84244e36c20137edc90f8c8bc9c",
+      "sha256": "19598dcaa228ac043fba2033709a461e3a3b03a0a624c0363e38d9b9ebd6199f",
       "chunks": 11,
-      "title": "Models and usage — Grok 4.5",
+      "title": "Models and pricing — Grok 4.5 — When to use it",
       "status": "indexed",
       "reason": "",
       "summary": "Explains Grok 4.5’s capabilities, effort levels, plan restrictions, and when to use it versus Composer or newer models."
     },
     "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-6.md": {
-      "sha256": "df351cd205f8344e2e49cf42dd54a4c82274dcf094b535ee542c37c183f5db65",
+      "sha256": "7e3188e34ed6efd1f993ebf72f2919c3395d92a50b641a6cdfd873a8efbc9e31",
       "chunks": 11,
-      "title": "Models and usage — Grok 4.6",
+      "title": "Models and pricing — Grok 4.6 — When to use it",
       "status": "indexed",
       "reason": "",
       "summary": "Explains when to use Grok 4.6 and its available effort levels and defaults."
     },
     "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-7.md": {
-      "sha256": "0d0ad33e3599eac05c5e6cda084fe2ac01e744ada733a115c132800082706c79",
+      "sha256": "a61f48b1beffee3c14c197a3fbcebfc9936294be9540ba3e00a755863cd657e8",
       "chunks": 11,
-      "title": "Models and usage — Grok 4.7",
+      "title": "Models and pricing — Grok 4.7 — When to use it",
       "status": "indexed",
       "reason": "",
       "summary": "Explains Grok 4.7’s capabilities, context limits, and effort levels to help users choose and configure the model."
@@ -6242,12 +6242,12 @@
       "summary": "Explains how to use the Python SDK to run Grok Build agents locally or in the cloud."
     },
     "https://docs.grok.com/build/agents-window/sdk/typescript.md": {
-      "sha256": "40ce01949800069aa16cc1a0fdbd2be77a8bde297871eab27ee6172c0046b48c",
+      "sha256": "58314dd99442f73456204a08e0ea810b497bd99e5b6b72cc49d3206744f6bf41",
       "chunks": 0,
       "title": "SDKs — TypeScript",
       "status": "quarantined",
       "reason": "possible concatenation: 108 chunks",
-      "summary": "This page documents how to use the TypeScript SDK to run Grok Build agents locally or in the cloud."
+      "summary": "Reference documentation for using the Grok Build TypeScript SDK to run local and cloud agents from code."
     },
     "https://docs.grok.com/build/agents-window/security-review.md": {
       "sha256": "fc0b1a2696e359b702a00234debd0b0adb7e2a09880684ee21c7c70598aabc30",
@@ -6258,7 +6258,7 @@
       "summary": "Explains how to configure Security Review agents and describes supported source control providers and review behavior."
     },
     "https://docs.grok.com/build/agents-window/security.md": {
-      "sha256": "4c5fd459b2b0f8bb9c448f39f5d8775866c78ac66fef581b6789157219575058",
+      "sha256": "5fbadef18e9917d05e727ae5d9068aec06e4ab29c1fbb85af74d19ee7960369d",
       "chunks": 11,
       "title": "Access and identity — Security overview",
       "status": "indexed",
@@ -6274,7 +6274,7 @@
       "summary": "Explains API key and service token owners, permissions, and security practices for Grok Build."
     },
     "https://docs.grok.com/build/agents-window/security/network-controls.md": {
-      "sha256": "c6e11d64095c1dd29864442de288b90d24558957a5d94152e69880dd2f0c014c",
+      "sha256": "a710b9b2e31757e5eed6831068aaff573f228653abcb4013bfe3b7ee4649ffb5",
       "chunks": 16,
       "title": "Access and identity — Network controls",
       "status": "indexed",
@@ -6290,9 +6290,9 @@
       "summary": "Explains how to register and use OAuth applications for Grok Build with scoped user consent."
     },
     "https://docs.grok.com/build/agents-window/security/sessions.md": {
-      "sha256": "1007c6487d9d47760edd33b0ab51e6dbd19aba24da0c542bbab264257d3bce95",
+      "sha256": "9dda7e78c3144ef80e64dbd61ccbd4f347203a832102a71f91129b742f92a87b",
       "chunks": 12,
-      "title": "Security — Session management",
+      "title": "Access and identity — Session management",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to view and revoke Grok Build sessions, sign out everywhere, and optionally revoke personal API keys."
@@ -6322,8 +6322,8 @@
       "summary": "Explains the trusted issuer token-exchange endpoint, its grant types, and signing-key requirements."
     },
     "https://docs.grok.com/build/agents-window/security/workload-identity.md": {
-      "sha256": "5d1d404ac4413c114c3b1744c59476053912a78fa38f47f0295b9ade822a1ed1",
-      "chunks": 13,
+      "sha256": "03a2e1a4b195a2d8b18fa94d7f2f310f50f452236d8d2d07470a75781e019212",
+      "chunks": 14,
       "title": "Access and identity — Workload identity",
       "status": "indexed",
       "reason": "",
@@ -6970,7 +6970,7 @@
       "summary": "Explains how to correctly match function call outputs to call IDs when using the Grok Responses API."
     },
     "https://docs.grok.com/developers/advanced-api-usage/watermarking.md": {
-      "sha256": "46b012caf3ee6c936493e6cf42a696982e221c5208a566b87e8f2d5a22214f51",
+      "sha256": "e20adecb50f3df4b6bcc683e1cd7aeca629db76c61bb1881e91989fa3645615f",
       "chunks": 17,
       "title": "Run in production — Output watermarking",
       "status": "indexed",
@@ -6986,23 +6986,23 @@
       "summary": "Explains how to use WebSocket mode with the Responses API for persistent, stateful conversations."
     },
     "https://docs.grok.com/developers/community.md": {
-      "sha256": "295a7aface7d5aa670b5dadfad893b5d0e65ec9aa3591211086e15f0c7e5060d",
+      "sha256": "0587be957ee736bc9d2aed4fea003643d72a6015930f3c5f02e8ba0dff907924",
       "chunks": 4,
-      "title": "Platforms",
+      "title": "SDKs and integrations — Community integrations",
       "status": "indexed",
       "reason": "",
       "summary": "This page shows how to connect Grok to third-party SDKs and frameworks with code examples."
     },
     "https://docs.grok.com/developers/community/google-cloud-vertex-ai.md": {
-      "sha256": "c4f166cf135acae23db14b93616455633ac7e85620c1c92e7bf754d8e22d66a6",
+      "sha256": "d0ca2b2512410b53fde8bd1adbf889c024dfa2fe314a845fff857322af8cb0ea",
       "chunks": 16,
-      "title": "Platforms — Google Cloud Vertex AI",
+      "title": "SDKs and integrations — Community integrations — Google Cloud Vertex AI",
       "status": "indexed",
       "reason": "",
       "summary": "A setup guide for enabling and using Grok models through Google Cloud Vertex AI’s OpenAI-compatible API."
     },
     "https://docs.grok.com/developers/community/microsoft-foundry.md": {
-      "sha256": "0fb85a9444ede849329d945ca446baa90f679734765fef942141b59dce2b4b27",
+      "sha256": "d91d4e67438e589bba76a51c3ef5f4ee5237682886948ff893cc71c49793069d",
       "chunks": 24,
       "title": "SDKs and integrations — Community integrations — Microsoft Foundry",
       "status": "indexed",
@@ -7314,7 +7314,7 @@
       "summary": "A practical guide to configuring and using Grok text and reasoning models through the API."
     },
     "https://docs.grok.com/developers/model-capabilities/text/comparison.md": {
-      "sha256": "e5708d6db8fd5219d4cdd6080cf45036ab931037458212c4df0372b35414cf5c",
+      "sha256": "6c17eb7b5bb43c68fa5a5b1081831b6d41e3a5a7119cca7e4496eab711376c2c",
       "chunks": 10,
       "title": "Text and reasoning — Migrate to the Responses API",
       "status": "indexed",
@@ -7354,7 +7354,7 @@
       "summary": "Explains how to stream text responses from Grok models using SSE, with API examples and configuration guidance."
     },
     "https://docs.grok.com/developers/model-capabilities/text/structured-outputs.md": {
-      "sha256": "61bfec116f0472c249d3623f225495f24ea3de5eb99e26f635c592eea3f68e55",
+      "sha256": "fbe4bb3f168325c50d29779e207a34063b05718e475ae0312b6e8c3772d789d3",
       "chunks": 29,
       "title": "Text and reasoning — Structured outputs",
       "status": "indexed",
@@ -7514,7 +7514,7 @@
       "summary": "This page documents the batch inference API endpoint, including its request and response fields and examples."
     },
     "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md": {
-      "sha256": "506b21ba3a1c7f46e17943f50cbf3f5c2ecbb583d42bbcf08fecfb1e797cdff7",
+      "sha256": "ac51eb93fa419c19184f0bb9d5804768b45d6d379a26c8ea7dc78d29083091ea",
       "chunks": 12,
       "title": "Inference API — Chat completions",
       "status": "indexed",
@@ -7554,7 +7554,7 @@
       "summary": "This page documents the account API endpoint for retrieving API key details and its response fields."
     },
     "https://docs.grok.com/developers/rest-api-reference/inference/responses.md": {
-      "sha256": "2396b84bc8e99f2c588ffcdbfb0252a5cbf8ce00ca00cf0b248de6c0cf0bdb1f",
+      "sha256": "19f105e54fb62a86d8e126a85d50e5e4c8ff3307c6b9a340c436ceb7c77364fb",
       "chunks": 24,
       "title": "Inference API — Responses",
       "status": "indexed",
@@ -7802,7 +7802,7 @@
       "summary": "Instructions for creating and managing Grok Bots, including setting up a primary Bot."
     },
     "https://docs.grok.com/grok-bot/chat-and-collaboration.md": {
-      "sha256": "19c04a4f8e14c7ea6efcb4b4215e3ce94c5120c28a2d6a353787a8ec8e036e81",
+      "sha256": "0960d2a56c9e2e78b8939848efb9b9762fe652e431fe797f10819b5fc24e4a09",
       "chunks": 22,
       "title": "Work with your Bot — Message and collaborate",
       "status": "indexed",
@@ -7850,7 +7850,7 @@
       "summary": "Explains how IT teams deploy and update Grok Bot across organization devices."
     },
     "https://docs.grok.com/grok-bot/faq.md": {
-      "sha256": "2ff18627c5682ecb15bf80043b22dc53993c3c6bee2baba627a96d1ccf06d5fc",
+      "sha256": "d99aeb03dfe5e2e0233e50de1daae9d00e4695b4c06515211d524266aeb39a97",
       "chunks": 35,
       "title": "Reference and help — FAQ",
       "status": "indexed",
@@ -8002,7 +8002,7 @@
       "summary": "A security FAQ explaining Grok Bot’s isolation, access controls, and app-blocking behavior for teams and enterprises."
     },
     "https://docs.grok.com/grok-bot/security.md": {
-      "sha256": "93fc62c69b07cd8bee10149e8a021e57ffd84c5b8a54d1886285e79261ee74dd",
+      "sha256": "b0ccf06aa06df09098bb1bcad7a58025ffc078bd7d4ca09bf76e2737b9eab19a",
       "chunks": 21,
       "title": "Teams and enterprises — Security",
       "status": "indexed",
