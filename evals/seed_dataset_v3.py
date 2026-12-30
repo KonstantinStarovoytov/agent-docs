@@ -311,7 +311,7 @@ CASES = [
             },
             {
                 "vendor": "cursor",
-                "source_contains": "cursor.com/docs/subagents.md",
+                "source_contains": "docs.grok.com/build/agents-window/subagents.md",
                 "heading_contains": "When to use subagents",
             },
             {

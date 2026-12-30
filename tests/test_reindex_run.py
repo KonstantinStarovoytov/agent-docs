@@ -720,3 +720,78 @@ def test_a_failed_feed_write_does_not_stop_the_rest_of_the_run(
     assert smoke == ["ran"]
     out = capsys.readouterr().out
     assert "feed: not written (OSError)" in out and "/secret/path" not in out
+
+
+def _moved_site() -> tuple[reindex.Manifest, dict[str, str], list[SourceDocument]]:
+    """Ten pages moved from old/ to new/; the gate held the copies back."""
+    text = "# Page {i}\n" + " ".join(f"word{{i}}x{n}" for n in range(40))
+    old = {f"https://old/{i}.md": text.format(i=i) for i in range(10)}
+    new = [_doc(f"https://new/{i}.md", text.format(i=i)) for i in range(10)]
+    entries = {
+        url: reindex.ManifestEntry(
+            sha256=reindex.fingerprint(content), chunks=1, title="T"
+        )
+        for url, content in old.items()
+    }
+    for i, document in enumerate(new):
+        entries[document.url] = reindex.ManifestEntry(
+            sha256=reindex.fingerprint(document.content),
+            chunks=0,
+            title="T",
+            status="quarantined",
+            reason=f"duplicate of https://old/{i}.md",
+        )
+    return reindex.Manifest(indexed_at="2026-09-01", documents=entries), old, new
+
+
+def test_moved_site_stays_blocked_without_prune() -> None:
+    manifest, old, new = _moved_site()
+    deps, added, deleted = _deps(new, product_of={u: "p" for u in old})
+    deps.snapshots.texts.update(old)
+
+    result = reindex.run(manifest, deps, today=DAY)
+
+    assert result.exit_code == 3 and result.report.blocked
+    assert deleted == [] and added == []
+
+
+def test_prune_replaces_a_moved_site_in_one_run() -> None:
+    """The copies held back as duplicates come in as their originals leave."""
+    manifest, old, new = _moved_site()
+    deps, _added, deleted = _deps(new, product_of={u: "p" for u in old})
+    deps.snapshots.texts.update(old)
+
+    result = reindex.run(manifest, deps, today=DAY, prune=True)
+
+    assert result.exit_code == 0 and result.report.blocked == {}
+    assert set(old) <= set(deleted)
+    assert set(result.manifest.documents) == {d.url for d in new}
+    assert {e.status for e in result.manifest.documents.values()} == {"indexed"}
+    assert result.report.quarantined == []
+
+
+def test_duplicate_is_regated_once_its_original_has_gone() -> None:
+    """Its text did not change, so nothing else would ever look at it again."""
+    manifest, old, new = _moved_site()
+    left = {u: e for u, e in manifest.documents.items() if u not in old}
+    deps, _added, _deleted = _deps(new)
+
+    result = reindex.run(
+        reindex.Manifest(indexed_at="2026-09-01", documents=left), deps, today=DAY
+    )
+
+    assert {e.status for e in result.manifest.documents.values()} == {"indexed"}
+
+
+def test_prune_keeps_pages_that_only_failed_to_fetch() -> None:
+    manifest, old, new = _moved_site()
+    down = "https://old/3.md"
+    deps, _added, deleted = _deps(
+        new, product_of={u: "p" for u in old}, failures={down: "HTTP 503"}
+    )
+    deps.snapshots.texts.update(old)
+
+    result = reindex.run(manifest, deps, today=DAY, prune=True)
+
+    assert down not in deleted
+    assert result.manifest.documents[down].status == "indexed"

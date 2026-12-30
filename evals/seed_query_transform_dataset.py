@@ -37,7 +37,7 @@ INTENTS: list[dict[str, Any]] = [
             # wording; accepted on 2026-10-12 (full-corpus diagnostics).
             {
                 "vendor": "cursor",
-                "source_contains": "cursor.com/docs/skills.md",
+                "source_contains": "docs.grok.com/build/agents-window/skills.md",
                 "heading_contains": "Scoping a skill",
             },
         ],

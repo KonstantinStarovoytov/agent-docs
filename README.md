@@ -177,7 +177,7 @@ so `GET /mcp` answers 405; send everything with POST. Listed in the
 | Product | Source |
 |---|---|
 | Claude Code (incl. Agent SDK, plugins) | `code.claude.com/docs/llms.txt` |
-| Cursor | `cursor.com/llms.txt` |
+| Cursor (now Grok Build: editor and CLI) | `docs.grok.com/llms.txt`, `/build/` only |
 | Codex | `developers.openai.com/codex/llms.txt` |
 | MCP (latest spec, registry, extensions) | `modelcontextprotocol.io/llms.txt` |
 
