@@ -89,15 +89,20 @@ def test_vendor_configs_exclude_known_junk() -> None:
             "https://code.claude.com/docs/en/agent-sdk/examples.md",
         ],
         "cursor": [
-            "https://cursor.com/help/account-and-billing/refunds.md",
-            "https://cursor.com/ja/docs/bugbot.md",
-            "https://cursor.com/changelog.md",
-            "https://cursor.com/docs/release-notes.md",
-            "https://cursor.com/docs/release-notes/sdk.md",
-            "https://cursor.com/docs.md",
-            "https://cursor.com/docs/grok-bot.md",
-            "https://cursor.com/docs/account/teams/pricing.md",
-            "https://cursor.com/docs/enterprise/baa.md",
+            # The same llms.txt lists xAI's other products.
+            "https://docs.grok.com/overview.md",
+            "https://docs.grok.com/developers/quickstart.md",
+            "https://docs.grok.com/cookbook/examples/a.md",
+            "https://docs.grok.com/grok-bot/security/a.md",
+            "https://docs.grok.com/x-subscription/a.md",
+            "https://docs.grok.com/build.md",
+            "https://docs.grok.com/build/whats-new.md",
+            "https://docs.grok.com/build/agents-window/help.md",
+            "https://docs.grok.com/build/agents-window/help/account-and-billing/billing.md",
+            "https://docs.grok.com/build/agents-window/release-notes/sdk.md",
+            "https://docs.grok.com/build/agents-window/enterprise.md",
+            "https://docs.grok.com/build/agents-window/account/teams/pricing.md",
+            "https://docs.grok.com/build/agents-window/enterprise/baa.md",
         ],
         "codex": [
             "https://learn.chatgpt.com/docs/codex-manual.md",
@@ -126,7 +131,7 @@ def test_vendor_configs_keep_real_docs() -> None:
     by_product = {c.product: c for c in SOURCES}
     keep = {
         "claude-code": "https://code.claude.com/docs/en/plugins/create.md",
-        "cursor": "https://cursor.com/docs/rules.md",
+        "cursor": "https://docs.grok.com/build/agents-window/rules.md",
         "codex": "https://learn.chatgpt.com/docs/hooks.md",
         "mcp": "https://modelcontextprotocol.io/registry/about.md",
     }
@@ -134,15 +139,28 @@ def test_vendor_configs_keep_real_docs() -> None:
         assert _urls(loader.select_links([("t", url)], by_product[product])) == [url]
 
 
+def test_cursor_keeps_the_terminal_ui_docs() -> None:
+    """Cursor's CLI pages redirect to the Terminal UI section."""
+    cursor = next(c for c in SOURCES if c.product == "cursor")
+    url = "https://docs.grok.com/build/cli/headless-scripting.md"
+    assert _urls(loader.select_links([("t", url)], cursor)) == [url]
+
+
 def test_cursor_help_keeps_only_its_customization_part() -> None:
     cursor = next(c for c in SOURCES if c.product == "cursor")
     links = [
-        ("t", "https://cursor.com/help/customization/rules.md"),
-        ("t", "https://cursor.com/help/account-and-billing/refunds.md"),
-        ("t", "https://cursor.com/help/troubleshooting/login.md"),
+        ("t", "https://docs.grok.com/build/agents-window/help/customization/rules.md"),
+        (
+            "t",
+            "https://docs.grok.com/build/agents-window/help/account-and-billing/refunds.md",
+        ),
+        (
+            "t",
+            "https://docs.grok.com/build/agents-window/help/troubleshooting/login.md",
+        ),
     ]
     assert _urls(loader.select_links(links, cursor)) == [
-        "https://cursor.com/help/customization/rules.md"
+        "https://docs.grok.com/build/agents-window/help/customization/rules.md"
     ]
 
 
@@ -154,6 +172,6 @@ def test_large_references_are_allowed_past_the_size_heuristic() -> None:
         "https://code.claude.com/docs/en/agent-sdk/typescript.md",
         "https://code.claude.com/docs/en/agent-sdk/python.md",
         "https://modelcontextprotocol.io/specification/2026-07-28/schema.md",
-        "https://cursor.com/docs/api/origin/mcp/tools.md",
+        "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md",
     ):
         assert url in allowed, url

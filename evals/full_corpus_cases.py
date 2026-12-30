@@ -123,7 +123,10 @@ CASES: list[dict[str, Any]] = [
         "difficulty": "easy",
         "evidence": "cloud-agent/setup.md > Environment resolution order: .cursor/environment.json, personal, team",
         "relevant": [
-            {"vendor": "cursor", "source_contains": "/docs/cloud-agent/setup.md"},
+            {
+                "vendor": "cursor",
+                "source_contains": "/agents-window/cloud-agent/setup.md",
+            },
         ],
     },
     {
@@ -135,7 +138,10 @@ CASES: list[dict[str, Any]] = [
         "difficulty": "easy",
         "evidence": "account/teams/scim.md > Spend management: highest applicable spend limit",
         "relevant": [
-            {"vendor": "cursor", "source_contains": "/docs/account/teams/scim.md"},
+            {
+                "vendor": "cursor",
+                "source_contains": "/agents-window/account/teams/scim.md",
+            },
         ],
     },
     {
@@ -147,7 +153,7 @@ CASES: list[dict[str, Any]] = [
         "difficulty": "semantic",
         "evidence": "sdk/typescript.md > Session environment variables: cloud.envVars",
         "relevant": [
-            {"vendor": "cursor", "source_contains": "/docs/sdk/typescript.md"},
+            {"vendor": "cursor", "source_contains": "/agents-window/sdk/typescript.md"},
         ],
     },
     {

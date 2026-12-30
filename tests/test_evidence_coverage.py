@@ -15,7 +15,7 @@ def test_cases_are_unique_and_multi_aspect():
 def test_matches_target_requires_every_specified_field():
     result = {
         "vendor": "cursor",
-        "source": "https://cursor.com/docs/rules.md",
+        "source": "https://docs.grok.com/build/agents-window/rules.md",
         "heading": "Rules > Project rules > Glob pattern examples",
     }
     assert matches_target(
@@ -37,7 +37,8 @@ def test_coverage_requires_each_independent_evidence_group():
         ]
     }
     measured = coverage(
-        {"results": [{"source": "https://cursor.com/docs/rules.md"}]}, expected
+        {"results": [{"source": "https://docs.grok.com/build/agents-window/rules.md"}]},
+        expected,
     )
     assert measured == {
         "covered": ["rules"],

@@ -20,14 +20,14 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-mcp",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/mcp.md",
+                    "source_contains": "docs.grok.com/build/agents-window/mcp.md",
                 },
             },
             {
                 "id": "cursor-python-rule-glob",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/rules.md",
+                    "source_contains": "docs.grok.com/build/agents-window/rules.md",
                     "heading_contains": "Glob pattern",
                 },
             },
@@ -35,7 +35,7 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-subagents",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/subagents.md",
+                    "source_contains": "docs.grok.com/build/agents-window/subagents.md",
                 },
             },
         ],
@@ -154,14 +154,14 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-skills",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/skills.md",
+                    "source_contains": "docs.grok.com/build/agents-window/skills.md",
                 },
             },
             {
                 "id": "cursor-rules",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/rules.md",
+                    "source_contains": "docs.grok.com/build/agents-window/rules.md",
                 },
             },
         ],
@@ -177,7 +177,7 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-hooks",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/hooks.md",
+                    "source_contains": "docs.grok.com/build/agents-window/hooks.md",
                 },
             },
             {
@@ -322,7 +322,7 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-mcp",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/mcp.md",
+                    "source_contains": "docs.grok.com/build/agents-window/mcp.md",
                 },
             },
         ],
@@ -341,7 +341,7 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-mcp",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/mcp.md",
+                    "source_contains": "docs.grok.com/build/agents-window/mcp.md",
                 },
             },
         ],
@@ -374,7 +374,7 @@ CASES: list[dict[str, Any]] = [
                 "id": "cursor-hooks",
                 "target": {
                     "vendor": "cursor",
-                    "source_contains": "cursor.com/docs/hooks.md",
+                    "source_contains": "docs.grok.com/build/agents-window/hooks.md",
                 },
             },
             {

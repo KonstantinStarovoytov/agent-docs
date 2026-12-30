@@ -156,7 +156,7 @@ const ART = [
     '<i class=c>which keeps the free Qdrant cluster awake</i>'] },
   { name: 'The sources', ex: '', lines: [
     'code.claude.com/docs/llms.txt',
-    'cursor.com/llms.txt',
+    'docs.grok.com/llms.txt  (Cursor)',
     'developers.openai.com/codex/llms.txt',
     'modelcontextprotocol.io/llms.txt',
     '',

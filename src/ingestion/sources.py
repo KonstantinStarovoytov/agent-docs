@@ -49,16 +49,19 @@ ANTHROPIC = SourceConfig(
 CURSOR = SourceConfig(
     vendor="cursor",
     product="cursor",
-    index_url="https://cursor.com/llms.txt",
+    # Cursor's docs moved here in December 2026, renamed "Grok Build": the
+    # editor is /build/agents-window/, the CLI is the rest of /build/. Every
+    # cursor.com/docs address redirects to a page under /build/.
+    index_url="https://docs.grok.com/llms.txt",
     exclude=(
+        r"^/(?!build/)",  # the same llms.txt lists xAI's API, apps and plans
         # Help center: billing and account, out of scope. Its customization part (rules,
         # skills, MCP) is about the product and stays in: Kitden's list cites it.
-        r"^/help/(?!customization/)",
-        r"^/[a-z]{2}(-[a-z]{2,4})?/",  # translations: /es/, /ja/, /cn/ ...
+        r"/agents-window/help(\.md$|/(?!customization/))",
         r"changelog",
+        r"^/build/whats-new\.md$",  # release feed
         r"/release-notes",  # release feed, 242 chunks of changelog
-        r"^/docs\.md$",  # landing page
-        r"/docs/(api|enterprise|origin|security-agents)\.md$",  # link hubs
+        r"/agents-window/(api|enterprise|origin|security-agents)\.md$",  # link hubs
         r"/enterprise/(admin-setup-guide|security-hardening)\.md$",  # link hubs
         r"/self-hosted/integrations\.md$",  # partner directory
         r"/grok-bot\.md$",  # marketing overview
@@ -66,12 +69,14 @@ CURSOR = SourceConfig(
         r"/enterprise/baa\.md$",  # legal
     ),
     allow=(
-        "https://cursor.com/docs/api/origin/mcp/tools.md",
-        "https://cursor.com/docs/sdk/typescript.md",
-        "https://cursor.com/docs/sdk/python.md",
-        "https://cursor.com/docs/cloud-agent/api/endpoints.md",
-        "https://cursor.com/docs/account/teams/admin-api.md",
-        "https://cursor.com/docs/enterprise/privacy-and-data-governance.md",
+        "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md",
+        "https://docs.grok.com/build/agents-window/sdk/typescript.md",
+        "https://docs.grok.com/build/agents-window/sdk/python.md",
+        "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md",
+        "https://docs.grok.com/build/agents-window/account/teams/admin-api.md",
+        "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance.md",
+        # Indexed at its cursor.com address until the move; 117 chunks.
+        "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md",
     ),
 )
 

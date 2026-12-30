@@ -9,6 +9,7 @@ and every run writes a readable change report.
 
 import argparse
 import hashlib
+import re
 import statistics
 import sys
 from collections.abc import Callable
@@ -115,9 +116,16 @@ def decide_removals(
     missing: list[str],
     load: LoadResult,
     product_of: dict[str, str],
+    *,
+    prune: bool = False,
 ) -> RemovalDecision:
-    """Delete vanished pages, unless a vendor's index looks broken."""
+    """Delete vanished pages, unless a vendor's index looks broken.
+
+    `prune` is the owner's word that the pages are meant to go.
+    """
     gone = [u for u in missing if u not in load.failures]
+    if prune:
+        return RemovalDecision(delete=sorted(gone), blocked={})
     indexed: dict[str, int] = {}
     for url, entry in manifest.documents.items():
         if entry.status == "indexed":
@@ -138,6 +146,29 @@ def decide_removals(
         else:
             delete.extend(urls)
     return RemovalDecision(delete=sorted(delete), blocked=blocked)
+
+
+DUPLICATE_RE = re.compile(r"duplicate of (\S+?)(?:;|$)")
+
+
+def freed_duplicates(
+    manifest: Manifest, unchanged: list[str], going: set[str]
+) -> set[str]:
+    """Pages quarantined as copies of a page that is no longer indexed.
+
+    Their own text has not changed, so `diff` alone would never send them back
+    to the gate, and a moved page would be lost once its old address goes.
+    """
+    freed: set[str] = set()
+    for url in unchanged:
+        entry = manifest.documents[url]
+        match = DUPLICATE_RE.search(entry.reason)
+        if entry.status != "quarantined" or match is None:
+            continue
+        original = manifest.documents.get(match.group(1))
+        if original is None or original.status != "indexed" or match.group(1) in going:
+            freed.add(url)
+    return freed
 
 
 def failing_vendors(load: LoadResult) -> dict[str, str]:
@@ -206,15 +237,29 @@ def run(
     today: date,
     dry_run: bool = False,
     gate_report_only: bool = False,
+    prune: bool = False,
 ) -> RunResult:
     load = deps.load()
     plan = diff(manifest, load.documents)
     product_of = deps.product_of()
-    removals = decide_removals(manifest, plan.missing, load, product_of)
+    removals = decide_removals(manifest, plan.missing, load, product_of, prune=prune)
+    going = set(removals.delete)
+    freed = freed_duplicates(manifest, plan.unchanged, going)
+    if freed:
+        plan = replace(
+            plan,
+            added=[*plan.added, *(d for d in load.documents if d.url in freed)],
+            unchanged=[u for u in plan.unchanged if u not in freed],
+        )
     broken = failing_vendors(load)
     documents = dict(manifest.documents)
     medians = _medians(manifest, product_of)
-    indexed_texts = deps.snapshots.all_texts() if plan.added else {}
+    # A page leaving in this run is not an original to be a duplicate of.
+    indexed_texts = {
+        url: text
+        for url, text in (deps.snapshots.all_texts() if plan.added else {}).items()
+        if url not in going
+    }
     allowed = allowed_urls()
     declined = {
         url: d for url, d in load_decisions().items() if d.decision == "decline"
@@ -636,7 +681,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--prune",
         action="store_true",
-        help="Also delete indexed pages no source config selects.",
+        help=(
+            "Also delete indexed pages no source config selects, however many: "
+            "this confirms a removal the guard blocked."
+        ),
     )
     parser.add_argument(
         "--dry-run",
@@ -724,9 +772,14 @@ def main(argv: list[str] | None = None) -> int:
             today=datetime.now(UTC).date(),
             dry_run=args.dry_run,
             gate_report_only=args.gate_report_only,
+            prune=args.prune,
         )
         if args.prune and not args.dry_run:
+            # Pages in the index the manifest does not know. One that only
+            # failed to fetch today is still wanted.
             for url in orphans(_indexed_sources(), loaded.documents):
+                if url in loaded.failures:
+                    continue
                 print(f"  prune {url}")
                 _delete_source(url)
                 store.delete(url)
