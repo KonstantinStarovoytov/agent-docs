@@ -1,6 +1,183 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "days": [
+    {
+      "added": [
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/account/teams/admin-api.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/sdk/python.md"
+        },
+        {
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/sdk/typescript.md"
+        }
+      ],
+      "changed": [
+        {
+          "new_sections": [],
+          "product": "claude-code",
+          "url": "https://code.claude.com/docs/en/claude-tag.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/api/origin/migrations.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/bugbot.md"
+        },
+        {
+          "new_sections": [],
+          "product": "cursor",
+          "url": "https://docs.grok.com/build/agents-window/vulnerability-remediation.md"
+        }
+      ],
+      "day": "2026-12-31",
+      "removed": [
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/api.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/enterprise.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/enterprise.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/ai-features/agentic-coding.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/ai-features/vibe-coding.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/account-compromised.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/compliance.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/marketplace-security.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/regions.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/sso.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/agents-window/origin.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/build/whats-new.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/cookbook.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/developers/faq/billing.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/developers/faq/general.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/developers/migration/may-15-retirement.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok-bot/overview.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok-bot/security/data-and-privacy.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok/connectors.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok/faq.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/grok/overview.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/x-subscription/faq.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/x-subscription/google-play.md"
+        },
+        {
+          "product": "",
+          "url": "https://docs.grok.com/x-subscription/x-premium.md"
+        }
+      ]
+    },
     {
       "added": [],
       "changed": [
@@ -4125,889 +4302,6 @@
         }
       ],
       "day": "2026-12-18",
-      "removed": []
-    },
-    {
-      "added": [
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/bitbucket.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/github.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/playground.md"
-        },
-        {
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/single-tenant.md"
-        }
-      ],
-      "changed": [
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/admin-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/claude-code-features.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/cost-tracking.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/observability.md"
-        },
-        {
-          "new_sections": [
-            "Working directories you don't trust"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment.md"
-        },
-        {
-          "new_sections": [
-            "Subagent reports"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/subagents.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-sdk/typescript.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/agent-view.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/artifacts.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/authentication.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/auto-mode-classifier-billing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/checkpointing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/chrome.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-apps-gateway.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-directory.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-projects.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/claude-tag.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/cli-reference.md"
-        },
-        {
-          "new_sections": [
-            "Set up an environment with Claude"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/cloud-environments.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-mode.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/code-review-local.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/commands.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/computer-use.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/costs.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/cross-session-messaging.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/debug-your-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-quickstart.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-ssh-admin.md"
-        },
-        {
-          "new_sections": [
-            "`No route to host` on a Mac's local network"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-ssh.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop-wsl.md"
-        },
-        {
-          "new_sections": [
-            "Start a session from a centered prompt box"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/desktop.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/env-vars.md"
-        },
-        {
-          "new_sections": [
-            "`Sign in again to continue` in the Code tab"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/errors.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/feature-availability.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/features-overview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/fullscreen.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/github-enterprise-server.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/glossary.md"
-        },
-        {
-          "new_sections": [
-            "Restrict what Claude Code can reach from a developer's computer"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/hipaa-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/hooks-guide.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/hooks.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/interactive-mode.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/keybindings.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/large-codebases.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway-connect.md"
-        },
-        {
-          "new_sections": [
-            "Update Claude Code for custom model names"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/llm-gateway-protocol.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/managed-mcp.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/managed-settings.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/mcp.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/memory.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/model-config.md"
-        },
-        {
-          "new_sections": [
-            "Interpret higher request and token counts after upgrading Claude Code"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/monitoring-usage.md"
-        },
-        {
-          "new_sections": [
-            "Network variables in cloud and Claude Desktop sessions"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/network-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permission-modes.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/permissions.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugin-evals.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/cli-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/create.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/host-marketplace.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/install.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/loading.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/marketplace-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/measure.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/admin.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/api.md"
-        },
-        {
-          "new_sections": [
-            "Add a namespace to the mods API"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/create.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/events.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/interface.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/overview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/mods/reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/overview.md"
-        },
-        {
-          "new_sections": [
-            "Permissions warning after you install"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/plugins/troubleshooting.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/pr-steward-pull-requests.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/prompt-caching.md"
-        },
-        {
-          "new_sections": [
-            "Start a new session from your phone or browser"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/remote-control.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-admin-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sandbox-setup.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md"
-        },
-        {
-          "new_sections": [
-            "Replace the environment secret"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments-quickstart.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/self-hosted-environments.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sessions.md"
-        },
-        {
-          "new_sections": [
-            "`showNotificationPreviews`"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/settings-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/setup.md"
-        },
-        {
-          "new_sections": [
-            "/ship on GitLab, Bitbucket, or Azure DevOps",
-            "Claude Code can't use a self-hosted server's web API",
-            "/ship didn't commit or push by itself",
-            "A watch misses checks or comments",
-            "Claude skips a review bot's comments",
-            "Your session has a limited watch"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/ship-command-troubleshooting.md"
-        },
-        {
-          "new_sections": [
-            "Set up /ship and /steward",
-            "Get your change ready",
-            "Sign in to your code host",
-            "Connect a self-hosted server",
-            "What differs by code host",
-            "Open a pull request yourself",
-            "Run /ship in VS Code or the Desktop app",
-            "Add a reviewer or a review bot",
-            "Whose comments to trust",
-            "Where your GitLab, Bitbucket, or Azure DevOps token goes"
-          ],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/ship-command.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/skills.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/statusline.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/sub-agents.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/terminal-config.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/tools-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/ultrareview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/web-quickstart.md"
-        },
-        {
-          "new_sections": [],
-          "product": "claude-code",
-          "url": "https://code.claude.com/docs/en/worktrees.md"
-        },
-        {
-          "new_sections": [
-            "Read artifacts"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/cloud-agents.md"
-        },
-        {
-          "new_sections": [
-            "Keep the legacy format",
-            "Move a dashboard off legacy"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/opentelemetry.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/cloud-agent/api/v0.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/build/agents-window/vulnerability-remediation.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/computer-and-apps.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/how-grok-bot-works.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/mobile.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/settings-and-notifications.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/teams-and-enterprises.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/grok-bot/vault.md"
-        },
-        {
-          "new_sections": [
-            "Add a company name, billing address, or VAT / tax ID",
-            "Update an earlier invoice",
-            "Invoice email address",
-            "App Store and Google Play receipts"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/invoices-and-refunds.md"
-        },
-        {
-          "new_sections": [
-            "Merge a separate Grok Build account after your plan is active"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/multiple-cursor-accounts.md"
-        },
-        {
-          "new_sections": [
-            "Change your default card or remove a saved card",
-            "When an automatic payment agreement ends"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/payment-methods.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/pricing.md"
-        },
-        {
-          "new_sections": [
-            "I'm on a team plan. Can I refer friends?",
-            "What counts as connecting email?",
-            "When will I get my credit?",
-            "Can I earn more than $25 for one friend?",
-            "Does my credit expire?",
-            "Is there a limit on how many friends I can refer?",
-            "I invited a friend before referrals paid credit. What do I get?",
-            "Can I get cash instead of credit?"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/referral-program.md"
-        },
-        {
-          "new_sections": [
-            "Changing your email after unifying"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/sign-in.md"
-        },
-        {
-          "new_sections": [
-            "Add a separate Grok Build account after you already have The X Subscription",
-            "Can I unlink or separate my accounts?"
-          ],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/unify-accounts.md"
-        },
-        {
-          "new_sections": [],
-          "product": "cursor",
-          "url": "https://docs.grok.com/x-subscription/usage-limits.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/agent-approvals-security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/amazon-bedrock.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/config-file/config-reference.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/config-file/config-sample.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/controls.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/getting-started.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/agent-security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/permission-modes.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/sandboxing.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/sandboxing/auto-review.md"
-        },
-        {
-          "new_sections": [],
-          "product": "codex",
-          "url": "https://learn.chatgpt.com/docs/windows/windows-app.md"
-        },
-        {
-          "new_sections": [],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/sdk.md"
-        },
-        {
-          "new_sections": [],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector.md"
-        },
-        {
-          "new_sections": [
-            "DPoP (sender-constrained tokens)",
-            "Custom headers on OAuth requests",
-            "Issuer checks",
-            "Enterprise-managed authorization"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization.md"
-        },
-        {
-          "new_sections": [
-            "Events"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli.md"
-        },
-        {
-          "new_sections": [
-            "Node.js variables"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/configuration.md"
-        },
-        {
-          "new_sections": [],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing.md"
-        },
-        {
-          "new_sections": [
-            "Passing arguments",
-            "Events"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/mcpdo.md"
-        },
-        {
-          "new_sections": [
-            "Events"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/protocol-eras.md"
-        },
-        {
-          "new_sections": [],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes.md"
-        },
-        {
-          "new_sections": [
-            "Servers under test are untrusted input"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/security.md"
-        },
-        {
-          "new_sections": [
-            "Tools and forms",
-            "Sampling and elicitation requests"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui.md"
-        },
-        {
-          "new_sections": [
-            "One held connection per tab",
-            "Clearing OAuth state",
-            "Client Settings",
-            "Run history",
-            "Events"
-          ],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md"
-        },
-        {
-          "new_sections": [],
-          "product": "mcp",
-          "url": "https://modelcontextprotocol.io/extensions/client-matrix.md"
-        }
-      ],
-      "day": "2026-12-17",
       "removed": []
     }
   ]

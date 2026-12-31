@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-30",
+  "indexed_at": "2026-12-31",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "38c12b3105b37fbe5d1fc1d0c9be16d42da87f57faa03079dbbcf7060dc6f382",
+      "sha256": "764616277cdd51d2f85b9fa6e5998128ebc50a1a47a4f9e294d9de29988a152e",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -3553,14 +3553,6 @@
       "reason": "",
       "summary": "Explains how to change Cursor’s appearance, select or install themes, and configure related editor settings."
     },
-    "https://docs.grok.com/build.md": {
-      "sha256": "efe76f728ba3a4560ef7e1d919d101f0c08d8f1b9c4ff98b09d7434e7c05abd6",
-      "chunks": 0,
-      "title": "Get started — Overview",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This is a product landing page that mainly introduces Grok Build and links to its detailed documentation."
-    },
     "https://docs.grok.com/build/agents-window/account/enterprise/billing-groups.md": {
       "sha256": "8fda69a28261696a8f9ac26275f96ce1182b614459306ddbf65815fd221d2f9d",
       "chunks": 8,
@@ -3587,11 +3579,11 @@
     },
     "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md": {
       "sha256": "1dcb58c1776b8bb5d3e1d172f732fc2c368f913591baa5f7d1f7420b9e016b08",
-      "chunks": 0,
-      "title": "Admin API — Organization API",
-      "status": "quarantined",
-      "reason": "possible concatenation: 117 chunks",
-      "summary": "Reference documentation for organization-scoped API endpoints, authentication, and API key usage."
+      "chunks": 117,
+      "title": "APIs — Admin API — Organization API",
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans.md": {
       "sha256": "5e5110f0d9039a84c464272737d1ec8133ab36ae2e902d4b52fdc606f9eb20c4",
@@ -3602,12 +3594,12 @@
       "summary": "Reference page describing legacy Grok Build plans, prices, and how they compare with current subscription tiers."
     },
     "https://docs.grok.com/build/agents-window/account/teams/admin-api.md": {
-      "sha256": "b1aa4e3e0fca93845ae077d23e73de06ce6bedc60d288480fdadb3feff2a9475",
-      "chunks": 0,
+      "sha256": "922d9c45eea3891a86f14fb8626c53432d5daee08835959dbc5247c8be7e2b9d",
+      "chunks": 167,
       "title": "APIs — Admin API",
-      "status": "quarantined",
-      "reason": "possible concatenation: 165 chunks",
-      "summary": "Documents the Admin API endpoints for accessing team data, including members, usage, spending, and model access."
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md": {
       "sha256": "3bc40933c969fd052bfd8885caaf7483f03cb0cd8b0397b3e2aafbe7f7afe187",
@@ -4201,21 +4193,13 @@
       "reason": "",
       "summary": "Explains how to start and use realtime voice conversations with an agent across supported platforms."
     },
-    "https://docs.grok.com/build/agents-window/api.md": {
-      "sha256": "8d48028c40dc24f2564b649a01ec699c84305dacbaa1737008b8fdbe0c2498ad",
-      "chunks": 0,
-      "title": "APIs — API overview",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This API overview page aggregates links to separate API and SDK documentation."
-    },
     "https://docs.grok.com/build/agents-window/api/origin.md": {
-      "sha256": "39233b922fb6b8e9718dc01b7240b524d2b397a32d701ce45d9be413577b5520",
+      "sha256": "78171f02e9d5713f6f097fff113a68ee55099083c4633dc310bb6cb818ac4d83",
       "chunks": 0,
       "title": "APIs — Origin API",
       "status": "quarantined",
       "reason": "possible concatenation: 670 chunks",
-      "summary": "Reference for Origin’s REST API, including authentication, repositories, pull requests, checks, and webhooks."
+      "summary": "This page documents the Origin REST API, including authentication, protocol conventions, and endpoints for repositories and related resources."
     },
     "https://docs.grok.com/build/agents-window/api/origin/acting-as-users.md": {
       "sha256": "f77474b16d1676ca06e8b2179c0e6b8ee6c1a45bf6190589f028638f34fe0740",
@@ -4243,16 +4227,16 @@
     },
     "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md": {
       "sha256": "86ac115b5bf2d8667e6be35b77b0c49c2b8d3d0a80283fd9719aedbef9abce25",
-      "chunks": 0,
+      "chunks": 183,
       "title": "APIs — Origin API — Origin MCP tools",
-      "status": "quarantined",
-      "reason": "possible concatenation: 183 chunks",
-      "summary": "A reference for the Origin MCP server’s tools, access levels, and JSON Schema parameters."
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/api/origin/migrations.md": {
-      "sha256": "18cfb63e5cf9300f37a2337ca4bb6b4ffa208fa58c2a30faa9701fb5b4a0b51e",
+      "sha256": "35b6fdd0a259d6b17c67f129a82fc1a661f4bb579756b06f467d2e1a3c2a8c5a",
       "chunks": 16,
-      "title": "API",
+      "title": "APIs — Origin API — Migration API",
       "status": "indexed",
       "reason": "",
       "summary": "Documents Origin Migration API endpoints, authentication, scopes, and requirements for moving repositories between GitHub and Origin mirrors."
@@ -4266,9 +4250,9 @@
       "summary": "Explains how PR Routing & Approval assigns reviewers and approves low-risk pull requests."
     },
     "https://docs.grok.com/build/agents-window/bugbot.md": {
-      "sha256": "be7a8600d76f28e8e1b0e7bd77bfdbc9645985bebac37bc2427c2f0952435783",
+      "sha256": "666906d3e33ac03d7ecdd83816e3eb54bf874d882811d5fc1fed6df87eae0438",
       "chunks": 61,
-      "title": "Code review",
+      "title": "Code review — Bugbot",
       "status": "indexed",
       "reason": "",
       "summary": "Explains how Bugbot reviews pull requests, including triggers, context, and review limits."
@@ -4291,11 +4275,11 @@
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md": {
       "sha256": "c6c7b55494cf3b456dcf06e0bf814d22a797139b8f90f40d0c1319ca54eceff9",
-      "chunks": 0,
+      "chunks": 261,
       "title": "APIs — Cloud Agents API",
-      "status": "quarantined",
-      "reason": "possible concatenation: 261 chunks",
-      "summary": "Reference for the Cloud Agents API, including authentication, endpoints, and agent management."
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/api/v0.md": {
       "sha256": "2ca74d29bff5dd1fa23cf4e177b2773dc4b336d35fc321143ff72986ad899690",
@@ -4601,14 +4585,6 @@
       "reason": "",
       "summary": "Explains how to configure AWS Bedrock in Grok Build using an IAM role and permissions."
     },
-    "https://docs.grok.com/build/agents-window/enterprise.md": {
-      "sha256": "09fa7ad0e001a1cd993840e77fabe5d1ae346549c97d5a74bb46121f62db5923",
-      "chunks": 0,
-      "title": "Enterprise — Overview",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "An index of team and enterprise setup and governance guides for the Agents Window, linking to the detailed documentation."
-    },
     "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring.md": {
       "sha256": "bda05437de9c8cb8dae314521f1f963a96cf8d38b6fa26e0d3729c927a1803ec",
       "chunks": 39,
@@ -4731,11 +4707,11 @@
     },
     "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance.md": {
       "sha256": "506c3afc564968515151945f012bb3b6264824a0da0275969009cb99a82fb421",
-      "chunks": 0,
-      "title": "Enterprise — Privacy & data governance",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains Grok Build’s data flows, Privacy Mode, and data-retention guarantees for security and configuration reviews."
+      "chunks": 16,
+      "title": "Security and compliance — Privacy and data governance",
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise.md": {
       "sha256": "b024d9f904a5d279f0c3e40405c7e6aba66ce53071b5737a7e369123a1e29828",
@@ -4929,14 +4905,6 @@
       "reason": "",
       "summary": "A practical guide to configuring Grok Build workflows and integrating tools such as Linear for web development."
     },
-    "https://docs.grok.com/build/agents-window/help.md": {
-      "sha256": "3c2d1e91b16cfefb2421bb7795bdfdecfb5af6d47913da310fa3059ce9e0d73d",
-      "chunks": 0,
-      "title": "Get started — Help center",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This help-center landing page aggregates links to Agents Window guides and FAQs rather than providing substantive documentation itself."
-    },
     "https://docs.grok.com/build/agents-window/help/account-and-billing/billing.md": {
       "sha256": "51da20b2bf5d63c0855fd99c5fb0ee3ef66206f87cc7de7f75eee3f32dd25914",
       "chunks": 11,
@@ -4976,14 +4944,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Instructions for deleting a Grok Build account and details about what account deletion removes."
-    },
-    "https://docs.grok.com/build/agents-window/help/account-and-billing/enterprise.md": {
-      "sha256": "7686cb3213a58da8d94b1b00142f4872bf512910f6a08da18acd5338d5ddb312",
-      "chunks": 0,
-      "title": "Account and billing — Enterprise billing",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This page summarizes Enterprise plan benefits and directs readers to contact sales for pricing."
     },
     "https://docs.grok.com/build/agents-window/help/account-and-billing/on-demand-usage-for-mobile-subscriptions.md": {
       "sha256": "8372ff503d1f22478420165bc8c9f0c6cd0a59c4f9fd7c30f918718eaf98c98d",
@@ -5056,14 +5016,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains how to use Agent mode, including starting tasks, sending selected code, interrupting work, and reviewing changes."
-    },
-    "https://docs.grok.com/build/agents-window/help/ai-features/agentic-coding.md": {
-      "sha256": "a64d8ce25df989feeed6f6e7f2e038b9cde3d98a3f3bd4e59fe6f3d68cd024f0",
-      "chunks": 0,
-      "title": "AI features — What is agentic coding?",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This is a high-level overview of agentic coding and its adoption, rather than a practical product guide or reference."
     },
     "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming.md": {
       "sha256": "83f81ef556492450e298d583ad79bc404c5547464d531214190cbb9e874cc0e1",
@@ -5232,14 +5184,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains terminal integration, command execution modes, and the Grok Build terminal interface."
-    },
-    "https://docs.grok.com/build/agents-window/help/ai-features/vibe-coding.md": {
-      "sha256": "e3c655ef184bda67d49a2aa72ae891c399b879e860926d4ae85ed9854ca1eaad",
-      "chunks": 0,
-      "title": "AI features — What is vibe coding?",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "An introductory overview of vibe coding and its audiences, with examples of the product’s AI-assisted features."
     },
     "https://docs.grok.com/build/agents-window/help/customization/context.md": {
       "sha256": "881742e80f9b9993dcb627807383fe67aa31a71aaf33bb960fb565de6de83981",
@@ -5432,54 +5376,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains usage pools, included models, billing, and where to check usage for current and legacy plans."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/account-compromised.md": {
-      "sha256": "ea05885a3bf7cc3f4ee0594b0adec54c803f5c964d2502be4e91af1ab5ccdcc1",
-      "chunks": 0,
-      "title": "Security and privacy — Compromised account",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Instructions for recognizing and securing a potentially compromised Grok Build account."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/compliance.md": {
-      "sha256": "36986d1973c6d32bf375949c880606ea9c3405e9626ff2cb67378707fbe25a9b",
-      "chunks": 0,
-      "title": "Security and compliance — Compliance documents",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy; model: legal",
-      "summary": "This page directs users to security and compliance documents in the Trust Center and explains how to report vulnerabilities."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/marketplace-security.md": {
-      "sha256": "3ad4552d99c772384ce96a3b1bd500a56343a761b50c09bfbd67da884709b643",
-      "chunks": 0,
-      "title": "Security and compliance — Marketplace security",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains marketplace plugin security reviews, open-source requirements, and how plugins interact with MCP access controls."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy.md": {
-      "sha256": "73ab6ada7be932c1df5d817205a9323f251a3363e15f9a2c58a43bc0b45b23e5",
-      "chunks": 0,
-      "title": "Security and privacy",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains Grok Build privacy mode, how to enable it, and how code is handled by AI providers."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/regions.md": {
-      "sha256": "f133a481f7f9438f2a3bc2638cd44b84342a4997cbec2903d50ab64341d71166",
-      "chunks": 0,
-      "title": "Security and privacy — Regions and model availability",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains model availability by region, alternatives when a model is unavailable, and regional limits for Grok Build plans and data residency."
-    },
-    "https://docs.grok.com/build/agents-window/help/security-and-privacy/sso.md": {
-      "sha256": "69fc14ed5aad494294a16a78c7f2f2254076c0da4fd4f9d3cf195e554e550dea",
-      "chunks": 0,
-      "title": "Security and privacy — SSO and authentication",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains SSO availability, prerequisites, configuration locations, and setup guidance for Grok Build teams and organizations."
     },
     "https://docs.grok.com/build/agents-window/help/troubleshooting/agent-issues.md": {
       "sha256": "ad96a04839855ac32b5eafed6861db45764a03f236691ceefb6b616990f4d4fa",
@@ -5905,14 +5801,6 @@
       "reason": "",
       "summary": "A reference page describing the Muse Wonder model’s capabilities, context limits, and available tools in Grok Build."
     },
-    "https://docs.grok.com/build/agents-window/origin.md": {
-      "sha256": "82b3d8f754894042525a30c092732c92290c62a8c9593284e44d9d92d67503f1",
-      "chunks": 0,
-      "title": "Origin — Overview",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This is a high-level overview of Origin that mainly summarizes features and links to dedicated guides."
-    },
     "https://docs.grok.com/build/agents-window/origin/access-policies.md": {
       "sha256": "00cffea4449061f43172ee6cf9e5eb3d33ed80e492078046b754699f7c1433b0",
       "chunks": 7,
@@ -6235,19 +6123,19 @@
     },
     "https://docs.grok.com/build/agents-window/sdk/python.md": {
       "sha256": "fcc127d5fadc4880ee80777da770cd56976019b734a956b1694917ba276da4d2",
-      "chunks": 0,
+      "chunks": 88,
       "title": "SDKs — Python",
-      "status": "quarantined",
-      "reason": "possible concatenation: 88 chunks",
-      "summary": "Explains how to use the Python SDK to run Grok Build agents locally or in the cloud."
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/sdk/typescript.md": {
       "sha256": "58314dd99442f73456204a08e0ea810b497bd99e5b6b72cc49d3206744f6bf41",
-      "chunks": 0,
+      "chunks": 108,
       "title": "SDKs — TypeScript",
-      "status": "quarantined",
-      "reason": "possible concatenation: 108 chunks",
-      "summary": "Reference documentation for using the Grok Build TypeScript SDK to run local and cloud agents from code."
+      "status": "indexed",
+      "reason": "",
+      "summary": ""
     },
     "https://docs.grok.com/build/agents-window/security-review.md": {
       "sha256": "fc0b1a2696e359b702a00234debd0b0adb7e2a09880684ee21c7c70598aabc30",
@@ -6346,7 +6234,7 @@
       "summary": "Explains how subagents work and how to configure and use them in the Agents Window."
     },
     "https://docs.grok.com/build/agents-window/vulnerability-remediation.md": {
-      "sha256": "87f6f4c89e6ebcaea4456faf25a79b0f5941a40916a1792f1beb23365c2e7142",
+      "sha256": "865939adb681443e61fbd6e7158fb072c19d828d3062ff610963073ef7b4efea",
       "chunks": 37,
       "title": "Code review — Vulnerability remediation",
       "status": "indexed",
@@ -6577,14 +6465,6 @@
       "reason": "",
       "summary": "Explains how to configure S3-compatible storage for video output under Zero Data Retention in Grok Build."
     },
-    "https://docs.grok.com/build/whats-new.md": {
-      "sha256": "198e71fd172a278dd69c6428e14a64f172dda54739bceaead1a213703f603008",
-      "chunks": 0,
-      "title": "Get started — What's new",
-      "status": "quarantined",
-      "reason": "model: changelog",
-      "summary": "This page announces new Grok Build CLI features and explains how to update, so it is a product changelog rather than core documentation."
-    },
     "https://docs.grok.com/console/billing.md": {
       "sha256": "30e47e651fe2944825ba41af0b0fe4b4f3433df3a6ff8d5f36083a3c3b5fa0f7",
       "chunks": 8,
@@ -6608,14 +6488,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains how team admins use the Usage Explorer to monitor API consumption and compare usage by dimension or API key."
-    },
-    "https://docs.grok.com/cookbook.md": {
-      "sha256": "08c97e9c93c781bf1a15ad0443af19229b669add928a04b459abdd03ae4b28ae",
-      "chunks": 0,
-      "title": "Advanced API Usage — Cookbook",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "An index of cookbook example pages for building applications with SpaceXSI, rather than standalone technical guidance."
     },
     "https://docs.grok.com/cookbook/examples/article-to-read-along.md": {
       "sha256": "07d7ba94cd82c6dcddb47f5c266ee9eef76f36b5c687a19677ff3835e6bdcb06",
@@ -6897,14 +6769,6 @@
       "reason": "",
       "summary": "Explains how to request priority processing for Grok API calls and verify the tier used."
     },
-    "https://docs.grok.com/developers/advanced-api-usage/prompt-caching.md": {
-      "sha256": "6f0f90bd4b29a0fce4d1ab086a382746860bb3d50d96b2e41b53e4c547780039",
-      "chunks": 0,
-      "title": "Advanced API Usage — Prompt Caching",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This is an overview page that briefly introduces prompt caching and links to its detailed how-to and reference pages."
-    },
     "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices.md": {
       "sha256": "335ac7072869744b97208060e170a742c79ebc560fdb8c3218f9a889d1a54155",
       "chunks": 8,
@@ -7041,22 +6905,6 @@
       "reason": "",
       "summary": "An FAQ explaining how to create and manage accounts used for API access, including sign-in methods and MFA recovery."
     },
-    "https://docs.grok.com/developers/faq/billing.md": {
-      "sha256": "e9f3ce064b0c4af4ef5418ab94f37ab0683a65e7774e72687ec85a493dd264b9",
-      "chunks": 0,
-      "title": "Account and help — FAQ — Billing",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This FAQ answers account billing and payment questions rather than documenting product usage, configuration, or APIs."
-    },
-    "https://docs.grok.com/developers/faq/general.md": {
-      "sha256": "106de19fead04c849124b6ab5cec2550b96f85338f613ccfccc7c239bab0fc6f",
-      "chunks": 0,
-      "title": "Account and help — FAQ",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "A general customer FAQ covering sales, legal resources, and a brief pointer to live-data search tools rather than substantive product guidance."
-    },
     "https://docs.grok.com/developers/faq/security.md": {
       "sha256": "b5be4dd98187858d896599c9d9191cc8b0fdfc941240a0be5eedaaef97f6001b",
       "chunks": 16,
@@ -7144,14 +6992,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "A migration guide explaining the retirement of an image model slug, its replacement behavior, and API pricing implications."
-    },
-    "https://docs.grok.com/developers/migration/may-15-retirement.md": {
-      "sha256": "5b863c9da25816d95a1ea1178e1f961584c7a7d2db59edc92f505577e13fb1ab",
-      "chunks": 0,
-      "title": "Migration Guides — Model Retirement (May 15, 2026)",
-      "status": "quarantined",
-      "reason": "model: changelog",
-      "summary": "This page announces the retirement and redirect behavior of several Grok models, including the pricing impact."
     },
     "https://docs.grok.com/developers/model-capabilities/audio/custom-voices.md": {
       "sha256": "0b96ecdf2151952485f7f4be2a50b6105e88d04d77ba6cbe713bde9fc15ea5bd",
@@ -7569,14 +7409,6 @@
       "reason": "",
       "summary": "Reference documentation for the video generation API, including request fields and supported options."
     },
-    "https://docs.grok.com/developers/rest-api-reference/inference/voice.md": {
-      "sha256": "281613d4fc2e1064052722783b88fd0e4997209cdfccfe7aa4965a79f23eafab",
-      "chunks": 0,
-      "title": "Inference API — Voice",
-      "status": "quarantined",
-      "reason": "possible concatenation: 75 chunks",
-      "summary": "Reference documentation for creating ephemeral client secrets and configuring voice inference sessions."
-    },
     "https://docs.grok.com/developers/rest-api-reference/management.md": {
       "sha256": "e7bf3151c306b11f75a3ee85cf1bfc6b23ae7208014e16860ae673ca66c93bae",
       "chunks": 2,
@@ -7777,14 +7609,6 @@
       "reason": "",
       "summary": "Explains how to use the X Search tool in Grok, including SDK support, example code, and pricing."
     },
-    "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md": {
-      "sha256": "95c30b1fe8b6f2b386cf39afdb369f3ab6936a84c8ac1afb1517c7d63a44a198",
-      "chunks": 0,
-      "title": "Work with your Bot — Approvals and privacy",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains how to set boundaries for Grok Bot, review proposed actions, and manage approvals and privacy."
-    },
     "https://docs.grok.com/grok-bot/apps.md": {
       "sha256": "a76f28424d0323e38c3f7747bc665f39831ced2fe72cded0f0e9e476ad518a7e",
       "chunks": 12,
@@ -7953,14 +7777,6 @@
       "reason": "",
       "summary": "A setup guide for configuring Okta Verify and FastPass on Grok Bot computers."
     },
-    "https://docs.grok.com/grok-bot/overview.md": {
-      "sha256": "4a42ab44a423e9c82dd3ea9e954c5440ec33d85200ec243bc0ace9c5f7d721d6",
-      "chunks": 0,
-      "title": "Get started — Overview",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This is a promotional overview of Grok Bot that highlights benefits and links to other product pages."
-    },
     "https://docs.grok.com/grok-bot/pages.md": {
       "sha256": "19e5eb1f55a983c8fe8de0566592794f16c4022a375eab98f4493e471b05d922",
       "chunks": 6,
@@ -8024,14 +7840,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains the cloud computers used by Bots, including their environment, persistence, security updates, and customization."
-    },
-    "https://docs.grok.com/grok-bot/security/data-and-privacy.md": {
-      "sha256": "d1dde403546e4a60c6c3edbf93f0ff0b8676a6beba3dfb4e873ee0adb69967e4",
-      "chunks": 0,
-      "title": "Teams and enterprises — Security — Data and privacy",
-      "status": "quarantined",
-      "reason": "probably not documentation: privacy",
-      "summary": "Explains what Grok Bot data is stored, where it is kept, how long it is retained, and how it is protected or deleted."
     },
     "https://docs.grok.com/grok-bot/security/logging-and-audit.md": {
       "sha256": "a038b6c40d3579e5ff5e2662698629e193f17899a937b4134bcaee10a558ba79",
@@ -8145,14 +7953,6 @@
       "reason": "",
       "summary": "Explains how team admins add and manage catalog connectors and custom MCP servers for Grok Business and Enterprise."
     },
-    "https://docs.grok.com/grok/connectors.md": {
-      "sha256": "89b09e992498d47a7d152bc4fe6af0580ec478da29f91d0ec4f538a4a515daf5",
-      "chunks": 0,
-      "title": "Connectors",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This is a connector catalog that summarizes available integrations and links to their individual setup guides."
-    },
     "https://docs.grok.com/grok/connectors/custom-mcp-tunneling.md": {
       "sha256": "90fb541442dc703dd9f393f2c6719cf5ee55f5816414a5173c4993e8ec3b8924",
       "chunks": 7,
@@ -8217,14 +8017,6 @@
       "reason": "",
       "summary": "Explains how admins configure the SharePoint connector and how Grok accesses organizational files and sites."
     },
-    "https://docs.grok.com/grok/faq.md": {
-      "sha256": "40ab4794dd97150124c5082bbb36847b0af240a711bc65abda6c03ee9cf955cb",
-      "chunks": 0,
-      "title": "Get started — FAQ",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "A consumer-support FAQ about Grok website and app subscriptions, billing, and account use rather than developer documentation."
-    },
     "https://docs.grok.com/grok/management.md": {
       "sha256": "baffa3f3173de876e0510086bb47ece411e6da01a295a124a8b9db07cab76149",
       "chunks": 8,
@@ -8240,14 +8032,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains how Enterprise organizations manage users, teams, domains, and security controls."
-    },
-    "https://docs.grok.com/grok/overview.md": {
-      "sha256": "c21db7ef15f46d3ec0503f78bca591c7ad9b6390f7ef59d10a44f5e4ee409d2a",
-      "chunks": 0,
-      "title": "Get started — Welcome",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This welcome page promotes Grok’s features and plans while linking to more detailed guides."
     },
     "https://docs.grok.com/grok/user-guide.md": {
       "sha256": "aeade7c385056d8affd9cd195640c000f1962faf33ea58498048848e82909cb8",
@@ -8320,22 +8104,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains how extra usage credits, prepaid balances, spending caps, and automatic top-ups work with The X Subscription."
-    },
-    "https://docs.grok.com/x-subscription/faq.md": {
-      "sha256": "ec817ced1f3426a629168943ba0bec8ff3813095ff02e08b6985b7ecb6e3fd19",
-      "chunks": 0,
-      "title": "Help",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "A customer FAQ about X Subscription plans, account switching, pricing, and support."
-    },
-    "https://docs.grok.com/x-subscription/google-play.md": {
-      "sha256": "abbd86785176bf66a0f09e330e66051e1ffed1200745bd67a3c29ef26efdf88b",
-      "chunks": 0,
-      "title": "Manage your subscription — Google Play subscriptions",
-      "status": "quarantined",
-      "reason": "model: other",
-      "summary": "This is a consumer help page about managing Google Play subscriptions, not documentation for software development."
     },
     "https://docs.grok.com/x-subscription/grok-bot-sign-in.md": {
       "sha256": "9501b970306d26e4b8af2b737d9b37b6e442e2e8cc4d9555cdc180f5524e5240",
@@ -8464,14 +8232,6 @@
       "status": "indexed",
       "reason": "",
       "summary": "Explains weekly usage pools, eligible products, and additional usage for X Subscription plans."
-    },
-    "https://docs.grok.com/x-subscription/x-premium.md": {
-      "sha256": "6725dc4ef2b3386d2e155465216b83912c464d787cd800cc8c6c1cc7e8ebfec5",
-      "chunks": 0,
-      "title": "Get Started — X Premium customers",
-      "status": "quarantined",
-      "reason": "model: marketing",
-      "summary": "This page explains X Subscription plans, benefits, and what happens when customers switch from X Premium."
     },
     "https://learn.chatgpt.com/docs/agent-approvals-security.md": {
       "sha256": "187f6d325752039a347f211256dd0fe044a762d953b382e703441d6d4188f291",
