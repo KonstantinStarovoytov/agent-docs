@@ -1,5 +1,5 @@
 {
-  "indexed_at": "2026-12-31",
+  "indexed_at": "2027-01-01",
   "documents": {
     "https://code.claude.com/docs/en/accessibility.md": {
       "sha256": "012e9d39ec5ba84b6f86819f756feb0373c45d46b39c8cd41d3e893a3040d3bf",
@@ -546,7 +546,7 @@
       "summary": "An overview of Claude Ship’s pull-request agents with instructions for enabling them and details about availability."
     },
     "https://code.claude.com/docs/en/claude-tag.md": {
-      "sha256": "764616277cdd51d2f85b9fa6e5998128ebc50a1a47a4f9e294d9de29988a152e",
+      "sha256": "4964b42a5e944ff81914b6c661e2306793b9ceca122c477a0a0fcac527b541e5",
       "chunks": 77,
       "title": "Claude Tag",
       "status": "indexed",
@@ -3674,7 +3674,7 @@
       "summary": "This page explains prerequisites and setup steps for configuring team-level SAML single sign-on in Grok Build."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk.md": {
-      "sha256": "db6a187287e1074aff789c3b990de71434d2f380177ade559292d16f8afe1b06",
+      "sha256": "d0ce69a83e4ee96de68db755f17f8084079128c27f189acce03c5271c50cf431",
       "chunks": 8,
       "title": "Agent SDK",
       "status": "indexed",
@@ -3690,8 +3690,8 @@
       "summary": "A practical guide to using a coding agent to create, extend, and verify Agent SDK projects."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/deployment.md": {
-      "sha256": "af1284051ae1eb669ae5b0b97c77f9f994ba77453cebbbcfe390c5decd9205d7",
-      "chunks": 14,
+      "sha256": "09e755f2bc158c2ffee00ce1a0ea3a731223294fd2f26b37e61ee1be76bf8d50",
+      "chunks": 15,
       "title": "Deployment",
       "status": "indexed",
       "reason": "",
@@ -3850,7 +3850,7 @@
       "summary": "A guide to building webhook-based custom channels with the Agent SDK, including receiving events and sending agent replies back to external systems."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/guides/workload-identity.md": {
-      "sha256": "6c3450f3889965deed584bd74504d853f389ba7ff800b682b94831c5de081c6b",
+      "sha256": "40ab07153bed89d7910670bd94695b6bafeb0e2eaff37fde11fd42983cc0ece6",
       "chunks": 14,
       "title": "Workload identity (OIDC)",
       "status": "indexed",
@@ -3866,12 +3866,12 @@
       "summary": "A practical guide to iteratively improving an Agent SDK agent through controlled, measured changes."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/quickstart.md": {
-      "sha256": "30e723a171ff76b094cbbb744b77d87446798e1aaa809e87961141ea01dd99cf",
+      "sha256": "654089ce11b1f6725d21f891fe22964409c825adff1dd671ab8fe6330e9d8be5",
       "chunks": 0,
       "title": "Build a PR reviewer",
       "status": "quarantined",
       "reason": "duplicate of https://cursor.com/docs/agent-sdk/quickstart.md",
-      "summary": "A hands-on Agent SDK tutorial for building and testing a pull-request reviewer."
+      "summary": "A hands-on quickstart for building and testing a pull-request reviewer with the Grok Agent SDK."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/access.md": {
       "sha256": "faa0ae5fb5c2920953d0e52234cadb9870cd83e7d1f4b3441653e88650d2edcd",
@@ -3882,12 +3882,12 @@
       "summary": "Reference for Agent SDK access levels, permissions, and how ownership is assigned and managed."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/agent-config.md": {
-      "sha256": "e08a8560bb71ccb2d8b2c5307c023dc5e848445a1cbbea9e9f0bff51071ac604",
-      "chunks": 0,
+      "sha256": "8aad84a0535d6cddb50886fa98ed068c18718649c03436e475902d07435f0fa4",
+      "chunks": 14,
       "title": "Agent config",
-      "status": "quarantined",
-      "reason": "duplicate of https://cursor.com/docs/agent-sdk/reference/agent-config.md",
-      "summary": "Reference for configuring an Agent SDK agent, including its model, local-run defaults, and hosting settings."
+      "status": "indexed",
+      "reason": "",
+      "summary": "Reference documentation for configuring an Agent SDK agent and its default run settings."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/artifacts.md": {
       "sha256": "2cc825d53cfaaf7b3d90790af4a652aedc7fd3e09a0ada34853569a9de0a6d53",
@@ -3898,7 +3898,7 @@
       "summary": "This reference explains how to declare, tag, list, stream, and download durable artifacts in the Agent SDK."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels.md": {
-      "sha256": "f7a12e62fe56915fe76c5c4b845b6bdbdd93a14a77b49c280cd17d2d2c4394a3",
+      "sha256": "d6f187fb7991525b976390a040abfbe396acac7e0c18f9442ee602bdd9cd3395",
       "chunks": 14,
       "title": "Channels",
       "status": "indexed",
@@ -3906,12 +3906,12 @@
       "summary": "Reference documentation for defining custom Agent SDK channels, routes, and their response behavior."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/cli.md": {
-      "sha256": "f26e2e3a6f42e1993c6fe3e2d1fedf5190f2a83d233118d03a7fc8699e5e2662",
-      "chunks": 0,
+      "sha256": "750779745c19daa65cff0b2fe448ea5f535b92cdf66fd4a8a29dd6dcb0fb9143",
+      "chunks": 47,
       "title": "CLI",
-      "status": "quarantined",
-      "reason": "duplicate of https://cursor.com/docs/agent-sdk/reference/cli.md",
-      "summary": "Reference documentation for the Agent SDK CLI commands, flags, and usage."
+      "status": "indexed",
+      "reason": "",
+      "summary": "Reference for the Agent SDK CLI, including its commands, requirements, and usage."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/connections.md": {
       "sha256": "2ac71b27ad93bd62333c966d3688dc947fa4fe1a0248c5ce6b41cd5e6702ca8c",
@@ -3954,7 +3954,7 @@
       "summary": "Reference documentation for authoring Agent SDK hooks that react to session events."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md": {
-      "sha256": "e92ad6f50cc10f469891a428baa39821dc3e2c00639128392180384739bc207d",
+      "sha256": "d185a186767d734de8ef53920bcc7e2d932cec15f2c7f4ce48dbbf3fe915b538",
       "chunks": 15,
       "title": "Hosted route results",
       "status": "indexed",
@@ -3978,12 +3978,12 @@
       "summary": "Explains how to author and deliver always-on instructions for Agent SDK agents."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md": {
-      "sha256": "3bb0c3b99b141345c2a5f70086e5491ffa5ad310f4fa5f438b7ed63c585d356c",
-      "chunks": 0,
+      "sha256": "a8e54bf0c19602bd1d670fa7c03429ff6781ef8e0a80d6924771890ea217bd8f",
+      "chunks": 4,
       "title": "Limits",
-      "status": "quarantined",
-      "reason": "duplicate of https://cursor.com/docs/agent-sdk/reference/limits.md",
-      "summary": "Documents the Agent SDK deployment limits, how deployments count, and how to resolve limit errors."
+      "status": "indexed",
+      "reason": "",
+      "summary": "Reference page documenting default deployment and concurrent-session limits for the Agent SDK, including how limits are counted and handled."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md": {
       "sha256": "09a8c1f2298718f18868cfd6dba13d843ec6bab2583ad19381627d49c53ca53d",
@@ -4002,7 +4002,7 @@
       "summary": "Explains the Agent SDK web playground’s features, access paths, and bearer-token setup."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout.md": {
-      "sha256": "69b9b3b6348de8b41e4afca8c504dc3c2d6341429bdd8c20731630d1f4e82119",
+      "sha256": "f08286d7e166c794d557721abf910e490a810ced65ce231d0486fc1ed496dff7",
       "chunks": 7,
       "title": "Project layout",
       "status": "indexed",
@@ -4010,12 +4010,12 @@
       "summary": "Reference for Agent SDK project directory structure, file roles, and agent naming rules."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules.md": {
-      "sha256": "5dc32d7eeed3ee3bdbf91a4af4a67dc89b3b7010e5193fbf3ed7917f54d6e64f",
-      "chunks": 0,
+      "sha256": "40b0e29a066c2884384c42d5e2a846f77c6770edc31bc860e68a7939ac4ae5e6",
+      "chunks": 8,
       "title": "Schedules & reminders",
-      "status": "quarantined",
-      "reason": "duplicate of https://cursor.com/docs/agent-sdk/reference/schedules.md",
-      "summary": "Reference documentation explains how to configure agent schedules and reminders in the Agent SDK."
+      "status": "indexed",
+      "reason": "",
+      "summary": "Reference documentation explains how to define agent schedules and reminders, including their behavior, timing, and SDK APIs."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/sessions.md": {
       "sha256": "2a55b00a08ee1afb6d5e7c32e8ef68af293f06c718601d9053c14345d8c03717",
@@ -4066,12 +4066,12 @@
       "summary": "Explains the Agent SDK’s review and triage templates and how to scaffold one."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/troubleshooting.md": {
-      "sha256": "e9e2cb92650f3b34adc3199cf330a0922a6f69737ac96ee52b78bc05d2b3a859",
+      "sha256": "f6de6135346f4a8a0b0319277903468a71bf5358090e518fd4e901c4c988d83e",
       "chunks": 0,
       "title": "Fix common agent problems",
       "status": "quarantined",
       "reason": "duplicate of https://cursor.com/docs/agent-sdk/troubleshooting.md",
-      "summary": "Troubleshooting guide with practical fixes for common Agent SDK setup and runtime problems."
+      "summary": "Troubleshooting guide for diagnosing and fixing common Agent SDK setup, runtime, and configuration problems."
     },
     "https://docs.grok.com/build/agents-window/agent/agent-review.md": {
       "sha256": "63c687990727ecd1a11ef4a7c689b5b15b483bf52d3a28cb16213c542a89327c",
@@ -4298,8 +4298,8 @@
       "summary": "This page documents Cloud Agent webhook events, request headers, and HMAC signature verification."
     },
     "https://docs.grok.com/build/agents-window/cloud-agent/apps.md": {
-      "sha256": "4611abf5221b78ea1c5f61212a970a2d074c77cb00db46a0c49723533c6aa565",
-      "chunks": 11,
+      "sha256": "8be9bb18e2f03fd0431501e936e5b719bb8e16acb06c6380a3ae594a90cb2154",
+      "chunks": 14,
       "title": "Cloud Agents — Apps",
       "status": "indexed",
       "reason": "",
@@ -5682,7 +5682,7 @@
       "summary": "Explains how to generate deeplinks for installing MCP servers in Grok Build."
     },
     "https://docs.grok.com/build/agents-window/models-and-pricing.md": {
-      "sha256": "1093cff1ae9c07b7638c4ce2ced3fc25ef223fa700d22bdfff941adf14e3e8f1",
+      "sha256": "25c5feeb1727f5f187f2ddb210479c62b71a3c591ed423a0df44de17593adae7",
       "chunks": 17,
       "title": "Models and pricing — Models and pricing",
       "status": "indexed",
@@ -5784,6 +5784,14 @@
       "status": "indexed",
       "reason": "",
       "summary": "Reference page describing Grok 4.7’s model specifications, effort levels, strengths, and available tools."
+    },
+    "https://docs.grok.com/build/agents-window/models/grok-5-beta.md": {
+      "sha256": "46cdc0ca60b1066ebc6d25eb98dbbe346df46ff32e3a6da0811c4c66c034fef3",
+      "chunks": 5,
+      "title": "Models and pricing — Grok 5 Beta",
+      "status": "indexed",
+      "reason": "",
+      "summary": "Reference page describing Grok 5 Beta’s model ID, capabilities, effort levels, pricing tier, and available agent tools."
     },
     "https://docs.grok.com/build/agents-window/models/muse-ember-1-1.md": {
       "sha256": "ab393b2ad3d3bb9d7946b0e6e4a5deea70c6697c1950223e88caa6b64f458a77",
@@ -6434,7 +6442,7 @@
       "summary": "Reference for terminal UI modes and slash commands, including how to switch modes and manage session context."
     },
     "https://docs.grok.com/build/overview.md": {
-      "sha256": "552bd5dbb620c38029ab20fdea0774ce8cd646ac7183c50533c4f2ce94acca02",
+      "sha256": "c913f8c8d68e63c75cd30be172199fb2d3cbac43420366f9c8ad1894037ffc0e",
       "chunks": 10,
       "title": "Get started — Getting started",
       "status": "indexed",
